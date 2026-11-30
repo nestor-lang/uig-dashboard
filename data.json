@@ -1,13 +1,13 @@
 {
   "report_date": "November 30, 2026",
-  "last_updated": "2026-11-30 18:02 EST",
+  "last_updated": "2026-11-30 19:02 EST",
   "google": {
-    "spend_mtd": 22261.57,
+    "spend_mtd": 22263.64,
     "clicks_mtd": 1042,
-    "crm_leads": 69,
-    "crm_leads_today": 3,
-    "cpc": 21.36,
-    "cpl": 322.63,
+    "crm_leads": 70,
+    "crm_leads_today": 4,
+    "cpc": 21.37,
+    "cpl": 318.05,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1762.32,
-        "spend_today": 37.82,
+        "spend": 1764.4,
+        "spend_today": 39.9,
         "clicks": 727,
-        "cpc": 2.42,
+        "cpc": 2.43,
         "crm_leads": 0,
-        "cpl": 322.63
+        "cpl": 318.05
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 315,
         "cpc": 65.08,
         "crm_leads": 0,
-        "cpl": 322.63
+        "cpl": 318.05
       }
     ]
   },
@@ -122,7 +122,7 @@
     "2026-11": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 22261.57
+      "spend": 22263.64
     }
   },
   "reps_by_month": {
@@ -443,8 +443,8 @@
       },
       "Julian": {
         "leads": 28,
-        "active": 17,
-        "booked": 17,
+        "active": 19,
+        "booked": 18,
         "offers": 28,
         "accepted": 4,
         "available": 3,
@@ -1132,7 +1132,7 @@
     "2026-08": 23086.12,
     "2026-09": 26439.26,
     "2026-10": 22891.85,
-    "2026-11": 22261.57
+    "2026-11": 22263.64
   },
   "channel_by_month": {
     "2026-01": {
@@ -2077,7 +2077,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 21,
+            "count": 22,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2107,10 +2107,6 @@
           "Dead": {
             "count": 2,
             "color": "#F3F3F3"
-          },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
           },
           "Sold": {
             "count": 1,
@@ -2163,17 +2159,17 @@
       }
     },
     "2026-11": {
-      "google_spend": 22261.57,
+      "google_spend": 22263.64,
       "meta_spend": 0,
-      "ppc_leads": 69,
+      "ppc_leads": 70,
       "fb_leads": 0,
-      "google_cpc": 21.36,
+      "google_cpc": 21.37,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 69,
-        "active": 43,
-        "booked": 36,
-        "offered": 32,
+        "leads": 70,
+        "active": 44,
+        "booked": 37,
+        "offered": 33,
         "accepted": 8,
         "under_contract": 8,
         "contract_available": 7,
@@ -2183,19 +2179,19 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 22,
+            "count": 25,
             "color": "#D2E4EB"
-          },
-          "Need to Contact": {
-            "count": 9,
-            "color": "#FFD5C2"
           },
           "Listed": {
             "count": 9,
             "color": "#C8C8C8"
           },
-          "Warm": {
+          "Need to Contact": {
             "count": 8,
+            "color": "#FFD5C2"
+          },
+          "Warm": {
+            "count": 6,
             "color": "#F7F0C5"
           },
           "Under Contract": {
@@ -2214,13 +2210,13 @@
             "count": 3,
             "color": "#D1F3EC"
           },
+          "Hot": {
+            "count": 2,
+            "color": "#F7D1D0"
+          },
           "Not Workable": {
             "count": 2,
             "color": "#D1F3EC"
-          },
-          "Hot": {
-            "count": 1,
-            "color": "#F7D1D0"
           }
         }
       },
@@ -2241,11 +2237,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 69,
+    "new_leads_30d": 70,
     "dispositioned_mtd": 61,
-    "hot": 6,
-    "booked": 36,
-    "offers": 32,
+    "hot": 7,
+    "booked": 37,
+    "offers": 33,
     "under_contract": 6,
     "closed": 0
   },
@@ -2264,10 +2260,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 69,
-    "active": 43,
-    "booked": 36,
-    "offered": 32,
+    "leads": 70,
+    "active": 44,
+    "booked": 37,
+    "offered": 33,
     "accepted": 48,
     "under_contract": 48,
     "contract_available": 8,
@@ -2277,19 +2273,19 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 22,
+        "count": 25,
         "color": "#D2E4EB"
-      },
-      "Need to Contact": {
-        "count": 9,
-        "color": "#FFD5C2"
       },
       "Listed": {
         "count": 9,
         "color": "#C8C8C8"
       },
-      "Warm": {
+      "Need to Contact": {
         "count": 8,
+        "color": "#FFD5C2"
+      },
+      "Warm": {
+        "count": 6,
         "color": "#F7F0C5"
       },
       "Under Contract": {
@@ -2308,13 +2304,13 @@
         "count": 3,
         "color": "#D1F3EC"
       },
+      "Hot": {
+        "count": 2,
+        "color": "#F7D1D0"
+      },
       "Not Workable": {
         "count": 2,
         "color": "#D1F3EC"
-      },
-      "Hot": {
-        "count": 1,
-        "color": "#F7D1D0"
       }
     }
   },
@@ -2449,9 +2445,9 @@
     }
   ],
   "sources": {
-    "ppc": 69,
+    "ppc": 70,
     "facebook": 0,
-    "ppc_inbound_call": 18
+    "ppc_inbound_call": 19
   },
   "hot_leads": [
     {
@@ -2479,10 +2475,10 @@
       "source": "Facebook"
     },
     {
-      "name": "516 Jewel St",
-      "address": "516 Jewel St, Brooksville, FL 34601, USA",
-      "phone": "(813) 755-2694",
-      "source": "PPC"
+      "name": "147 E View St",
+      "address": "147 E View St, Galax, VA 24333, USA",
+      "phone": "+15405534047",
+      "source": "PPC - Inbound Call"
     }
   ],
   "sms_status": "SMS data via Podio."

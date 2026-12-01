@@ -1,13 +1,13 @@
 {
   "report_date": "December 01, 2026",
-  "last_updated": "2026-12-01 11:22 EST",
+  "last_updated": "2026-12-01 12:27 EST",
   "google": {
-    "spend_mtd": 343.34,
-    "clicks_mtd": 24,
+    "spend_mtd": 394.39,
+    "clicks_mtd": 26,
     "crm_leads": 2,
     "crm_leads_today": 2,
-    "cpc": 14.31,
-    "cpl": 171.67,
+    "cpc": 15.17,
+    "cpl": 197.2,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 30.6,
-        "spend_today": 30.6,
+        "spend": 28.02,
+        "spend_today": 28.02,
         "clicks": 21,
-        "cpc": 1.46,
+        "cpc": 1.33,
         "crm_leads": 0,
-        "cpl": 171.67
+        "cpl": 197.2
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 312.74,
-        "spend_today": 312.74,
-        "clicks": 3,
-        "cpc": 104.25,
+        "spend": 366.37,
+        "spend_today": 366.37,
+        "clicks": 5,
+        "cpc": 73.27,
         "crm_leads": 0,
-        "cpl": 171.67
+        "cpl": 197.2
       }
     ]
   },
@@ -46,9 +46,9 @@
   "potential_income": 297523,
   "assigned_income": 28442,
   "by_stage": {
-    "Access Scheduled": 155516,
+    "Initial Inspection Completed": 108191,
+    "Access Scheduled": 101641,
     "Market Prep / Pre-Listing Marketing": 69070,
-    "Initial Inspection Completed": 54316,
     "On Market": 18622
   },
   "by_agent": {
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 339.98
+      "spend": 394.39
     }
   },
   "reps_by_month": {
@@ -193,7 +193,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -204,10 +204,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -218,7 +218,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -463,10 +463,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 0,
+        "leads": 1,
         "active": 0,
         "booked": 0,
-        "offers": 0,
+        "offers": 1,
         "accepted": 0,
         "available": 0,
         "pending": 0,
@@ -474,7 +474,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 0
+        "discoveries": 1
       },
       "Julian": {
         "leads": 0,
@@ -1109,8 +1109,8 @@
           "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
           "value": 53875,
           "status": "Available",
-          "stage": "Access Scheduled",
-          "stage_color": "FAF2C4",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-11"
         },
@@ -1168,7 +1168,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 343.34
+    "2026-12": 394.39
   },
   "channel_by_month": {
     "2026-01": {
@@ -2268,11 +2268,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 343.34,
+      "google_spend": 394.39,
       "meta_spend": 0,
       "ppc_leads": 2,
       "fb_leads": 0,
-      "google_cpc": 14.31,
+      "google_cpc": 15.17,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 2,
@@ -2311,7 +2311,7 @@
   },
   "pipeline": {
     "new_leads_30d": 2,
-    "dispositioned_mtd": 0,
+    "dispositioned_mtd": 1,
     "hot": 7,
     "booked": 0,
     "offers": 0,
@@ -2353,8 +2353,8 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 0,
-      "offers": 0,
+      "discoveries": 1,
+      "offers": 1,
       "contracts": 0,
       "revenue": 0.0
     },
@@ -2444,8 +2444,8 @@
       "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
       "value": 53875,
       "status": "Available",
-      "stage": "Access Scheduled",
-      "stage_color": "FAF2C4",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-11",
       "agent": "Charles"

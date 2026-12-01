@@ -1,13 +1,13 @@
 {
   "report_date": "December 01, 2026",
-  "last_updated": "2026-12-01 12:27 EST",
+  "last_updated": "2026-12-01 14:36 EST",
   "google": {
-    "spend_mtd": 394.39,
-    "clicks_mtd": 26,
-    "crm_leads": 2,
-    "crm_leads_today": 2,
-    "cpc": 15.17,
-    "cpl": 197.2,
+    "spend_mtd": 532.98,
+    "clicks_mtd": 30,
+    "crm_leads": 4,
+    "crm_leads_today": 4,
+    "cpc": 17.77,
+    "cpl": 133.25,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 28.02,
-        "spend_today": 28.02,
-        "clicks": 21,
-        "cpc": 1.33,
+        "spend": 30.2,
+        "spend_today": 30.2,
+        "clicks": 23,
+        "cpc": 1.31,
         "crm_leads": 0,
-        "cpl": 197.2
+        "cpl": 133.25
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 366.37,
-        "spend_today": 366.37,
-        "clicks": 5,
-        "cpc": 73.27,
+        "spend": 502.78,
+        "spend_today": 502.78,
+        "clicks": 7,
+        "cpc": 71.83,
         "crm_leads": 0,
-        "cpl": 197.2
+        "cpl": 133.25
       }
     ]
   },
@@ -46,8 +46,7 @@
   "potential_income": 297523,
   "assigned_income": 28442,
   "by_stage": {
-    "Initial Inspection Completed": 108191,
-    "Access Scheduled": 101641,
+    "Initial Inspection Completed": 209832,
     "Market Prep / Pre-Listing Marketing": 69070,
     "On Market": 18622
   },
@@ -127,7 +126,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 394.39
+      "spend": 532.98
     }
   },
   "reps_by_month": {
@@ -255,7 +254,7 @@
       "Charles": {
         "leads": 36,
         "active": 45,
-        "booked": 39,
+        "booked": 40,
         "offers": 32,
         "accepted": 10,
         "available": 0,
@@ -463,10 +462,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 1,
-        "active": 0,
-        "booked": 0,
-        "offers": 1,
+        "leads": 2,
+        "active": 1,
+        "booked": 1,
+        "offers": 2,
         "accepted": 0,
         "available": 0,
         "pending": 0,
@@ -474,12 +473,12 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 1
+        "discoveries": 2
       },
       "Julian": {
-        "leads": 0,
-        "active": 0,
-        "booked": 0,
+        "leads": 2,
+        "active": 2,
+        "booked": 2,
         "offers": 0,
         "accepted": 0,
         "available": 0,
@@ -488,7 +487,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 0
+        "discoveries": 2
       }
     }
   },
@@ -1100,8 +1099,8 @@
           "address": "2137 SW Imperial St, Port St. Lucie, FL 34987, USA",
           "value": 101641,
           "status": "Available",
-          "stage": "Access Scheduled",
-          "stage_color": "FAF2C4",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-11"
         },
@@ -1168,7 +1167,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 394.39
+    "2026-12": 532.98
   },
   "channel_by_month": {
     "2026-01": {
@@ -1523,8 +1522,8 @@
       "pipeline_fb": {
         "leads": 193,
         "active": 89,
-        "booked": 78,
-        "offered": 64,
+        "booked": 79,
+        "offered": 65,
         "accepted": 10,
         "under_contract": 10,
         "contract_available": 0,
@@ -1542,7 +1541,7 @@
             "color": "#F3F3F3"
           },
           "Need to Contact": {
-            "count": 36,
+            "count": 35,
             "color": "#FFD5C2"
           },
           "Sold": {
@@ -1580,6 +1579,10 @@
           "Not Workable": {
             "count": 1,
             "color": "#D1F3EC"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           }
         }
       }
@@ -1935,20 +1938,20 @@
             "count": 17,
             "color": "#DCEBD8"
           },
+          "No Longer Selling": {
+            "count": 14,
+            "color": "#F3F3F3"
+          },
           "Sold": {
             "count": 14,
             "color": "#C8C8C8"
-          },
-          "No Longer Selling": {
-            "count": 13,
-            "color": "#F3F3F3"
           },
           "Listed": {
             "count": 13,
             "color": "#C8C8C8"
           },
           "Under Contract": {
-            "count": 8,
+            "count": 7,
             "color": "#DCEBD8"
           },
           "Not Workable": {
@@ -2268,17 +2271,17 @@
       }
     },
     "2026-12": {
-      "google_spend": 394.39,
+      "google_spend": 532.98,
       "meta_spend": 0,
-      "ppc_leads": 2,
+      "ppc_leads": 4,
       "fb_leads": 0,
-      "google_cpc": 15.17,
+      "google_cpc": 17.77,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 2,
-        "active": 2,
-        "booked": 0,
-        "offered": 0,
+        "leads": 4,
+        "active": 4,
+        "booked": 3,
+        "offered": 1,
         "accepted": 0,
         "under_contract": 0,
         "contract_available": 0,
@@ -2287,8 +2290,16 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
-          "Need to Contact": {
+          "Warm": {
             "count": 2,
+            "color": "#F7F0C5"
+          },
+          "Cold": {
+            "count": 1,
+            "color": "#D2E4EB"
+          },
+          "Need to Contact": {
+            "count": 1,
             "color": "#FFD5C2"
           }
         }
@@ -2310,11 +2321,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 2,
-    "dispositioned_mtd": 1,
+    "new_leads_30d": 4,
+    "dispositioned_mtd": 4,
     "hot": 7,
-    "booked": 0,
-    "offers": 0,
+    "booked": 3,
+    "offers": 1,
     "under_contract": 0,
     "closed": 0
   },
@@ -2333,10 +2344,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 2,
-    "active": 2,
-    "booked": 0,
-    "offered": 0,
+    "leads": 4,
+    "active": 4,
+    "booked": 3,
+    "offered": 1,
     "accepted": 48,
     "under_contract": 48,
     "contract_available": 8,
@@ -2345,21 +2356,29 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
-      "Need to Contact": {
+      "Warm": {
         "count": 2,
+        "color": "#F7F0C5"
+      },
+      "Cold": {
+        "count": 1,
+        "color": "#D2E4EB"
+      },
+      "Need to Contact": {
+        "count": 1,
         "color": "#FFD5C2"
       }
     }
   },
   "reps": {
     "Charles": {
-      "discoveries": 1,
-      "offers": 1,
+      "discoveries": 2,
+      "offers": 2,
       "contracts": 0,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 0,
+      "discoveries": 2,
       "offers": 0,
       "contracts": 0,
       "revenue": 0.0
@@ -2434,8 +2453,8 @@
       "address": "2137 SW Imperial St, Port St. Lucie, FL 34987, USA",
       "value": 101641,
       "status": "Available",
-      "stage": "Access Scheduled",
-      "stage_color": "FAF2C4",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-11",
       "agent": "Charles"
@@ -2482,9 +2501,9 @@
     }
   ],
   "sources": {
-    "ppc": 2,
+    "ppc": 4,
     "facebook": 0,
-    "ppc_inbound_call": 19
+    "ppc_inbound_call": 20
   },
   "hot_leads": [
     {

@@ -1,13 +1,13 @@
 {
   "report_date": "December 01, 2026",
-  "last_updated": "2026-12-01 14:36 EST",
+  "last_updated": "2026-12-01 15:41 EST",
   "google": {
-    "spend_mtd": 532.98,
-    "clicks_mtd": 30,
-    "crm_leads": 4,
-    "crm_leads_today": 4,
-    "cpc": 17.77,
-    "cpl": 133.25,
+    "spend_mtd": 553.48,
+    "clicks_mtd": 34,
+    "crm_leads": 3,
+    "crm_leads_today": 3,
+    "cpc": 16.28,
+    "cpl": 184.49,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 30.2,
-        "spend_today": 30.2,
-        "clicks": 23,
-        "cpc": 1.31,
+        "spend": 31.53,
+        "spend_today": 31.53,
+        "clicks": 26,
+        "cpc": 1.21,
         "crm_leads": 0,
-        "cpl": 133.25
+        "cpl": 184.49
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 502.78,
-        "spend_today": 502.78,
-        "clicks": 7,
-        "cpc": 71.83,
+        "spend": 521.95,
+        "spend_today": 521.95,
+        "clicks": 8,
+        "cpc": 65.24,
         "crm_leads": 0,
-        "cpl": 133.25
+        "cpl": 184.49
       }
     ]
   },
@@ -126,7 +126,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 532.98
+      "spend": 553.48
     }
   },
   "reps_by_month": {
@@ -268,7 +268,7 @@
       "Julian": {
         "leads": 49,
         "active": 64,
-        "booked": 57,
+        "booked": 58,
         "offers": 49,
         "accepted": 8,
         "available": 0,
@@ -476,10 +476,10 @@
         "discoveries": 2
       },
       "Julian": {
-        "leads": 2,
-        "active": 2,
-        "booked": 2,
-        "offers": 0,
+        "leads": 3,
+        "active": 1,
+        "booked": 1,
+        "offers": 2,
         "accepted": 0,
         "available": 0,
         "pending": 0,
@@ -487,7 +487,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 2
+        "discoveries": 3
       }
     }
   },
@@ -1167,7 +1167,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 532.98
+    "2026-12": 553.48
   },
   "channel_by_month": {
     "2026-01": {
@@ -1408,7 +1408,7 @@
       "pipeline_fb": {
         "leads": 144,
         "active": 83,
-        "booked": 76,
+        "booked": 77,
         "offered": 63,
         "accepted": 3,
         "under_contract": 3,
@@ -1423,7 +1423,7 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 21,
+            "count": 20,
             "color": "#FFD5C2"
           },
           "Owes too Much": {
@@ -1457,6 +1457,10 @@
           "Under Contract": {
             "count": 4,
             "color": "#DCEBD8"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           }
         }
       }
@@ -2271,17 +2275,17 @@
       }
     },
     "2026-12": {
-      "google_spend": 532.98,
+      "google_spend": 553.48,
       "meta_spend": 0,
-      "ppc_leads": 4,
+      "ppc_leads": 3,
       "fb_leads": 0,
-      "google_cpc": 17.77,
+      "google_cpc": 16.28,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 4,
-        "active": 4,
-        "booked": 3,
-        "offered": 1,
+        "leads": 3,
+        "active": 3,
+        "booked": 2,
+        "offered": 2,
         "accepted": 0,
         "under_contract": 0,
         "contract_available": 0,
@@ -2290,9 +2294,9 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
-          "Warm": {
-            "count": 2,
-            "color": "#F7F0C5"
+          "Hot": {
+            "count": 1,
+            "color": "#F7D1D0"
           },
           "Cold": {
             "count": 1,
@@ -2321,11 +2325,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 4,
-    "dispositioned_mtd": 4,
-    "hot": 7,
-    "booked": 3,
-    "offers": 1,
+    "new_leads_30d": 3,
+    "dispositioned_mtd": 5,
+    "hot": 8,
+    "booked": 2,
+    "offers": 2,
     "under_contract": 0,
     "closed": 0
   },
@@ -2344,10 +2348,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 4,
-    "active": 4,
-    "booked": 3,
-    "offered": 1,
+    "leads": 3,
+    "active": 3,
+    "booked": 2,
+    "offered": 2,
     "accepted": 48,
     "under_contract": 48,
     "contract_available": 8,
@@ -2356,9 +2360,9 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
-      "Warm": {
-        "count": 2,
-        "color": "#F7F0C5"
+      "Hot": {
+        "count": 1,
+        "color": "#F7D1D0"
       },
       "Cold": {
         "count": 1,
@@ -2378,8 +2382,8 @@
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 2,
-      "offers": 0,
+      "discoveries": 3,
+      "offers": 2,
       "contracts": 0,
       "revenue": 0.0
     }
@@ -2501,7 +2505,7 @@
     }
   ],
   "sources": {
-    "ppc": 4,
+    "ppc": 3,
     "facebook": 0,
     "ppc_inbound_call": 20
   },
@@ -2531,10 +2535,10 @@
       "source": "Facebook"
     },
     {
-      "name": "147 E View St",
-      "address": "147 E View St, Galax, VA 24333, USA",
-      "phone": "+15405534047",
-      "source": "PPC - Inbound Call"
+      "name": "10819 GA-15",
+      "address": "10819 GA-15, Sparta, GA 31087, USA",
+      "phone": "(404) 219-3629",
+      "source": "PPC"
     }
   ],
   "sms_status": "SMS data via Podio."

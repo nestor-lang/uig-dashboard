@@ -1,13 +1,13 @@
 {
-  "report_date": "November 30, 2026",
-  "last_updated": "2026-11-30 21:02 EST",
+  "report_date": "December 01, 2026",
+  "last_updated": "2026-12-01 09:12 EST",
   "google": {
-    "spend_mtd": 22277.16,
-    "clicks_mtd": 1046,
-    "crm_leads": 70,
-    "crm_leads_today": 4,
-    "cpc": 21.3,
-    "cpl": 318.25,
+    "spend_mtd": 197.08,
+    "clicks_mtd": 3,
+    "crm_leads": 1,
+    "crm_leads_today": 1,
+    "cpc": 65.69,
+    "cpl": 197.08,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1769.06,
-        "spend_today": 44.56,
-        "clicks": 730,
-        "cpc": 2.42,
+        "spend": 2.14,
+        "spend_today": 2.14,
+        "clicks": 1,
+        "cpc": 2.14,
         "crm_leads": 0,
-        "cpl": 318.25
+        "cpl": 197.08
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 20508.11,
-        "spend_today": 793.22,
-        "clicks": 316,
-        "cpc": 64.9,
+        "spend": 194.94,
+        "spend_today": 194.94,
+        "clicks": 2,
+        "cpc": 97.47,
         "crm_leads": 0,
-        "cpl": 318.25
+        "cpl": 197.08
       }
     ]
   },
@@ -122,7 +122,12 @@
     "2026-11": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 22277.16
+      "spend": 22281.47
+    },
+    "2026-12": {
+      "closed": 0.0,
+      "pending": 0.0,
+      "spend": 197.08
     }
   },
   "reps_by_month": {
@@ -454,6 +459,36 @@
         "pending_income": 0.0,
         "closed_revenue": 15000.0,
         "discoveries": 28
+      }
+    },
+    "2026-12": {
+      "Charles": {
+        "leads": 0,
+        "active": 0,
+        "booked": 0,
+        "offers": 0,
+        "accepted": 0,
+        "available": 0,
+        "pending": 0,
+        "dead": 0,
+        "closed": 0,
+        "pending_income": 0.0,
+        "closed_revenue": 0.0,
+        "discoveries": 0
+      },
+      "Julian": {
+        "leads": 0,
+        "active": 0,
+        "booked": 0,
+        "offers": 0,
+        "accepted": 0,
+        "available": 0,
+        "pending": 0,
+        "dead": 0,
+        "closed": 0,
+        "pending_income": 0.0,
+        "closed_revenue": 0.0,
+        "discoveries": 0
       }
     }
   },
@@ -1132,7 +1167,8 @@
     "2026-08": 23086.12,
     "2026-09": 26439.26,
     "2026-10": 22891.85,
-    "2026-11": 22277.16
+    "2026-11": 22281.47,
+    "2026-12": 197.08
   },
   "channel_by_month": {
     "2026-01": {
@@ -2159,11 +2195,11 @@
       }
     },
     "2026-11": {
-      "google_spend": 22277.16,
+      "google_spend": 22281.47,
       "meta_spend": 0,
       "ppc_leads": 70,
       "fb_leads": 0,
-      "google_cpc": 21.3,
+      "google_cpc": 21.22,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 70,
@@ -2234,15 +2270,56 @@
         "closed": 0,
         "status_breakdown": {}
       }
+    },
+    "2026-12": {
+      "google_spend": 197.08,
+      "meta_spend": 0,
+      "ppc_leads": 1,
+      "fb_leads": 0,
+      "google_cpc": 65.69,
+      "meta_cpc": null,
+      "pipeline_ppc": {
+        "leads": 1,
+        "active": 1,
+        "booked": 0,
+        "offered": 0,
+        "accepted": 0,
+        "under_contract": 0,
+        "contract_available": 0,
+        "contract_pending": 0,
+        "contract_closed": 0,
+        "contract_dead": 0,
+        "closed": 0,
+        "status_breakdown": {
+          "Need to Contact": {
+            "count": 1,
+            "color": "#FFD5C2"
+          }
+        }
+      },
+      "pipeline_fb": {
+        "leads": 0,
+        "active": 0,
+        "booked": 0,
+        "offered": 0,
+        "accepted": 0,
+        "under_contract": 0,
+        "contract_available": 0,
+        "contract_pending": 0,
+        "contract_closed": 0,
+        "contract_dead": 0,
+        "closed": 0,
+        "status_breakdown": {}
+      }
     }
   },
   "pipeline": {
-    "new_leads_30d": 70,
-    "dispositioned_mtd": 61,
+    "new_leads_30d": 1,
+    "dispositioned_mtd": 0,
     "hot": 7,
-    "booked": 37,
-    "offers": 33,
-    "under_contract": 6,
+    "booked": 0,
+    "offers": 0,
+    "under_contract": 0,
     "closed": 0
   },
   "pipeline_fb": {
@@ -2260,10 +2337,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 70,
-    "active": 44,
-    "booked": 37,
-    "offered": 33,
+    "leads": 1,
+    "active": 1,
+    "booked": 0,
+    "offered": 0,
     "accepted": 48,
     "under_contract": 48,
     "contract_available": 8,
@@ -2272,60 +2349,24 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
-      "Cold": {
-        "count": 25,
-        "color": "#D2E4EB"
-      },
-      "Listed": {
-        "count": 9,
-        "color": "#C8C8C8"
-      },
       "Need to Contact": {
-        "count": 8,
+        "count": 1,
         "color": "#FFD5C2"
-      },
-      "Warm": {
-        "count": 6,
-        "color": "#F7F0C5"
-      },
-      "Under Contract": {
-        "count": 6,
-        "color": "#DCEBD8"
-      },
-      "Dead": {
-        "count": 5,
-        "color": "#F3F3F3"
-      },
-      "Wrong Number": {
-        "count": 4,
-        "color": "#DCEBD8"
-      },
-      "Owes too Much": {
-        "count": 3,
-        "color": "#D1F3EC"
-      },
-      "Hot": {
-        "count": 2,
-        "color": "#F7D1D0"
-      },
-      "Not Workable": {
-        "count": 2,
-        "color": "#D1F3EC"
       }
     }
   },
   "reps": {
     "Charles": {
-      "discoveries": 31,
-      "offers": 38,
-      "contracts": 5,
+      "discoveries": 0,
+      "offers": 0,
+      "contracts": 0,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 28,
-      "offers": 28,
-      "contracts": 4,
-      "revenue": 15000.0
+      "discoveries": 0,
+      "offers": 0,
+      "contracts": 0,
+      "revenue": 0.0
     }
   },
   "pipeline_by_agent": {
@@ -2445,7 +2486,7 @@
     }
   ],
   "sources": {
-    "ppc": 70,
+    "ppc": 1,
     "facebook": 0,
     "ppc_inbound_call": 19
   },

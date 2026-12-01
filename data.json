@@ -1,13 +1,13 @@
 {
   "report_date": "December 01, 2026",
-  "last_updated": "2026-12-01 09:12 EST",
+  "last_updated": "2026-12-01 10:17 EST",
   "google": {
-    "spend_mtd": 197.08,
-    "clicks_mtd": 3,
+    "spend_mtd": 222.13,
+    "clicks_mtd": 23,
     "crm_leads": 1,
     "crm_leads_today": 1,
-    "cpc": 65.69,
-    "cpl": 197.08,
+    "cpc": 9.66,
+    "cpl": 222.13,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 2.14,
-        "spend_today": 2.14,
-        "clicks": 1,
-        "cpc": 2.14,
+        "spend": 27.19,
+        "spend_today": 27.19,
+        "clicks": 21,
+        "cpc": 1.29,
         "crm_leads": 0,
-        "cpl": 197.08
+        "cpl": 222.13
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 2,
         "cpc": 97.47,
         "crm_leads": 0,
-        "cpl": 197.08
+        "cpl": 222.13
       }
     ]
   },
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 197.08
+      "spend": 222.13
     }
   },
   "reps_by_month": {
@@ -193,7 +193,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -204,10 +204,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -218,7 +218,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -1168,7 +1168,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 197.08
+    "2026-12": 222.13
   },
   "channel_by_month": {
     "2026-01": {
@@ -1534,7 +1534,7 @@
         "closed": 3,
         "status_breakdown": {
           "Cold": {
-            "count": 48,
+            "count": 49,
             "color": "#D2E4EB"
           },
           "Dead": {
@@ -1580,10 +1580,6 @@
           "Not Workable": {
             "count": 1,
             "color": "#D1F3EC"
-          },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
           }
         }
       }
@@ -2272,11 +2268,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 197.08,
+      "google_spend": 222.13,
       "meta_spend": 0,
       "ppc_leads": 1,
       "fb_leads": 0,
-      "google_cpc": 65.69,
+      "google_cpc": 9.66,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 1,

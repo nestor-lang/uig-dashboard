@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 12:22 EST",
+  "last_updated": "2026-12-02 13:27 EST",
   "google": {
-    "spend_mtd": 1260.92,
-    "clicks_mtd": 62,
+    "spend_mtd": 1267.94,
+    "clicks_mtd": 64,
     "crm_leads": 5,
     "crm_leads_today": 2,
-    "cpc": 20.34,
-    "cpl": 252.18,
+    "cpc": 19.81,
+    "cpl": 253.59,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 79.06,
-        "spend_today": 21.33,
-        "clicks": 49,
-        "cpc": 1.61,
+        "spend": 86.08,
+        "spend_today": 28.35,
+        "clicks": 51,
+        "cpc": 1.69,
         "crm_leads": 0,
-        "cpl": 252.18
+        "cpl": 253.59
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 13,
         "cpc": 90.91,
         "crm_leads": 0,
-        "cpl": 252.18
+        "cpl": 253.59
       }
     ]
   },
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1260.92
+      "spend": 1267.94
     }
   },
   "reps_by_month": {
@@ -193,7 +193,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -204,10 +204,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -218,7 +218,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -433,7 +433,7 @@
     },
     "2026-11": {
       "Charles": {
-        "leads": 31,
+        "leads": 32,
         "active": 21,
         "booked": 19,
         "offers": 38,
@@ -444,7 +444,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 31
+        "discoveries": 32
       },
       "Julian": {
         "leads": 28,
@@ -463,10 +463,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 3,
+        "leads": 4,
         "active": 1,
         "booked": 1,
-        "offers": 3,
+        "offers": 4,
         "accepted": 0,
         "available": 0,
         "pending": 0,
@@ -474,7 +474,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 3
+        "discoveries": 4
       },
       "Julian": {
         "leads": 4,
@@ -1191,7 +1191,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1260.92
+    "2026-12": 1267.94
   },
   "channel_by_month": {
     "2026-01": {
@@ -1719,7 +1719,7 @@
             "color": "#D1F3EC"
           },
           "Listed": {
-            "count": 4,
+            "count": 3,
             "color": "#C8C8C8"
           },
           "Not Workable": {
@@ -1733,6 +1733,10 @@
           "Closed": {
             "count": 1,
             "color": "#DCEBD8"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           }
         }
       }
@@ -2303,11 +2307,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1260.92,
+      "google_spend": 1267.94,
       "meta_spend": 0,
       "ppc_leads": 5,
       "fb_leads": 0,
-      "google_cpc": 20.34,
+      "google_cpc": 19.81,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 5,
@@ -2362,7 +2366,7 @@
   },
   "pipeline": {
     "new_leads_30d": 5,
-    "dispositioned_mtd": 7,
+    "dispositioned_mtd": 8,
     "hot": 8,
     "booked": 3,
     "offers": 2,
@@ -2420,8 +2424,8 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 3,
-      "offers": 3,
+      "discoveries": 4,
+      "offers": 4,
       "contracts": 0,
       "revenue": 0.0
     },

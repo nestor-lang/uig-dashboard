@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 13:27 EST",
+  "last_updated": "2026-12-02 14:32 EST",
   "google": {
-    "spend_mtd": 1267.94,
-    "clicks_mtd": 64,
-    "crm_leads": 5,
-    "crm_leads_today": 2,
-    "cpc": 19.81,
-    "cpl": 253.59,
+    "spend_mtd": 1272.86,
+    "clicks_mtd": 67,
+    "crm_leads": 6,
+    "crm_leads_today": 3,
+    "cpc": 19.0,
+    "cpl": 212.14,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 86.08,
-        "spend_today": 28.35,
-        "clicks": 51,
+        "spend": 91.0,
+        "spend_today": 33.26,
+        "clicks": 54,
         "cpc": 1.69,
         "crm_leads": 0,
-        "cpl": 253.59
+        "cpl": 212.14
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 13,
         "cpc": 90.91,
         "crm_leads": 0,
-        "cpl": 253.59
+        "cpl": 212.14
       }
     ]
   },
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1267.94
+      "spend": 1272.86
     }
   },
   "reps_by_month": {
@@ -1191,7 +1191,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1267.94
+    "2026-12": 1272.86
   },
   "channel_by_month": {
     "2026-01": {
@@ -1715,7 +1715,7 @@
             "color": "#F3F3F3"
           },
           "Owes too Much": {
-            "count": 7,
+            "count": 8,
             "color": "#D1F3EC"
           },
           "Listed": {
@@ -1733,10 +1733,6 @@
           "Closed": {
             "count": 1,
             "color": "#DCEBD8"
-          },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
           }
         }
       }
@@ -2246,7 +2242,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 23,
+            "count": 24,
             "color": "#D2E4EB"
           },
           "Listed": {
@@ -2262,7 +2258,7 @@
             "color": "#FFD5C2"
           },
           "Warm": {
-            "count": 6,
+            "count": 5,
             "color": "#F7F0C5"
           },
           "Dead": {
@@ -2307,15 +2303,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 1267.94,
+      "google_spend": 1272.86,
       "meta_spend": 0,
-      "ppc_leads": 5,
+      "ppc_leads": 6,
       "fb_leads": 0,
-      "google_cpc": 19.81,
+      "google_cpc": 19.0,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 5,
-        "active": 4,
+        "leads": 6,
+        "active": 5,
         "booked": 3,
         "offered": 2,
         "accepted": 1,
@@ -2326,13 +2322,13 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Need to Contact": {
+            "count": 2,
+            "color": "#FFD5C2"
+          },
           "Wrong Number": {
             "count": 1,
             "color": "#DCEBD8"
-          },
-          "Need to Contact": {
-            "count": 1,
-            "color": "#FFD5C2"
           },
           "Hot": {
             "count": 1,
@@ -2365,7 +2361,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 5,
+    "new_leads_30d": 6,
     "dispositioned_mtd": 8,
     "hot": 8,
     "booked": 3,
@@ -2388,8 +2384,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 5,
-    "active": 4,
+    "leads": 6,
+    "active": 5,
     "booked": 3,
     "offered": 2,
     "accepted": 49,
@@ -2400,13 +2396,13 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
+      "Need to Contact": {
+        "count": 2,
+        "color": "#FFD5C2"
+      },
       "Wrong Number": {
         "count": 1,
         "color": "#DCEBD8"
-      },
-      "Need to Contact": {
-        "count": 1,
-        "color": "#FFD5C2"
       },
       "Hot": {
         "count": 1,
@@ -2563,7 +2559,7 @@
     }
   ],
   "sources": {
-    "ppc": 5,
+    "ppc": 6,
     "facebook": 0,
     "ppc_inbound_call": 20
   },

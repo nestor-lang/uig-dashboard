@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 11:17 EST",
+  "last_updated": "2026-12-02 12:22 EST",
   "google": {
-    "spend_mtd": 1257.98,
-    "clicks_mtd": 61,
+    "spend_mtd": 1260.92,
+    "clicks_mtd": 62,
     "crm_leads": 5,
     "crm_leads_today": 2,
-    "cpc": 20.62,
-    "cpl": 251.6,
+    "cpc": 20.34,
+    "cpl": 252.18,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 76.12,
-        "spend_today": 18.38,
-        "clicks": 48,
-        "cpc": 1.59,
+        "spend": 79.06,
+        "spend_today": 21.33,
+        "clicks": 49,
+        "cpc": 1.61,
         "crm_leads": 0,
-        "cpl": 251.6
+        "cpl": 252.18
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 13,
         "cpc": 90.91,
         "crm_leads": 0,
-        "cpl": 251.6
+        "cpl": 252.18
       }
     ]
   },
@@ -43,10 +43,10 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 310023,
+  "potential_income": 235023,
   "assigned_income": 28442,
   "by_stage": {
-    "Initial Inspection Completed": 204832,
+    "Initial Inspection Completed": 129832,
     "Market Prep / Pre-Listing Marketing": 69070,
     "On Market": 18622,
     "New Deal - Unscheduled": 17500
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1257.98
+      "spend": 1260.92
     }
   },
   "reps_by_month": {
@@ -193,7 +193,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -204,10 +204,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -218,7 +218,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -971,7 +971,7 @@
             "dead": 1
           },
           "gp": {
-            "available": 204800,
+            "available": 129800,
             "dead": 12000
           },
           "total": 5
@@ -984,7 +984,7 @@
           "closed": 19
         },
         "gp": {
-          "available": 204590,
+          "available": 129590,
           "dead": 910177,
           "closed": 516341
         },
@@ -1121,7 +1121,7 @@
       "deals": [
         {
           "address": "2137 SW Imperial St, Port St. Lucie, FL 34987, USA",
-          "value": 101641,
+          "value": 26641,
           "status": "Available",
           "stage": "Initial Inspection Completed",
           "stage_color": "FFD5B8",
@@ -1173,7 +1173,7 @@
     "on_hold": 5,
     "closed": 42,
     "dead": 100,
-    "gp_available": 310022,
+    "gp_available": 235022,
     "gp_pending": 28442,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
@@ -1191,7 +1191,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1257.98
+    "2026-12": 1260.92
   },
   "channel_by_month": {
     "2026-01": {
@@ -2242,7 +2242,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 24,
+            "count": 23,
             "color": "#D2E4EB"
           },
           "Listed": {
@@ -2273,6 +2273,10 @@
             "count": 3,
             "color": "#D1F3EC"
           },
+          "Hot": {
+            "count": 2,
+            "color": "#F7D1D0"
+          },
           "Not Workable": {
             "count": 2,
             "color": "#D1F3EC"
@@ -2280,10 +2284,6 @@
           "No Longer Selling": {
             "count": 1,
             "color": "#F3F3F3"
-          },
-          "Hot": {
-            "count": 1,
-            "color": "#F7D1D0"
           }
         }
       },
@@ -2303,11 +2303,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1257.98,
+      "google_spend": 1260.92,
       "meta_spend": 0,
       "ppc_leads": 5,
       "fb_leads": 0,
-      "google_cpc": 20.62,
+      "google_cpc": 20.34,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 5,
@@ -2363,7 +2363,7 @@
   "pipeline": {
     "new_leads_30d": 5,
     "dispositioned_mtd": 7,
-    "hot": 7,
+    "hot": 8,
     "booked": 3,
     "offers": 2,
     "under_contract": 0,
@@ -2434,7 +2434,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 133874,
-    "Charles": 204591
+    "Charles": 129591
   },
   "agent_deals": [
     {
@@ -2509,7 +2509,7 @@
     },
     {
       "address": "2137 SW Imperial St, Port St. Lucie, FL 34987, USA",
-      "value": 101641,
+      "value": 26641,
       "status": "Available",
       "stage": "Initial Inspection Completed",
       "stage_color": "FFD5B8",

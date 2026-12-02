@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 16:42 EST",
+  "last_updated": "2026-12-02 17:47 EST",
   "google": {
-    "spend_mtd": 1285.41,
-    "clicks_mtd": 72,
+    "spend_mtd": 1387.31,
+    "clicks_mtd": 76,
     "crm_leads": 6,
     "crm_leads_today": 3,
-    "cpc": 17.85,
-    "cpl": 214.24,
+    "cpc": 18.25,
+    "cpl": 231.22,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 103.55,
-        "spend_today": 45.82,
-        "clicks": 59,
-        "cpc": 1.76,
+        "spend": 119.77,
+        "spend_today": 62.04,
+        "clicks": 61,
+        "cpc": 1.96,
         "crm_leads": 0,
-        "cpl": 214.24
+        "cpl": 231.22
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1181.86,
-        "spend_today": 516.36,
-        "clicks": 13,
-        "cpc": 90.91,
+        "spend": 1267.54,
+        "spend_today": 602.04,
+        "clicks": 15,
+        "cpc": 84.5,
         "crm_leads": 0,
-        "cpl": 214.24
+        "cpl": 231.22
       }
     ]
   },
@@ -49,7 +49,7 @@
     "Initial Inspection Completed": 105982,
     "Market Prep / Pre-Listing Marketing": 69070,
     "On Market": 18622,
-    "New Deal - Unscheduled": 17500
+    "Access Scheduled": 17500
   },
   "by_agent": {
     "West Virginia": 18567,
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1285.41
+      "spend": 1387.31
     }
   },
   "reps_by_month": {
@@ -193,7 +193,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -204,10 +204,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -218,7 +218,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -374,7 +374,7 @@
     "2026-09": {
       "Charles": {
         "leads": 50,
-        "active": 57,
+        "active": 56,
         "booked": 43,
         "offers": 54,
         "accepted": 7,
@@ -1191,7 +1191,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1285.41
+    "2026-12": 1387.31
   },
   "channel_by_month": {
     "2026-01": {
@@ -1443,7 +1443,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 41,
+            "count": 42,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1483,7 +1483,7 @@
             "color": "#DCEBD8"
           },
           "Warm": {
-            "count": 2,
+            "count": 1,
             "color": "#F7F0C5"
           }
         }
@@ -2065,7 +2065,7 @@
       },
       "pipeline_fb": {
         "leads": 173,
-        "active": 83,
+        "active": 82,
         "booked": 68,
         "offered": 64,
         "accepted": 8,
@@ -2230,7 +2230,7 @@
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 70,
-        "active": 42,
+        "active": 41,
         "booked": 37,
         "offered": 33,
         "accepted": 8,
@@ -2303,11 +2303,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1285.41,
+      "google_spend": 1387.31,
       "meta_spend": 0,
       "ppc_leads": 6,
       "fb_leads": 0,
-      "google_cpc": 17.85,
+      "google_cpc": 18.25,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 6,

@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 10:12 EST",
+  "last_updated": "2026-12-02 11:17 EST",
   "google": {
-    "spend_mtd": 866.26,
-    "clicks_mtd": 58,
+    "spend_mtd": 1257.98,
+    "clicks_mtd": 61,
     "crm_leads": 5,
-    "crm_leads_today": 1,
-    "cpc": 14.94,
-    "cpl": 173.25,
+    "crm_leads_today": 2,
+    "cpc": 20.62,
+    "cpl": 251.6,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 74.22,
-        "spend_today": 16.49,
-        "clicks": 47,
-        "cpc": 1.58,
+        "spend": 76.12,
+        "spend_today": 18.38,
+        "clicks": 48,
+        "cpc": 1.59,
         "crm_leads": 0,
-        "cpl": 173.25
+        "cpl": 251.6
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 792.04,
-        "spend_today": 126.54,
-        "clicks": 11,
-        "cpc": 72.0,
+        "spend": 1181.86,
+        "spend_today": 516.36,
+        "clicks": 13,
+        "cpc": 90.91,
         "crm_leads": 0,
-        "cpl": 173.25
+        "cpl": 251.6
       }
     ]
   },
@@ -43,13 +43,13 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 280023,
+  "potential_income": 310023,
   "assigned_income": 28442,
   "by_stage": {
     "Initial Inspection Completed": 204832,
     "Market Prep / Pre-Listing Marketing": 69070,
     "On Market": 18622,
-    "New Deal - Unscheduled": -12500
+    "New Deal - Unscheduled": 17500
   },
   "by_agent": {
     "West Virginia": 18567,
@@ -127,7 +127,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 866.26
+      "spend": 1257.98
     }
   },
   "reps_by_month": {
@@ -629,7 +629,7 @@
             "available": 1
           },
           "gp": {
-            "available": -12500
+            "available": 17500
           },
           "total": 1
         }
@@ -643,7 +643,7 @@
           "closed": 23
         },
         "gp": {
-          "available": 75432,
+          "available": 105432,
           "dead": 1258405,
           "on_hold": 175409,
           "pending": 28442,
@@ -790,7 +790,7 @@
       "deals": [
         {
           "address": "147 E View St, Galax, VA 24333, USA",
-          "value": -12500,
+          "value": 17500,
           "status": "Available",
           "stage": "New Deal - Unscheduled",
           "stage_color": "B8D0F5",
@@ -1173,7 +1173,7 @@
     "on_hold": 5,
     "closed": 42,
     "dead": 100,
-    "gp_available": 280022,
+    "gp_available": 310022,
     "gp_pending": 28442,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
@@ -1191,7 +1191,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 866.26
+    "2026-12": 1257.98
   },
   "channel_by_month": {
     "2026-01": {
@@ -2230,7 +2230,7 @@
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 70,
-        "active": 43,
+        "active": 42,
         "booked": 37,
         "offered": 33,
         "accepted": 8,
@@ -2249,13 +2249,13 @@
             "count": 10,
             "color": "#C8C8C8"
           },
-          "Need to Contact": {
-            "count": 8,
-            "color": "#FFD5C2"
-          },
           "Under Contract": {
             "count": 7,
             "color": "#DCEBD8"
+          },
+          "Need to Contact": {
+            "count": 7,
+            "color": "#FFD5C2"
           },
           "Warm": {
             "count": 6,
@@ -2276,6 +2276,10 @@
           "Not Workable": {
             "count": 2,
             "color": "#D1F3EC"
+          },
+          "No Longer Selling": {
+            "count": 1,
+            "color": "#F3F3F3"
           },
           "Hot": {
             "count": 1,
@@ -2299,15 +2303,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 866.26,
+      "google_spend": 1257.98,
       "meta_spend": 0,
       "ppc_leads": 5,
       "fb_leads": 0,
-      "google_cpc": 14.94,
+      "google_cpc": 20.62,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 5,
-        "active": 5,
+        "active": 4,
         "booked": 3,
         "offered": 2,
         "accepted": 1,
@@ -2318,8 +2322,12 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Wrong Number": {
+            "count": 1,
+            "color": "#DCEBD8"
+          },
           "Need to Contact": {
-            "count": 2,
+            "count": 1,
             "color": "#FFD5C2"
           },
           "Hot": {
@@ -2377,7 +2385,7 @@
   },
   "pipeline_ppc": {
     "leads": 5,
-    "active": 5,
+    "active": 4,
     "booked": 3,
     "offered": 2,
     "accepted": 49,
@@ -2388,8 +2396,12 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
+      "Wrong Number": {
+        "count": 1,
+        "color": "#DCEBD8"
+      },
       "Need to Contact": {
-        "count": 2,
+        "count": 1,
         "color": "#FFD5C2"
       },
       "Hot": {
@@ -2421,13 +2433,13 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 103874,
+    "Julian": 133874,
     "Charles": 204591
   },
   "agent_deals": [
     {
       "address": "147 E View St, Galax, VA 24333, USA",
-      "value": -12500,
+      "value": 17500,
       "status": "Available",
       "stage": "New Deal - Unscheduled",
       "stage_color": "B8D0F5",
@@ -2549,7 +2561,7 @@
   "sources": {
     "ppc": 5,
     "facebook": 0,
-    "ppc_inbound_call": 19
+    "ppc_inbound_call": 20
   },
   "hot_leads": [
     {

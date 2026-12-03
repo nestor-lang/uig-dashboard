@@ -1,13 +1,13 @@
 {
   "report_date": "December 03, 2026",
-  "last_updated": "2026-12-03 17:52 EST",
+  "last_updated": "2026-12-03 19:02 EST",
   "google": {
-    "spend_mtd": 2012.23,
-    "clicks_mtd": 108,
+    "spend_mtd": 1862.26,
+    "clicks_mtd": 107,
     "crm_leads": 10,
     "crm_leads_today": 3,
-    "cpc": 18.63,
-    "cpl": 201.22,
+    "cpc": 17.4,
+    "cpl": 186.23,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 85,
         "cpc": 2.07,
         "crm_leads": 0,
-        "cpl": 201.22
+        "cpl": 186.23
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1836.66,
-        "spend_today": 513.21,
-        "clicks": 23,
-        "cpc": 79.85,
+        "spend": 1686.69,
+        "spend_today": 363.24,
+        "clicks": 22,
+        "cpc": 76.67,
         "crm_leads": 0,
-        "cpl": 201.22
+        "cpl": 186.23
       }
     ]
   },
@@ -43,13 +43,13 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 38647,
+  "potential_income": 188647,
   "assigned_income": 60767,
   "by_stage": {
     "Market Prep / Pre-Listing Marketing": 113595,
     "Initial Inspection Completed": 43931,
     "On Market": 18622,
-    "New Deal - Unscheduled": -137500
+    "New Deal - Unscheduled": 12500
   },
   "by_agent": {
     "Virginia": 32325,
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 2012.23
+      "spend": 1862.26
     }
   },
   "reps_by_month": {
@@ -435,7 +435,7 @@
     "2026-11": {
       "Charles": {
         "leads": 32,
-        "active": 22,
+        "active": 21,
         "booked": 19,
         "offers": 38,
         "accepted": 5,
@@ -634,7 +634,7 @@
             "available": 2
           },
           "gp": {
-            "available": -120000
+            "available": 30000
           },
           "total": 2
         }
@@ -649,7 +649,7 @@
           "closed": 23
         },
         "gp": {
-          "available": -81593,
+          "available": 68407,
           "other": 12085,
           "dead": 1258405,
           "pending": 48682,
@@ -801,7 +801,7 @@
       "deals": [
         {
           "address": "17 Lamplighter Ln, Dover, DE 19904, USA",
-          "value": -137500,
+          "value": 12500,
           "status": "Available",
           "stage": "New Deal - Unscheduled",
           "stage_color": "B8D0F5",
@@ -1184,7 +1184,7 @@
     "on_hold": 5,
     "closed": 42,
     "dead": 100,
-    "gp_available": 38647,
+    "gp_available": 188647,
     "gp_pending": 48682,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
@@ -1202,7 +1202,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 2012.23
+    "2026-12": 1862.26
   },
   "channel_by_month": {
     "2026-01": {
@@ -2237,7 +2237,7 @@
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 70,
-        "active": 41,
+        "active": 40,
         "booked": 37,
         "offered": 33,
         "accepted": 7,
@@ -2253,7 +2253,7 @@
             "color": "#D2E4EB"
           },
           "Listed": {
-            "count": 10,
+            "count": 11,
             "color": "#C8C8C8"
           },
           "Under Contract": {
@@ -2261,7 +2261,7 @@
             "color": "#DCEBD8"
           },
           "Need to Contact": {
-            "count": 7,
+            "count": 6,
             "color": "#FFD5C2"
           },
           "Dead": {
@@ -2310,11 +2310,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 2012.23,
+      "google_spend": 1862.26,
       "meta_spend": 0,
       "ppc_leads": 10,
       "fb_leads": 0,
-      "google_cpc": 18.63,
+      "google_cpc": 17.4,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 10,
@@ -2448,13 +2448,13 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": -32911,
+    "Julian": 117089,
     "Charles": 120241
   },
   "agent_deals": [
     {
       "address": "17 Lamplighter Ln, Dover, DE 19904, USA",
-      "value": -137500,
+      "value": 12500,
       "status": "Available",
       "stage": "New Deal - Unscheduled",
       "stage_color": "B8D0F5",

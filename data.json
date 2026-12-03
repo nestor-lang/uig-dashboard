@@ -1,13 +1,13 @@
 {
-  "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 21:02 EST",
+  "report_date": "December 03, 2026",
+  "last_updated": "2026-12-03 09:12 EST",
   "google": {
-    "spend_mtd": 1443.23,
-    "clicks_mtd": 77,
-    "crm_leads": 6,
-    "crm_leads_today": 3,
-    "cpc": 18.74,
-    "cpl": 240.54,
+    "spend_mtd": 1506.03,
+    "clicks_mtd": 85,
+    "crm_leads": 7,
+    "crm_leads_today": 0,
+    "cpc": 17.72,
+    "cpl": 215.15,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 119.77,
-        "spend_today": 62.04,
-        "clicks": 61,
-        "cpc": 1.96,
+        "spend": 142.94,
+        "spend_today": 23.17,
+        "clicks": 67,
+        "cpc": 2.13,
         "crm_leads": 0,
-        "cpl": 240.54
+        "cpl": 215.15
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1323.45,
-        "spend_today": 657.95,
-        "clicks": 16,
-        "cpc": 82.72,
+        "spend": 1363.09,
+        "spend_today": 39.64,
+        "clicks": 18,
+        "cpc": 75.73,
         "crm_leads": 0,
-        "cpl": 240.54
+        "cpl": 215.15
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1443.23
+      "spend": 1506.03
     }
   },
   "reps_by_month": {
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -1180,7 +1180,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1443.23
+    "2026-12": 1506.03
   },
   "channel_by_month": {
     "2026-01": {
@@ -2288,15 +2288,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 1443.23,
+      "google_spend": 1506.03,
       "meta_spend": 0,
-      "ppc_leads": 6,
+      "ppc_leads": 7,
       "fb_leads": 0,
-      "google_cpc": 18.74,
+      "google_cpc": 17.72,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 6,
-        "active": 5,
+        "leads": 7,
+        "active": 6,
         "booked": 4,
         "offered": 4,
         "accepted": 1,
@@ -2307,6 +2307,10 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Need to Contact": {
+            "count": 2,
+            "color": "#FFD5C2"
+          },
           "Hot": {
             "count": 2,
             "color": "#F7D1D0"
@@ -2314,10 +2318,6 @@
           "Cold": {
             "count": 2,
             "color": "#D2E4EB"
-          },
-          "Need to Contact": {
-            "count": 1,
-            "color": "#FFD5C2"
           },
           "Wrong Number": {
             "count": 1,
@@ -2342,7 +2342,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 6,
+    "new_leads_30d": 7,
     "dispositioned_mtd": 9,
     "hot": 8,
     "booked": 4,
@@ -2365,8 +2365,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 6,
-    "active": 5,
+    "leads": 7,
+    "active": 6,
     "booked": 4,
     "offered": 4,
     "accepted": 47,
@@ -2377,6 +2377,10 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
+      "Need to Contact": {
+        "count": 2,
+        "color": "#FFD5C2"
+      },
       "Hot": {
         "count": 2,
         "color": "#F7D1D0"
@@ -2384,10 +2388,6 @@
       "Cold": {
         "count": 2,
         "color": "#D2E4EB"
-      },
-      "Need to Contact": {
-        "count": 1,
-        "color": "#FFD5C2"
       },
       "Wrong Number": {
         "count": 1,
@@ -2516,7 +2516,7 @@
     }
   ],
   "sources": {
-    "ppc": 6,
+    "ppc": 7,
     "facebook": 0,
     "ppc_inbound_call": 20
   },

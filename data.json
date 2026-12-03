@@ -1,13 +1,13 @@
 {
   "report_date": "December 03, 2026",
-  "last_updated": "2026-12-03 13:32 EST",
+  "last_updated": "2026-12-03 14:37 EST",
   "google": {
-    "spend_mtd": 1692.37,
-    "clicks_mtd": 95,
-    "crm_leads": 9,
-    "crm_leads_today": 2,
-    "cpc": 17.81,
-    "cpl": 188.04,
+    "spend_mtd": 1696.65,
+    "clicks_mtd": 98,
+    "crm_leads": 10,
+    "crm_leads_today": 3,
+    "cpc": 17.31,
+    "cpl": 169.67,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 155.65,
-        "spend_today": 35.87,
-        "clicks": 74,
-        "cpc": 2.1,
+        "spend": 159.93,
+        "spend_today": 37.68,
+        "clicks": 77,
+        "cpc": 2.08,
         "crm_leads": 0,
-        "cpl": 188.04
+        "cpl": 169.67
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 21,
         "cpc": 73.18,
         "crm_leads": 0,
-        "cpl": 188.04
+        "cpl": 169.67
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1692.37
+      "spend": 1694.17
     }
   },
   "reps_by_month": {
@@ -617,13 +617,15 @@
         "2026-11": {
           "counts": {
             "available": 1,
-            "other": 2,
-            "dead": 1
+            "other": 1,
+            "dead": 1,
+            "pending": 1
           },
           "gp": {
             "available": 19785,
-            "other": 32325,
-            "dead": 0
+            "other": 12085,
+            "dead": 0,
+            "pending": 20240
           },
           "total": 4
         },
@@ -640,18 +642,18 @@
       "all_time": {
         "counts": {
           "available": 3,
-          "other": 2,
+          "other": 1,
           "dead": 55,
+          "pending": 3,
           "on_hold": 5,
-          "pending": 2,
           "closed": 23
         },
         "gp": {
           "available": 55907,
-          "other": 32325,
+          "other": 12085,
           "dead": 1258405,
+          "pending": 48682,
           "on_hold": 175409,
-          "pending": 28442,
           "closed": 370420
         },
         "total": 90
@@ -659,8 +661,9 @@
       "channel_counts": {
         "ppc": {
           "available": 3,
-          "other": 2,
+          "other": 1,
           "dead": 13,
+          "pending": 1,
           "on_hold": 3,
           "closed": 6
         },
@@ -685,8 +688,9 @@
         "2026-11": {
           "ppc": {
             "available": 1,
-            "other": 2,
-            "dead": 1
+            "other": 1,
+            "dead": 1,
+            "pending": 1
           }
         },
         "2026-10": {
@@ -810,6 +814,15 @@
           "status": "Available",
           "stage": "Market Prep / Pre-Listing Marketing",
           "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-11"
+        },
+        {
+          "address": "7 Nichols Rd, Luray, VA 22835, USA",
+          "value": 20240,
+          "status": "Sent to Title",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-11"
         },
@@ -1158,12 +1171,12 @@
   },
   "pipeline_contracts": {
     "available": 8,
-    "pending": 2,
+    "pending": 3,
     "on_hold": 5,
     "closed": 42,
     "dead": 100,
     "gp_available": 176147,
-    "gp_pending": 28442,
+    "gp_pending": 48682,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
     "gp_dead": 2168582
@@ -1180,7 +1193,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1692.37
+    "2026-12": 1696.65
   },
   "channel_by_month": {
     "2026-01": {
@@ -2218,10 +2231,10 @@
         "active": 41,
         "booked": 37,
         "offered": 33,
-        "accepted": 6,
-        "under_contract": 6,
+        "accepted": 7,
+        "under_contract": 7,
         "contract_available": 5,
-        "contract_pending": 0,
+        "contract_pending": 1,
         "contract_closed": 0,
         "contract_dead": 1,
         "closed": 0,
@@ -2288,16 +2301,16 @@
       }
     },
     "2026-12": {
-      "google_spend": 1692.37,
+      "google_spend": 1696.65,
       "meta_spend": 0,
-      "ppc_leads": 9,
+      "ppc_leads": 10,
       "fb_leads": 0,
-      "google_cpc": 17.81,
+      "google_cpc": 17.31,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 9,
+        "leads": 10,
         "active": 7,
-        "booked": 4,
+        "booked": 5,
         "offered": 4,
         "accepted": 1,
         "under_contract": 1,
@@ -2311,21 +2324,21 @@
             "count": 3,
             "color": "#FFD5C2"
           },
-          "Hot": {
-            "count": 2,
-            "color": "#F7D1D0"
-          },
           "Cold": {
-            "count": 2,
+            "count": 3,
             "color": "#D2E4EB"
           },
           "Listed": {
-            "count": 1,
+            "count": 2,
             "color": "#C8C8C8"
           },
           "Wrong Number": {
             "count": 1,
             "color": "#DCEBD8"
+          },
+          "Hot": {
+            "count": 1,
+            "color": "#F7D1D0"
           }
         }
       },
@@ -2346,10 +2359,10 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 9,
+    "new_leads_30d": 10,
     "dispositioned_mtd": 9,
-    "hot": 7,
-    "booked": 4,
+    "hot": 6,
+    "booked": 5,
     "offers": 4,
     "under_contract": 0,
     "closed": 0
@@ -2369,14 +2382,14 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 9,
+    "leads": 10,
     "active": 7,
-    "booked": 4,
+    "booked": 5,
     "offered": 4,
-    "accepted": 47,
-    "under_contract": 47,
+    "accepted": 48,
+    "under_contract": 48,
     "contract_available": 7,
-    "contract_pending": 0,
+    "contract_pending": 1,
     "contract_closed": 13,
     "contract_dead": 27,
     "closed": 0,
@@ -2385,21 +2398,21 @@
         "count": 3,
         "color": "#FFD5C2"
       },
-      "Hot": {
-        "count": 2,
-        "color": "#F7D1D0"
-      },
       "Cold": {
-        "count": 2,
+        "count": 3,
         "color": "#D2E4EB"
       },
       "Listed": {
-        "count": 1,
+        "count": 2,
         "color": "#C8C8C8"
       },
       "Wrong Number": {
         "count": 1,
         "color": "#DCEBD8"
+      },
+      "Hot": {
+        "count": 1,
+        "color": "#F7D1D0"
       }
     }
   },
@@ -2418,7 +2431,7 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 84349,
+    "Julian": 104589,
     "Charles": 120241
   },
   "agent_deals": [
@@ -2438,6 +2451,16 @@
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-11",
+      "agent": "Julian"
+    },
+    {
+      "address": "7 Nichols Rd, Luray, VA 22835, USA",
+      "value": 20240,
+      "status": "Sent to Title",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-11",
       "agent": "Julian"
@@ -2524,7 +2547,7 @@
     }
   ],
   "sources": {
-    "ppc": 9,
+    "ppc": 10,
     "facebook": 0,
     "ppc_inbound_call": 21
   },
@@ -2554,9 +2577,9 @@
       "source": "PPC"
     },
     {
-      "name": "10819 GA-15",
-      "address": "10819 GA-15, Sparta, GA 31087, USA",
-      "phone": "(404) 219-3629",
+      "name": "2712 Bolling Terrace",
+      "address": "2712 Bolling Terrace, Richmond, VA 23223, USA",
+      "phone": "(704) 773-5432",
       "source": "PPC"
     }
   ],

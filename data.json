@@ -1,13 +1,13 @@
 {
   "report_date": "December 02, 2026",
-  "last_updated": "2026-12-02 18:52 EST",
+  "last_updated": "2026-12-02 19:57 EST",
   "google": {
-    "spend_mtd": 1387.31,
-    "clicks_mtd": 76,
+    "spend_mtd": 1443.23,
+    "clicks_mtd": 77,
     "crm_leads": 6,
     "crm_leads_today": 3,
-    "cpc": 18.25,
-    "cpl": 231.22,
+    "cpc": 18.74,
+    "cpl": 240.54,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 61,
         "cpc": 1.96,
         "crm_leads": 0,
-        "cpl": 231.22
+        "cpl": 240.54
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1267.54,
-        "spend_today": 602.04,
-        "clicks": 15,
-        "cpc": 84.5,
+        "spend": 1323.45,
+        "spend_today": 657.95,
+        "clicks": 16,
+        "cpc": 82.72,
         "crm_leads": 0,
-        "cpl": 231.22
+        "cpl": 240.54
       }
     ]
   },
@@ -43,15 +43,16 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 208473,
-  "assigned_income": 28442,
+  "potential_income": 176147,
+  "assigned_income": 60767,
   "by_stage": {
-    "Initial Inspection Completed": 103282,
+    "Initial Inspection Completed": 70956,
     "Market Prep / Pre-Listing Marketing": 69070,
     "On Market": 18622,
     "Access Scheduled": 17500
   },
   "by_agent": {
+    "Virginia": 32325,
     "West Virginia": 18567,
     "Georgia": 9875
   },
@@ -121,13 +122,13 @@
     },
     "2026-11": {
       "closed": 0.0,
-      "pending": 0.0,
+      "pending": 32325.47,
       "spend": 22281.47
     },
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1387.31
+      "spend": 1443.23
     }
   },
   "reps_by_month": {
@@ -452,11 +453,11 @@
         "booked": 18,
         "offers": 28,
         "accepted": 4,
-        "available": 4,
-        "pending": 0,
+        "available": 2,
+        "pending": 2,
         "dead": 0,
         "closed": 0,
-        "pending_income": 0.0,
+        "pending_income": 32325.47,
         "closed_revenue": 15000.0,
         "discoveries": 28
       }
@@ -615,11 +616,13 @@
         },
         "2026-11": {
           "counts": {
-            "available": 3,
+            "available": 1,
+            "other": 2,
             "dead": 1
           },
           "gp": {
-            "available": 52111,
+            "available": 19785,
+            "other": 32325,
             "dead": 0
           },
           "total": 4
@@ -636,14 +639,16 @@
       },
       "all_time": {
         "counts": {
-          "available": 5,
+          "available": 3,
+          "other": 2,
           "dead": 55,
           "on_hold": 5,
           "pending": 2,
           "closed": 23
         },
         "gp": {
-          "available": 88232,
+          "available": 55907,
+          "other": 32325,
           "dead": 1258405,
           "on_hold": 175409,
           "pending": 28442,
@@ -653,7 +658,8 @@
       },
       "channel_counts": {
         "ppc": {
-          "available": 5,
+          "available": 3,
+          "other": 2,
           "dead": 13,
           "on_hold": 3,
           "closed": 6
@@ -678,7 +684,8 @@
         },
         "2026-11": {
           "ppc": {
-            "available": 3,
+            "available": 1,
+            "other": 2,
             "dead": 1
           }
         },
@@ -803,24 +810,6 @@
           "status": "Available",
           "stage": "Market Prep / Pre-Listing Marketing",
           "stage_color": "CFFCC7",
-          "days_in_pipeline": 0,
-          "contract_month": "2026-11"
-        },
-        {
-          "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
-          "value": 12085,
-          "status": "Available",
-          "stage": "Initial Inspection Completed",
-          "stage_color": "FFD5B8",
-          "days_in_pipeline": 0,
-          "contract_month": "2026-11"
-        },
-        {
-          "address": "7 Nichols Rd, Luray, VA 22835, USA",
-          "value": 20240,
-          "status": "Available",
-          "stage": "Initial Inspection Completed",
-          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-11"
         },
@@ -1168,12 +1157,12 @@
     }
   },
   "pipeline_contracts": {
-    "available": 10,
+    "available": 8,
     "pending": 2,
     "on_hold": 5,
     "closed": 42,
     "dead": 100,
-    "gp_available": 208472,
+    "gp_available": 176147,
     "gp_pending": 28442,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
@@ -1191,7 +1180,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1387.31
+    "2026-12": 1443.23
   },
   "channel_by_month": {
     "2026-01": {
@@ -2229,9 +2218,9 @@
         "active": 41,
         "booked": 37,
         "offered": 33,
-        "accepted": 8,
-        "under_contract": 8,
-        "contract_available": 7,
+        "accepted": 6,
+        "under_contract": 6,
+        "contract_available": 5,
         "contract_pending": 0,
         "contract_closed": 0,
         "contract_dead": 1,
@@ -2299,11 +2288,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1387.31,
+      "google_spend": 1443.23,
       "meta_spend": 0,
       "ppc_leads": 6,
       "fb_leads": 0,
-      "google_cpc": 18.25,
+      "google_cpc": 18.74,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 6,
@@ -2380,9 +2369,9 @@
     "active": 5,
     "booked": 4,
     "offered": 4,
-    "accepted": 49,
-    "under_contract": 49,
-    "contract_available": 9,
+    "accepted": 47,
+    "under_contract": 47,
+    "contract_available": 7,
     "contract_pending": 0,
     "contract_closed": 13,
     "contract_dead": 27,
@@ -2421,7 +2410,7 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 116674,
+    "Julian": 84349,
     "Charles": 120241
   },
   "agent_deals": [
@@ -2441,26 +2430,6 @@
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",
-      "days_in_pipeline": 0,
-      "contract_month": "2026-11",
-      "agent": "Julian"
-    },
-    {
-      "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
-      "value": 12085,
-      "status": "Available",
-      "stage": "Initial Inspection Completed",
-      "stage_color": "FFD5B8",
-      "days_in_pipeline": 0,
-      "contract_month": "2026-11",
-      "agent": "Julian"
-    },
-    {
-      "address": "7 Nichols Rd, Luray, VA 22835, USA",
-      "value": 20240,
-      "status": "Available",
-      "stage": "Initial Inspection Completed",
-      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-11",
       "agent": "Julian"

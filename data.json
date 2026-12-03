@@ -1,13 +1,13 @@
 {
   "report_date": "December 03, 2026",
-  "last_updated": "2026-12-03 15:42 EST",
+  "last_updated": "2026-12-03 17:52 EST",
   "google": {
-    "spend_mtd": 1703.87,
-    "clicks_mtd": 101,
+    "spend_mtd": 2012.23,
+    "clicks_mtd": 108,
     "crm_leads": 10,
     "crm_leads_today": 3,
-    "cpc": 16.87,
-    "cpl": 170.39,
+    "cpc": 18.63,
+    "cpl": 201.22,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 167.15,
-        "spend_today": 47.38,
-        "clicks": 80,
-        "cpc": 2.09,
+        "spend": 175.57,
+        "spend_today": 55.79,
+        "clicks": 85,
+        "cpc": 2.07,
         "crm_leads": 0,
-        "cpl": 170.39
+        "cpl": 201.22
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1536.72,
-        "spend_today": 213.27,
-        "clicks": 21,
-        "cpc": 73.18,
+        "spend": 1836.66,
+        "spend_today": 513.21,
+        "clicks": 23,
+        "cpc": 79.85,
         "crm_leads": 0,
-        "cpl": 170.39
+        "cpl": 201.22
       }
     ]
   },
@@ -46,10 +46,9 @@
   "potential_income": 38647,
   "assigned_income": 60767,
   "by_stage": {
-    "Initial Inspection Completed": 70956,
-    "Market Prep / Pre-Listing Marketing": 69070,
+    "Market Prep / Pre-Listing Marketing": 113595,
+    "Initial Inspection Completed": 43931,
     "On Market": 18622,
-    "Access Scheduled": 17500,
     "New Deal - Unscheduled": -137500
   },
   "by_agent": {
@@ -129,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1703.87
+      "spend": 2012.23
     }
   },
   "reps_by_month": {
@@ -195,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -813,8 +812,8 @@
           "address": "147 E View St, Galax, VA 24333, USA",
           "value": 17500,
           "status": "Available",
-          "stage": "Access Scheduled",
-          "stage_color": "FAF2C4",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-12"
         },
@@ -1144,8 +1143,8 @@
           "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
           "value": 44525,
           "status": "Available",
-          "stage": "Initial Inspection Completed",
-          "stage_color": "FFD5B8",
+          "stage": "Market Prep / Pre-Listing Marketing",
+          "stage_color": "CFFCC7",
           "days_in_pipeline": 0,
           "contract_month": "2026-11"
         },
@@ -1203,7 +1202,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1703.87
+    "2026-12": 2012.23
   },
   "channel_by_month": {
     "2026-01": {
@@ -2250,7 +2249,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 25,
+            "count": 26,
             "color": "#D2E4EB"
           },
           "Listed": {
@@ -2269,13 +2268,13 @@
             "count": 5,
             "color": "#F3F3F3"
           },
-          "Warm": {
-            "count": 4,
-            "color": "#F7F0C5"
-          },
           "Wrong Number": {
             "count": 4,
             "color": "#DCEBD8"
+          },
+          "Warm": {
+            "count": 3,
+            "color": "#F7F0C5"
           },
           "Owes too Much": {
             "count": 3,
@@ -2311,11 +2310,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1703.87,
+      "google_spend": 2012.23,
       "meta_spend": 0,
       "ppc_leads": 10,
       "fb_leads": 0,
-      "google_cpc": 16.87,
+      "google_cpc": 18.63,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 10,
@@ -2467,8 +2466,8 @@
       "address": "147 E View St, Galax, VA 24333, USA",
       "value": 17500,
       "status": "Available",
-      "stage": "Access Scheduled",
-      "stage_color": "FAF2C4",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Julian"
@@ -2537,8 +2536,8 @@
       "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
       "value": 44525,
       "status": "Available",
-      "stage": "Initial Inspection Completed",
-      "stage_color": "FFD5B8",
+      "stage": "Market Prep / Pre-Listing Marketing",
+      "stage_color": "CFFCC7",
       "days_in_pipeline": 0,
       "contract_month": "2026-11",
       "agent": "Charles"

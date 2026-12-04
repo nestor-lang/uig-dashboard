@@ -1,13 +1,13 @@
 {
   "report_date": "December 04, 2026",
-  "last_updated": "2026-12-04 11:17 EST",
+  "last_updated": "2026-12-04 12:22 EST",
   "google": {
-    "spend_mtd": 1915.86,
-    "clicks_mtd": 123,
+    "spend_mtd": 2110.34,
+    "clicks_mtd": 126,
     "crm_leads": 10,
     "crm_leads_today": 0,
-    "cpc": 15.58,
-    "cpl": 191.59,
+    "cpc": 16.75,
+    "cpl": 211.03,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 224.55,
-        "spend_today": 48.98,
-        "clicks": 100,
-        "cpc": 2.25,
+        "spend": 225.75,
+        "spend_today": 50.19,
+        "clicks": 101,
+        "cpc": 2.24,
         "crm_leads": 0,
-        "cpl": 191.59
+        "cpl": 211.03
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 1691.31,
-        "spend_today": 0.0,
-        "clicks": 23,
-        "cpc": 73.54,
+        "spend": 1884.59,
+        "spend_today": 193.28,
+        "clicks": 25,
+        "cpc": 75.38,
         "crm_leads": 0,
-        "cpl": 191.59
+        "cpl": 211.03
       }
     ]
   },
@@ -43,10 +43,10 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 188647,
+  "potential_income": 168737,
   "assigned_income": 60767,
   "by_stage": {
-    "Market Prep / Pre-Listing Marketing": 113595,
+    "Market Prep / Pre-Listing Marketing": 93685,
     "Initial Inspection Completed": 43931,
     "On Market": 18622,
     "New Deal - Unscheduled": 12500
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 1915.86
+      "spend": 2110.34
     }
   },
   "reps_by_month": {
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -981,32 +981,37 @@
         },
         "2026-11": {
           "counts": {
-            "available": 4,
-            "dead": 1
+            "available": 3,
+            "dead": 1,
+            "on_hold": 1
           },
           "gp": {
-            "available": 120450,
-            "dead": 12000
+            "available": 100540,
+            "dead": 12000,
+            "on_hold": 19910
           },
           "total": 5
         }
       },
       "all_time": {
         "counts": {
-          "available": 5,
+          "available": 4,
           "dead": 45,
+          "on_hold": 1,
           "closed": 19
         },
         "gp": {
-          "available": 120240,
+          "available": 100330,
           "dead": 910177,
+          "on_hold": 19910,
           "closed": 516341
         },
         "total": 69
       },
       "channel_counts": {
         "ppc": {
-          "available": 4,
+          "available": 3,
+          "on_hold": 1,
           "dead": 14,
           "closed": 7
         },
@@ -1023,7 +1028,8 @@
       "by_month_channel_counts": {
         "2026-11": {
           "ppc": {
-            "available": 4
+            "available": 3,
+            "on_hold": 1
           },
           "fb": {
             "dead": 1
@@ -1161,15 +1167,6 @@
           "contract_month": "2026-11"
         },
         {
-          "address": "415 Belt Ave Apt D, St. Louis, MO 63112, USA",
-          "value": 19910,
-          "status": "Available",
-          "stage": "Market Prep / Pre-Listing Marketing",
-          "stage_color": "CFFCC7",
-          "days_in_pipeline": 0,
-          "contract_month": "2026-11"
-        },
-        {
           "address": "648 Choctaw Trail, Chattanooga, TN 37405, USA",
           "value": -209,
           "status": "Available",
@@ -1182,14 +1179,14 @@
     }
   },
   "pipeline_contracts": {
-    "available": 9,
+    "available": 8,
     "pending": 4,
-    "on_hold": 5,
+    "on_hold": 6,
     "closed": 42,
     "dead": 100,
-    "gp_available": 188647,
+    "gp_available": 168737,
     "gp_pending": 60767,
-    "gp_on_hold": 175409,
+    "gp_on_hold": 195319,
     "gp_closed": 886761,
     "gp_dead": 2168582
   },
@@ -1205,7 +1202,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 1915.86
+    "2026-12": 2110.34
   },
   "channel_by_month": {
     "2026-01": {
@@ -2243,9 +2240,9 @@
         "active": 40,
         "booked": 37,
         "offered": 33,
-        "accepted": 8,
-        "under_contract": 8,
-        "contract_available": 5,
+        "accepted": 7,
+        "under_contract": 7,
+        "contract_available": 4,
         "contract_pending": 2,
         "contract_closed": 0,
         "contract_dead": 1,
@@ -2313,11 +2310,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 1915.86,
+      "google_spend": 2110.34,
       "meta_spend": 0,
       "ppc_leads": 10,
       "fb_leads": 0,
-      "google_cpc": 15.58,
+      "google_cpc": 16.75,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 10,
@@ -2402,9 +2399,9 @@
     "active": 6,
     "booked": 4,
     "offered": 4,
-    "accepted": 50,
-    "under_contract": 50,
-    "contract_available": 8,
+    "accepted": 49,
+    "under_contract": 49,
+    "contract_available": 7,
     "contract_pending": 2,
     "contract_closed": 13,
     "contract_dead": 27,
@@ -2452,7 +2449,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 129174,
-    "Charles": 120241
+    "Charles": 100331
   },
   "agent_deals": [
     {
@@ -2558,16 +2555,6 @@
     {
       "address": "1035 Hinton Mill Rd, Boydton, VA 23917, USA",
       "value": 29374,
-      "status": "Available",
-      "stage": "Market Prep / Pre-Listing Marketing",
-      "stage_color": "CFFCC7",
-      "days_in_pipeline": 0,
-      "contract_month": "2026-11",
-      "agent": "Charles"
-    },
-    {
-      "address": "415 Belt Ave Apt D, St. Louis, MO 63112, USA",
-      "value": 19910,
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",

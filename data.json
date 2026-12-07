@@ -1,13 +1,13 @@
 {
   "report_date": "December 07, 2026",
-  "last_updated": "2026-12-07 10:17 EST",
+  "last_updated": "2026-12-07 11:22 EST",
   "google": {
-    "spend_mtd": 4428.19,
-    "clicks_mtd": 219,
+    "spend_mtd": 4482.11,
+    "clicks_mtd": 220,
     "crm_leads": 13,
     "crm_leads_today": 0,
-    "cpc": 20.22,
-    "cpl": 340.63,
+    "cpc": 20.37,
+    "cpl": 344.78,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 379.14,
-        "spend_today": 26.51,
+        "spend": 378.76,
+        "spend_today": 26.13,
         "clicks": 163,
-        "cpc": 2.33,
+        "cpc": 2.32,
         "crm_leads": 0,
-        "cpl": 340.63
+        "cpl": 344.78
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 4049.05,
-        "spend_today": 60.61,
-        "clicks": 56,
-        "cpc": 72.3,
+        "spend": 4103.35,
+        "spend_today": 114.91,
+        "clicks": 57,
+        "cpc": 71.99,
         "crm_leads": 0,
-        "cpl": 340.63
+        "cpl": 344.78
       }
     ]
   },
@@ -47,10 +47,9 @@
   "assigned_income": 87234,
   "by_stage": {
     "Market Prep / Pre-Listing Marketing": 93685,
-    "New Deal - Unscheduled": 23500,
+    "Access Scheduled": 36000,
     "On Market": 18622,
-    "Initial Inspection Completed": 17291,
-    "Access Scheduled": 12500
+    "Initial Inspection Completed": 17291
   },
   "by_agent": {
     "Virginia": 32325,
@@ -130,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 4428.19
+      "spend": 4482.11
     }
   },
   "reps_by_month": {
@@ -196,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -207,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -221,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -1166,8 +1165,8 @@
           "address": "150 Le Conte Hwy SW, Atlanta, GA 30331, USA",
           "value": 23500,
           "status": "Available",
-          "stage": "New Deal - Unscheduled",
-          "stage_color": "B8D0F5",
+          "stage": "Access Scheduled",
+          "stage_color": "FAF2C4",
           "days_in_pipeline": 0,
           "contract_month": "2026-12"
         },
@@ -1234,7 +1233,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 4428.19
+    "2026-12": 4482.11
   },
   "channel_by_month": {
     "2026-01": {
@@ -2277,11 +2276,11 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 27,
+            "count": 26,
             "color": "#D2E4EB"
           },
           "Listed": {
-            "count": 11,
+            "count": 12,
             "color": "#C8C8C8"
           },
           "Under Contract": {
@@ -2338,11 +2337,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 4428.19,
+      "google_spend": 4482.11,
       "meta_spend": 0,
       "ppc_leads": 13,
       "fb_leads": 0,
-      "google_cpc": 20.22,
+      "google_cpc": 20.37,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 13,
@@ -2564,8 +2563,8 @@
       "address": "150 Le Conte Hwy SW, Atlanta, GA 30331, USA",
       "value": 23500,
       "status": "Available",
-      "stage": "New Deal - Unscheduled",
-      "stage_color": "B8D0F5",
+      "stage": "Access Scheduled",
+      "stage_color": "FAF2C4",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Charles"

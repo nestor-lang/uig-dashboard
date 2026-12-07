@@ -1,13 +1,13 @@
 {
   "report_date": "December 07, 2026",
-  "last_updated": "2026-12-07 16:47 EST",
+  "last_updated": "2026-12-07 18:57 EST",
   "google": {
-    "spend_mtd": 5019.86,
-    "clicks_mtd": 234,
+    "spend_mtd": 5180.22,
+    "clicks_mtd": 238,
     "crm_leads": 14,
     "crm_leads_today": 1,
-    "cpc": 21.45,
-    "cpl": 358.56,
+    "cpc": 21.77,
+    "cpl": 370.02,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 170,
         "cpc": 2.5,
         "crm_leads": 0,
-        "cpl": 358.56
+        "cpl": 370.02
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 4594.37,
-        "spend_today": 605.93,
-        "clicks": 64,
-        "cpc": 71.79,
+        "spend": 4754.74,
+        "spend_today": 766.29,
+        "clicks": 68,
+        "cpc": 69.92,
         "crm_leads": 0,
-        "cpl": 358.56
+        "cpl": 370.02
       }
     ]
   },
@@ -40,16 +40,16 @@
     "crm_leads_today": 0,
     "cpc": null,
     "cpl_crm": null,
-    "cost_per_hot": 0.0,
+    "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": 185597,
+  "potential_income": 182997,
   "assigned_income": 87234,
   "by_stage": {
-    "Market Prep / Pre-Listing Marketing": 93685,
+    "Market Prep / Pre-Listing Marketing": 91135,
     "Access Scheduled": 56000,
     "On Market": 18622,
-    "Initial Inspection Completed": 17291
+    "Initial Inspection Completed": 17241
   },
   "by_agent": {
     "Virginia": 32325,
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 4960.83
+      "spend": 5180.22
     }
   },
   "reps_by_month": {
@@ -346,7 +346,7 @@
     "2026-08": {
       "Charles": {
         "leads": 51,
-        "active": 65,
+        "active": 64,
         "booked": 57,
         "offers": 51,
         "accepted": 5,
@@ -479,7 +479,7 @@
         "discoveries": 6
       },
       "Julian": {
-        "leads": 5,
+        "leads": 7,
         "active": 4,
         "booked": 3,
         "offers": 5,
@@ -490,7 +490,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 5
+        "discoveries": 7
       }
     }
   },
@@ -989,7 +989,7 @@
           },
           "gp": {
             "pending": 26641,
-            "available": 73899,
+            "available": 71349,
             "dead": 12000,
             "on_hold": 19910
           },
@@ -1014,7 +1014,7 @@
           "closed": 19
         },
         "gp": {
-          "available": 117190,
+          "available": 114640,
           "pending": 26641,
           "dead": 910177,
           "on_hold": 19910,
@@ -1193,7 +1193,7 @@
         },
         {
           "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
-          "value": 44525,
+          "value": 41975,
           "status": "Available",
           "stage": "Market Prep / Pre-Listing Marketing",
           "stage_color": "CFFCC7",
@@ -1227,7 +1227,7 @@
     "on_hold": 6,
     "closed": 42,
     "dead": 100,
-    "gp_available": 185547,
+    "gp_available": 182997,
     "gp_pending": 87235,
     "gp_on_hold": 195319,
     "gp_closed": 886761,
@@ -1245,7 +1245,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 5019.86
+    "2026-12": 5180.22
   },
   "channel_by_month": {
     "2026-01": {
@@ -1445,17 +1445,17 @@
             "count": 9,
             "color": "#C8C8C8"
           },
-          "Cold": {
+          "Listed": {
             "count": 7,
+            "color": "#C8C8C8"
+          },
+          "Cold": {
+            "count": 6,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
             "count": 6,
             "color": "#FFD5C2"
-          },
-          "Listed": {
-            "count": 6,
-            "color": "#C8C8C8"
           },
           "Wrong Number": {
             "count": 6,
@@ -1615,7 +1615,7 @@
         "closed": 3,
         "status_breakdown": {
           "Cold": {
-            "count": 48,
+            "count": 49,
             "color": "#D2E4EB"
           },
           "Dead": {
@@ -1661,10 +1661,6 @@
           "Warm": {
             "count": 1,
             "color": "#F7F0C5"
-          },
-          "Hot": {
-            "count": 1,
-            "color": "#F7D1D0"
           }
         }
       }
@@ -1745,7 +1741,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 58,
+            "count": 57,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1753,7 +1749,7 @@
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 17,
+            "count": 18,
             "color": "#F3F3F3"
           },
           "Wrong Number": {
@@ -1812,11 +1808,11 @@
         "closed": 3,
         "status_breakdown": {
           "Cold": {
-            "count": 16,
+            "count": 15,
             "color": "#D2E4EB"
           },
           "Dead": {
-            "count": 8,
+            "count": 9,
             "color": "#F3F3F3"
           },
           "Need to Contact": {
@@ -1871,7 +1867,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 66,
+            "count": 65,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1879,7 +1875,7 @@
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 22,
+            "count": 23,
             "color": "#F3F3F3"
           },
           "Sold": {
@@ -1934,11 +1930,11 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 19,
+            "count": 18,
             "color": "#D2E4EB"
           },
           "Listed": {
-            "count": 11,
+            "count": 12,
             "color": "#C8C8C8"
           },
           "Owes too Much": {
@@ -1981,7 +1977,7 @@
       },
       "pipeline_fb": {
         "leads": 228,
-        "active": 115,
+        "active": 114,
         "booked": 101,
         "offered": 91,
         "accepted": 4,
@@ -1993,7 +1989,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 67,
+            "count": 66,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2017,7 +2013,7 @@
             "color": "#F3F3F3"
           },
           "Sold": {
-            "count": 14,
+            "count": 15,
             "color": "#C8C8C8"
           },
           "Listed": {
@@ -2119,7 +2115,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 61,
+            "count": 60,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2127,7 +2123,7 @@
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 15,
+            "count": 16,
             "color": "#F3F3F3"
           },
           "Owes too Much": {
@@ -2284,7 +2280,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 27,
+            "count": 28,
             "color": "#D2E4EB"
           },
           "Listed": {
@@ -2311,10 +2307,6 @@
             "count": 4,
             "color": "#DCEBD8"
           },
-          "Hot": {
-            "count": 2,
-            "color": "#F7D1D0"
-          },
           "Not Workable": {
             "count": 2,
             "color": "#D1F3EC"
@@ -2322,6 +2314,10 @@
           "No Longer Selling": {
             "count": 1,
             "color": "#F3F3F3"
+          },
+          "Hot": {
+            "count": 1,
+            "color": "#F7D1D0"
           },
           "Warm": {
             "count": 1,
@@ -2345,11 +2341,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 5019.86,
+      "google_spend": 5180.22,
       "meta_spend": 0,
       "ppc_leads": 14,
       "fb_leads": 0,
-      "google_cpc": 21.45,
+      "google_cpc": 21.77,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 14,
@@ -2408,8 +2404,8 @@
   },
   "pipeline": {
     "new_leads_30d": 14,
-    "dispositioned_mtd": 11,
-    "hot": 4,
+    "dispositioned_mtd": 13,
+    "hot": 2,
     "booked": 4,
     "offers": 4,
     "under_contract": 0,
@@ -2476,7 +2472,7 @@
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 5,
+      "discoveries": 7,
       "offers": 5,
       "contracts": 2,
       "revenue": 0.0
@@ -2484,7 +2480,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 128950,
-    "Charles": 143831
+    "Charles": 141281
   },
   "agent_deals": [
     {
@@ -2599,7 +2595,7 @@
     },
     {
       "address": "380 Snyder Ln, Culpeper, VA 22701, USA",
-      "value": 44525,
+      "value": 41975,
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",
@@ -2635,12 +2631,6 @@
   },
   "hot_leads": [
     {
-      "name": "123 Columbia St",
-      "address": "123 Columbia St, Mobile, AL 36607, USA",
-      "phone": "(904) 307-3184",
-      "source": "Facebook - Inbound Call"
-    },
-    {
       "name": "203 Heritage Commons Dr",
       "address": "203 Heritage Commons Dr, Fredericksburg, VA 22405, USA",
       "phone": "(540) 498-6500",
@@ -2650,12 +2640,6 @@
       "name": "2712 Bolling Terrace",
       "address": "2712 Bolling Terrace, Richmond, VA 23223, USA",
       "phone": "(704) 773-5432",
-      "source": "PPC"
-    },
-    {
-      "name": "516 Jewel St",
-      "address": "516 Jewel St, Brooksville, FL 34601, USA",
-      "phone": "(813) 755-2694",
       "source": "PPC"
     }
   ],

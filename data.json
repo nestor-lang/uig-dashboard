@@ -1,13 +1,13 @@
 {
   "report_date": "December 07, 2026",
-  "last_updated": "2026-12-07 14:37 EST",
+  "last_updated": "2026-12-07 15:42 EST",
   "google": {
-    "spend_mtd": 4876.17,
-    "clicks_mtd": 231,
+    "spend_mtd": 4864.61,
+    "clicks_mtd": 232,
     "crm_leads": 14,
     "crm_leads_today": 1,
-    "cpc": 21.11,
-    "cpl": 348.3,
+    "cpc": 20.97,
+    "cpl": 347.47,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 437.05,
-        "spend_today": 84.43,
-        "clicks": 169,
-        "cpc": 2.59,
+        "spend": 425.49,
+        "spend_today": 72.86,
+        "clicks": 170,
+        "cpc": 2.5,
         "crm_leads": 0,
-        "cpl": 348.3
+        "cpl": 347.47
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 62,
         "cpc": 71.6,
         "crm_leads": 0,
-        "cpl": 348.3
+        "cpl": 347.47
       }
     ]
   },
@@ -43,11 +43,11 @@
     "cost_per_hot": 0.0,
     "campaigns": []
   },
-  "potential_income": 165597,
+  "potential_income": 185597,
   "assigned_income": 87234,
   "by_stage": {
     "Market Prep / Pre-Listing Marketing": 93685,
-    "Access Scheduled": 36000,
+    "Access Scheduled": 56000,
     "On Market": 18622,
     "Initial Inspection Completed": 17291
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 4876.17
+      "spend": 4864.61
     }
   },
   "reps_by_month": {
@@ -997,32 +997,37 @@
         },
         "2026-12": {
           "counts": {
-            "available": 1
+            "available": 2
           },
           "gp": {
-            "available": 23500
+            "available": 43500
           },
-          "total": 1
+          "total": 2
         }
       },
       "all_time": {
         "counts": {
-          "available": 4,
+          "available": 5,
           "pending": 1,
           "dead": 45,
           "on_hold": 1,
           "closed": 19
         },
         "gp": {
-          "available": 97190,
+          "available": 117190,
           "pending": 26641,
           "dead": 910177,
           "on_hold": 19910,
           "closed": 516341
         },
-        "total": 70
+        "total": 71
       },
       "channel_counts": {
+        "sms": {
+          "available": 2,
+          "dead": 11,
+          "closed": 8
+        },
         "fb": {
           "available": 1,
           "dead": 20,
@@ -1034,15 +1039,13 @@
           "on_hold": 1,
           "dead": 14,
           "closed": 7
-        },
-        "sms": {
-          "available": 1,
-          "dead": 11,
-          "closed": 8
         }
       },
       "by_month_channel_counts": {
         "2026-12": {
+          "sms": {
+            "available": 1
+          },
           "fb": {
             "available": 1
           }
@@ -1162,6 +1165,15 @@
       },
       "deals": [
         {
+          "address": "2716 Dillon St, Baltimore, MD 21224, USA",
+          "value": 20000,
+          "status": "Available",
+          "stage": "Access Scheduled",
+          "stage_color": "FAF2C4",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-12"
+        },
+        {
           "address": "150 Le Conte Hwy SW, Atlanta, GA 30331, USA",
           "value": 23500,
           "status": "Available",
@@ -1210,12 +1222,12 @@
     }
   },
   "pipeline_contracts": {
-    "available": 8,
+    "available": 9,
     "pending": 5,
     "on_hold": 6,
     "closed": 42,
     "dead": 100,
-    "gp_available": 165597,
+    "gp_available": 185597,
     "gp_pending": 87235,
     "gp_on_hold": 195319,
     "gp_closed": 886761,
@@ -1233,7 +1245,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 4876.17
+    "2026-12": 4864.61
   },
   "channel_by_month": {
     "2026-01": {
@@ -2333,11 +2345,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 4876.17,
+      "google_spend": 4864.61,
       "meta_spend": 0,
       "ppc_leads": 14,
       "fb_leads": 0,
-      "google_cpc": 21.11,
+      "google_cpc": 20.97,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 14,
@@ -2472,7 +2484,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 129000,
-    "Charles": 123831
+    "Charles": 143831
   },
   "agent_deals": [
     {
@@ -2554,6 +2566,16 @@
       "days_in_pipeline": 0,
       "contract_month": "2026-09",
       "agent": "Julian"
+    },
+    {
+      "address": "2716 Dillon St, Baltimore, MD 21224, USA",
+      "value": 20000,
+      "status": "Available",
+      "stage": "Access Scheduled",
+      "stage_color": "FAF2C4",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-12",
+      "agent": "Charles"
     },
     {
       "address": "150 Le Conte Hwy SW, Atlanta, GA 30331, USA",

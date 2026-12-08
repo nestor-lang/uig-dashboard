@@ -1,13 +1,13 @@
 {
   "report_date": "December 08, 2026",
-  "last_updated": "2026-12-08 10:17 EST",
+  "last_updated": "2026-12-08 12:27 EST",
   "google": {
-    "spend_mtd": 5503.83,
-    "clicks_mtd": 252,
-    "crm_leads": 15,
-    "crm_leads_today": 1,
-    "cpc": 21.84,
-    "cpl": 366.92,
+    "spend_mtd": 5518.02,
+    "clicks_mtd": 256,
+    "crm_leads": 16,
+    "crm_leads_today": 2,
+    "cpc": 21.55,
+    "cpl": 344.88,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 458.14,
-        "spend_today": 32.65,
-        "clicks": 181,
-        "cpc": 2.53,
+        "spend": 464.59,
+        "spend_today": 39.1,
+        "clicks": 183,
+        "cpc": 2.54,
         "crm_leads": 0,
-        "cpl": 366.92
+        "cpl": 344.88
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 5045.7,
-        "spend_today": 208.86,
-        "clicks": 71,
-        "cpc": 71.07,
+        "spend": 5053.43,
+        "spend_today": 216.59,
+        "clicks": 73,
+        "cpc": 69.23,
         "crm_leads": 0,
-        "cpl": 366.92
+        "cpl": 344.88
       }
     ]
   },
@@ -46,10 +46,10 @@
   "potential_income": 182997,
   "assigned_income": 87234,
   "by_stage": {
-    "Market Prep / Pre-Listing Marketing": 91135,
-    "Access Scheduled": 56000,
+    "Market Prep / Pre-Listing Marketing": 108585,
+    "Access Scheduled": 43500,
     "On Market": 18622,
-    "Initial Inspection Completed": 17241
+    "Initial Inspection Completed": 12291
   },
   "by_agent": {
     "Virginia": 32325,
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 5503.83
+      "spend": 5518.02
     }
   },
   "reps_by_month": {
@@ -376,7 +376,7 @@
     "2026-09": {
       "Charles": {
         "leads": 50,
-        "active": 55,
+        "active": 56,
         "booked": 43,
         "offers": 54,
         "accepted": 7,
@@ -406,7 +406,7 @@
     "2026-10": {
       "Charles": {
         "leads": 36,
-        "active": 24,
+        "active": 25,
         "booked": 23,
         "offers": 46,
         "accepted": 6,
@@ -466,7 +466,7 @@
     "2026-12": {
       "Charles": {
         "leads": 6,
-        "active": 1,
+        "active": 2,
         "booked": 1,
         "offers": 6,
         "accepted": 2,
@@ -482,7 +482,7 @@
         "leads": 8,
         "active": 5,
         "booked": 4,
-        "offers": 5,
+        "offers": 6,
         "accepted": 2,
         "available": 0,
         "pending": 0,
@@ -798,8 +798,8 @@
           "address": "17 Lamplighter Ln, Dover, DE 19904, USA",
           "value": 12500,
           "status": "Available",
-          "stage": "Access Scheduled",
-          "stage_color": "FAF2C4",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-12"
         },
@@ -807,8 +807,8 @@
           "address": "147 E View St, Galax, VA 24333, USA",
           "value": 17450,
           "status": "Available",
-          "stage": "Initial Inspection Completed",
-          "stage_color": "FFD5B8",
+          "stage": "Market Prep / Pre-Listing Marketing",
+          "stage_color": "CFFCC7",
           "days_in_pipeline": 0,
           "contract_month": "2026-12"
         },
@@ -1245,7 +1245,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 5503.83
+    "2026-12": 5518.02
   },
   "channel_by_month": {
     "2026-01": {
@@ -2103,7 +2103,7 @@
       },
       "pipeline_fb": {
         "leads": 173,
-        "active": 81,
+        "active": 82,
         "booked": 68,
         "offered": 64,
         "accepted": 8,
@@ -2166,7 +2166,7 @@
       "meta_cpc": 3.49,
       "pipeline_ppc": {
         "leads": 72,
-        "active": 36,
+        "active": 37,
         "booked": 34,
         "offered": 31,
         "accepted": 6,
@@ -2341,17 +2341,17 @@
       }
     },
     "2026-12": {
-      "google_spend": 5503.83,
+      "google_spend": 5518.02,
       "meta_spend": 0,
-      "ppc_leads": 15,
+      "ppc_leads": 16,
       "fb_leads": 0,
-      "google_cpc": 21.84,
+      "google_cpc": 21.55,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 15,
-        "active": 10,
+        "leads": 16,
+        "active": 11,
         "booked": 5,
-        "offered": 4,
+        "offered": 5,
         "accepted": 2,
         "under_contract": 2,
         "contract_available": 2,
@@ -2361,12 +2361,16 @@
         "closed": 0,
         "status_breakdown": {
           "Need to Contact": {
-            "count": 4,
+            "count": 5,
             "color": "#FFD5C2"
           },
           "Cold": {
             "count": 4,
             "color": "#D2E4EB"
+          },
+          "Hot": {
+            "count": 2,
+            "color": "#F7D1D0"
           },
           "Listed": {
             "count": 2,
@@ -2376,17 +2380,9 @@
             "count": 2,
             "color": "#DCEBD8"
           },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
-          },
           "Dead": {
             "count": 1,
             "color": "#F3F3F3"
-          },
-          "Hot": {
-            "count": 1,
-            "color": "#F7D1D0"
           }
         }
       },
@@ -2407,11 +2403,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 15,
+    "new_leads_30d": 16,
     "dispositioned_mtd": 14,
-    "hot": 2,
+    "hot": 3,
     "booked": 5,
-    "offers": 4,
+    "offers": 5,
     "under_contract": 0,
     "closed": 0
   },
@@ -2430,10 +2426,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 15,
-    "active": 10,
+    "leads": 16,
+    "active": 11,
     "booked": 5,
-    "offered": 4,
+    "offered": 5,
     "accepted": 49,
     "under_contract": 49,
     "contract_available": 6,
@@ -2443,12 +2439,16 @@
     "closed": 0,
     "status_breakdown": {
       "Need to Contact": {
-        "count": 4,
+        "count": 5,
         "color": "#FFD5C2"
       },
       "Cold": {
         "count": 4,
         "color": "#D2E4EB"
+      },
+      "Hot": {
+        "count": 2,
+        "color": "#F7D1D0"
       },
       "Listed": {
         "count": 2,
@@ -2458,17 +2458,9 @@
         "count": 2,
         "color": "#DCEBD8"
       },
-      "Warm": {
-        "count": 1,
-        "color": "#F7F0C5"
-      },
       "Dead": {
         "count": 1,
         "color": "#F3F3F3"
-      },
-      "Hot": {
-        "count": 1,
-        "color": "#F7D1D0"
       }
     }
   },
@@ -2481,7 +2473,7 @@
     },
     "Julian": {
       "discoveries": 8,
-      "offers": 5,
+      "offers": 6,
       "contracts": 2,
       "revenue": 0.0
     }
@@ -2495,8 +2487,8 @@
       "address": "17 Lamplighter Ln, Dover, DE 19904, USA",
       "value": 12500,
       "status": "Available",
-      "stage": "Access Scheduled",
-      "stage_color": "FAF2C4",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Julian"
@@ -2505,8 +2497,8 @@
       "address": "147 E View St, Galax, VA 24333, USA",
       "value": 17450,
       "status": "Available",
-      "stage": "Initial Inspection Completed",
-      "stage_color": "FFD5B8",
+      "stage": "Market Prep / Pre-Listing Marketing",
+      "stage_color": "CFFCC7",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Julian"
@@ -2633,11 +2625,17 @@
     }
   ],
   "sources": {
-    "ppc": 15,
+    "ppc": 16,
     "facebook": 0,
-    "ppc_inbound_call": 18
+    "ppc_inbound_call": 19
   },
   "hot_leads": [
+    {
+      "name": "1938 Fairview N Chatham",
+      "address": "1938 Fairview N Chatham, VA 24531",
+      "phone": "(434) 770-4485",
+      "source": "PPC"
+    },
     {
       "name": "203 Heritage Commons Dr",
       "address": "203 Heritage Commons Dr, Fredericksburg, VA 22405, USA",

@@ -1,13 +1,13 @@
 {
   "report_date": "December 09, 2026",
-  "last_updated": "2026-12-09 13:02 EST",
+  "last_updated": "2026-12-09 14:07 EST",
   "google": {
-    "spend_mtd": 6200.21,
-    "clicks_mtd": 286,
-    "crm_leads": 19,
-    "crm_leads_today": 0,
-    "cpc": 21.68,
-    "cpl": 326.33,
+    "spend_mtd": 6207.8,
+    "clicks_mtd": 288,
+    "crm_leads": 20,
+    "crm_leads_today": 1,
+    "cpc": 21.55,
+    "cpl": 310.39,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 496.46,
-        "spend_today": 12.43,
-        "clicks": 207,
-        "cpc": 2.4,
+        "spend": 504.05,
+        "spend_today": 20.02,
+        "clicks": 209,
+        "cpc": 2.41,
         "crm_leads": 0,
-        "cpl": 326.33
+        "cpl": 310.39
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 79,
         "cpc": 72.2,
         "crm_leads": 0,
-        "cpl": 326.33
+        "cpl": 310.39
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 6200.21
+      "spend": 6207.8
     }
   },
   "reps_by_month": {
@@ -467,7 +467,7 @@
         "leads": 9,
         "active": 3,
         "booked": 3,
-        "offers": 8,
+        "offers": 9,
         "accepted": 2,
         "available": 0,
         "pending": 0,
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 6200.21
+    "2026-12": 6207.8
   },
   "channel_by_month": {
     "2026-01": {
@@ -1614,7 +1614,7 @@
         "closed": 3,
         "status_breakdown": {
           "Cold": {
-            "count": 49,
+            "count": 50,
             "color": "#D2E4EB"
           },
           "Dead": {
@@ -1656,10 +1656,6 @@
           "Not Workable": {
             "count": 1,
             "color": "#D1F3EC"
-          },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
           }
         }
       }
@@ -2063,7 +2059,7 @@
             "color": "#D1F3EC"
           },
           "Listed": {
-            "count": 11,
+            "count": 10,
             "color": "#C8C8C8"
           },
           "Dead": {
@@ -2086,13 +2082,13 @@
             "count": 4,
             "color": "#F3F3F3"
           },
+          "Sold": {
+            "count": 3,
+            "color": "#C8C8C8"
+          },
           "Closed": {
             "count": 2,
             "color": "#DCEBD8"
-          },
-          "Sold": {
-            "count": 2,
-            "color": "#C8C8C8"
           },
           "Not Workable": {
             "count": 2,
@@ -2336,15 +2332,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 6200.21,
+      "google_spend": 6207.8,
       "meta_spend": 0,
-      "ppc_leads": 19,
+      "ppc_leads": 20,
       "fb_leads": 0,
-      "google_cpc": 21.68,
+      "google_cpc": 21.55,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 19,
-        "active": 12,
+        "leads": 20,
+        "active": 13,
         "booked": 8,
         "offered": 7,
         "accepted": 2,
@@ -2355,13 +2351,13 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Need to Contact": {
+            "count": 5,
+            "color": "#FFD5C2"
+          },
           "Cold": {
             "count": 5,
             "color": "#D2E4EB"
-          },
-          "Need to Contact": {
-            "count": 4,
-            "color": "#FFD5C2"
           },
           "Hot": {
             "count": 3,
@@ -2402,7 +2398,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 19,
+    "new_leads_30d": 20,
     "dispositioned_mtd": 18,
     "hot": 4,
     "booked": 8,
@@ -2425,8 +2421,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 19,
-    "active": 12,
+    "leads": 20,
+    "active": 13,
     "booked": 8,
     "offered": 7,
     "accepted": 49,
@@ -2437,13 +2433,13 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
+      "Need to Contact": {
+        "count": 5,
+        "color": "#FFD5C2"
+      },
       "Cold": {
         "count": 5,
         "color": "#D2E4EB"
-      },
-      "Need to Contact": {
-        "count": 4,
-        "color": "#FFD5C2"
       },
       "Hot": {
         "count": 3,
@@ -2470,7 +2466,7 @@
   "reps": {
     "Charles": {
       "discoveries": 9,
-      "offers": 8,
+      "offers": 9,
       "contracts": 2,
       "revenue": 0.0
     },
@@ -2628,7 +2624,7 @@
     }
   ],
   "sources": {
-    "ppc": 19,
+    "ppc": 20,
     "facebook": 0,
     "ppc_inbound_call": 21
   },

@@ -1,13 +1,13 @@
 {
   "report_date": "December 09, 2026",
-  "last_updated": "2026-12-09 18:27 EST",
+  "last_updated": "2026-12-09 19:32 EST",
   "google": {
     "spend_mtd": 6401.9,
     "clicks_mtd": 303,
-    "crm_leads": 20,
-    "crm_leads_today": 1,
+    "crm_leads": 23,
+    "crm_leads_today": 4,
     "cpc": 21.13,
-    "cpl": 320.1,
+    "cpl": 278.34,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,7 +20,7 @@
         "clicks": 215,
         "cpc": 2.49,
         "crm_leads": 0,
-        "cpl": 320.1
+        "cpl": 278.34
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 88,
         "cpc": 66.67,
         "crm_leads": 0,
-        "cpl": 320.1
+        "cpl": 278.34
       }
     ]
   },
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -465,7 +465,7 @@
     "2026-12": {
       "Charles": {
         "leads": 9,
-        "active": 3,
+        "active": 5,
         "booked": 3,
         "offers": 9,
         "accepted": 2,
@@ -479,7 +479,7 @@
       },
       "Julian": {
         "leads": 9,
-        "active": 6,
+        "active": 7,
         "booked": 5,
         "offers": 8,
         "accepted": 2,
@@ -1984,7 +1984,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 66,
+            "count": 65,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2026,6 +2026,10 @@
           "Closed": {
             "count": 1,
             "color": "#DCEBD8"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           }
         }
       }
@@ -2334,13 +2338,13 @@
     "2026-12": {
       "google_spend": 6401.9,
       "meta_spend": 0,
-      "ppc_leads": 20,
+      "ppc_leads": 23,
       "fb_leads": 0,
       "google_cpc": 21.13,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 20,
-        "active": 13,
+        "leads": 23,
+        "active": 16,
         "booked": 8,
         "offered": 7,
         "accepted": 2,
@@ -2359,6 +2363,10 @@
             "count": 5,
             "color": "#D2E4EB"
           },
+          "Dead": {
+            "count": 4,
+            "color": "#F3F3F3"
+          },
           "Hot": {
             "count": 3,
             "color": "#F7D1D0"
@@ -2374,10 +2382,6 @@
           "Warm": {
             "count": 1,
             "color": "#F7F0C5"
-          },
-          "Dead": {
-            "count": 1,
-            "color": "#F3F3F3"
           }
         }
       },
@@ -2398,7 +2402,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 20,
+    "new_leads_30d": 23,
     "dispositioned_mtd": 18,
     "hot": 4,
     "booked": 8,
@@ -2421,8 +2425,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 20,
-    "active": 13,
+    "leads": 23,
+    "active": 16,
     "booked": 8,
     "offered": 7,
     "accepted": 49,
@@ -2441,6 +2445,10 @@
         "count": 5,
         "color": "#D2E4EB"
       },
+      "Dead": {
+        "count": 4,
+        "color": "#F3F3F3"
+      },
       "Hot": {
         "count": 3,
         "color": "#F7D1D0"
@@ -2456,10 +2464,6 @@
       "Warm": {
         "count": 1,
         "color": "#F7F0C5"
-      },
-      "Dead": {
-        "count": 1,
-        "color": "#F3F3F3"
       }
     }
   },
@@ -2624,9 +2628,9 @@
     }
   ],
   "sources": {
-    "ppc": 20,
+    "ppc": 23,
     "facebook": 0,
-    "ppc_inbound_call": 21
+    "ppc_inbound_call": 24
   },
   "hot_leads": [
     {

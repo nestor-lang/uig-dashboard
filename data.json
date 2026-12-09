@@ -1,13 +1,13 @@
 {
   "report_date": "December 09, 2026",
-  "last_updated": "2026-12-09 14:07 EST",
+  "last_updated": "2026-12-09 15:12 EST",
   "google": {
-    "spend_mtd": 6207.8,
-    "clicks_mtd": 288,
+    "spend_mtd": 6239.01,
+    "clicks_mtd": 292,
     "crm_leads": 20,
     "crm_leads_today": 1,
-    "cpc": 21.55,
-    "cpl": 310.39,
+    "cpc": 21.37,
+    "cpl": 311.95,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 504.05,
-        "spend_today": 20.02,
-        "clicks": 209,
-        "cpc": 2.41,
+        "spend": 513.99,
+        "spend_today": 29.97,
+        "clicks": 212,
+        "cpc": 2.42,
         "crm_leads": 0,
-        "cpl": 310.39
+        "cpl": 311.95
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 5703.76,
-        "spend_today": 196.8,
-        "clicks": 79,
-        "cpc": 72.2,
+        "spend": 5725.02,
+        "spend_today": 218.06,
+        "clicks": 80,
+        "cpc": 71.56,
         "crm_leads": 0,
-        "cpl": 310.39
+        "cpl": 311.95
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 6207.8
+      "spend": 6239.01
     }
   },
   "reps_by_month": {
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 6207.8
+    "2026-12": 6239.01
   },
   "channel_by_month": {
     "2026-01": {
@@ -1496,7 +1496,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 42,
+            "count": 41,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1515,13 +1515,13 @@
             "count": 14,
             "color": "#F3F3F3"
           },
+          "No Longer Selling": {
+            "count": 11,
+            "color": "#F3F3F3"
+          },
           "Wrong Number": {
             "count": 10,
             "color": "#DCEBD8"
-          },
-          "No Longer Selling": {
-            "count": 10,
-            "color": "#F3F3F3"
           },
           "Listed": {
             "count": 9,
@@ -1614,7 +1614,7 @@
         "closed": 3,
         "status_breakdown": {
           "Cold": {
-            "count": 50,
+            "count": 49,
             "color": "#D2E4EB"
           },
           "Dead": {
@@ -1626,7 +1626,7 @@
             "color": "#FFD5C2"
           },
           "Sold": {
-            "count": 19,
+            "count": 20,
             "color": "#C8C8C8"
           },
           "Wrong Number": {
@@ -2332,11 +2332,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 6207.8,
+      "google_spend": 6239.01,
       "meta_spend": 0,
       "ppc_leads": 20,
       "fb_leads": 0,
-      "google_cpc": 21.55,
+      "google_cpc": 21.37,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 20,

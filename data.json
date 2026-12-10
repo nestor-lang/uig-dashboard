@@ -1,13 +1,13 @@
 {
   "report_date": "December 10, 2026",
-  "last_updated": "2026-12-10 12:27 EST",
+  "last_updated": "2026-12-10 13:32 EST",
   "google": {
-    "spend_mtd": 6812.1,
-    "clicks_mtd": 318,
-    "crm_leads": 23,
-    "crm_leads_today": 3,
-    "cpc": 21.42,
-    "cpl": 296.18,
+    "spend_mtd": 6989.54,
+    "clicks_mtd": 325,
+    "crm_leads": 21,
+    "crm_leads_today": 1,
+    "cpc": 21.51,
+    "cpl": 332.84,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 548.92,
-        "spend_today": 13.73,
-        "clicks": 227,
-        "cpc": 2.42,
+        "spend": 551.9,
+        "spend_today": 16.71,
+        "clicks": 231,
+        "cpc": 2.39,
         "crm_leads": 0,
-        "cpl": 296.18
+        "cpl": 332.84
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 6263.19,
-        "spend_today": 21.62,
-        "clicks": 91,
-        "cpc": 68.83,
+        "spend": 6437.65,
+        "spend_today": 196.08,
+        "clicks": 94,
+        "cpc": 68.49,
         "crm_leads": 0,
-        "cpl": 296.18
+        "cpl": 332.84
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 6812.1
+      "spend": 6989.54
     }
   },
   "reps_by_month": {
@@ -479,9 +479,9 @@
       },
       "Julian": {
         "leads": 10,
-        "active": 8,
+        "active": 7,
         "booked": 6,
-        "offers": 8,
+        "offers": 9,
         "accepted": 2,
         "available": 0,
         "pending": 0,
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 6812.1
+    "2026-12": 6989.54
   },
   "channel_by_month": {
     "2026-01": {
@@ -2336,17 +2336,17 @@
       }
     },
     "2026-12": {
-      "google_spend": 6812.1,
+      "google_spend": 6989.54,
       "meta_spend": 0,
-      "ppc_leads": 23,
+      "ppc_leads": 21,
       "fb_leads": 0,
-      "google_cpc": 21.42,
+      "google_cpc": 21.51,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 23,
-        "active": 16,
+        "leads": 21,
+        "active": 14,
         "booked": 9,
-        "offered": 7,
+        "offered": 8,
         "accepted": 2,
         "under_contract": 2,
         "contract_available": 2,
@@ -2356,7 +2356,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 6,
+            "count": 7,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2364,12 +2364,8 @@
             "color": "#FFD5C2"
           },
           "Hot": {
-            "count": 4,
-            "color": "#F7D1D0"
-          },
-          "Dead": {
             "count": 3,
-            "color": "#F3F3F3"
+            "color": "#F7D1D0"
           },
           "Wrong Number": {
             "count": 3,
@@ -2378,6 +2374,10 @@
           "Listed": {
             "count": 2,
             "color": "#C8C8C8"
+          },
+          "Dead": {
+            "count": 1,
+            "color": "#F3F3F3"
           }
         }
       },
@@ -2398,11 +2398,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 23,
+    "new_leads_30d": 21,
     "dispositioned_mtd": 19,
-    "hot": 5,
+    "hot": 4,
     "booked": 9,
-    "offers": 7,
+    "offers": 8,
     "under_contract": 0,
     "closed": 0
   },
@@ -2421,10 +2421,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 23,
-    "active": 16,
+    "leads": 21,
+    "active": 14,
     "booked": 9,
-    "offered": 7,
+    "offered": 8,
     "accepted": 49,
     "under_contract": 49,
     "contract_available": 6,
@@ -2434,7 +2434,7 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 6,
+        "count": 7,
         "color": "#D2E4EB"
       },
       "Need to Contact": {
@@ -2442,12 +2442,8 @@
         "color": "#FFD5C2"
       },
       "Hot": {
-        "count": 4,
-        "color": "#F7D1D0"
-      },
-      "Dead": {
         "count": 3,
-        "color": "#F3F3F3"
+        "color": "#F7D1D0"
       },
       "Wrong Number": {
         "count": 3,
@@ -2456,6 +2452,10 @@
       "Listed": {
         "count": 2,
         "color": "#C8C8C8"
+      },
+      "Dead": {
+        "count": 1,
+        "color": "#F3F3F3"
       }
     }
   },
@@ -2468,7 +2468,7 @@
     },
     "Julian": {
       "discoveries": 10,
-      "offers": 8,
+      "offers": 9,
       "contracts": 2,
       "revenue": 0.0
     }
@@ -2620,9 +2620,9 @@
     }
   ],
   "sources": {
-    "ppc": 23,
+    "ppc": 21,
     "facebook": 0,
-    "ppc_inbound_call": 22
+    "ppc_inbound_call": 20
   },
   "hot_leads": [
     {
@@ -2635,12 +2635,6 @@
       "name": "1938 Fairview North Rd",
       "address": "1938 Fairview North Rd, Chatham, VA 24531, USA",
       "phone": "(434) 770-4485",
-      "source": "PPC"
-    },
-    {
-      "name": "7979 W 112th St",
-      "address": "7979 W 112th St, Grant, MI 49327, USA",
-      "phone": "(231) 670-4420",
       "source": "PPC"
     },
     {

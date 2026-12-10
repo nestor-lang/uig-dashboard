@@ -1,13 +1,13 @@
 {
   "report_date": "December 10, 2026",
-  "last_updated": "2026-12-10 15:42 EST",
+  "last_updated": "2026-12-10 16:47 EST",
   "google": {
-    "spend_mtd": 7007.13,
-    "clicks_mtd": 335,
+    "spend_mtd": 7030.79,
+    "clicks_mtd": 339,
     "crm_leads": 21,
     "crm_leads_today": 1,
-    "cpc": 20.92,
-    "cpl": 333.67,
+    "cpc": 20.74,
+    "cpl": 334.8,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 562.04,
-        "spend_today": 26.85,
-        "clicks": 240,
-        "cpc": 2.34,
+        "spend": 565.43,
+        "spend_today": 30.24,
+        "clicks": 243,
+        "cpc": 2.33,
         "crm_leads": 0,
-        "cpl": 333.67
+        "cpl": 334.8
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 6445.09,
-        "spend_today": 203.52,
-        "clicks": 95,
-        "cpc": 67.84,
+        "spend": 6465.36,
+        "spend_today": 223.8,
+        "clicks": 96,
+        "cpc": 67.35,
         "crm_leads": 0,
-        "cpl": 333.67
+        "cpl": 334.8
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 7007.13
+      "spend": 7029.12
     }
   },
   "reps_by_month": {
@@ -465,7 +465,7 @@
     "2026-12": {
       "Charles": {
         "leads": 9,
-        "active": 4,
+        "active": 3,
         "booked": 3,
         "offers": 9,
         "accepted": 2,
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 7007.13
+    "2026-12": 7030.79
   },
   "channel_by_month": {
     "2026-01": {
@@ -2113,15 +2113,15 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 59,
+            "count": 58,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 48,
+            "count": 49,
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 16,
+            "count": 17,
             "color": "#F3F3F3"
           },
           "Owes too Much": {
@@ -2132,12 +2132,12 @@
             "count": 12,
             "color": "#DCEBD8"
           },
-          "Listed": {
+          "Sold": {
             "count": 8,
             "color": "#C8C8C8"
           },
-          "Sold": {
-            "count": 8,
+          "Listed": {
+            "count": 7,
             "color": "#C8C8C8"
           },
           "No Longer Selling": {
@@ -2339,15 +2339,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 7007.13,
+      "google_spend": 7030.79,
       "meta_spend": 0,
       "ppc_leads": 21,
       "fb_leads": 0,
-      "google_cpc": 20.92,
+      "google_cpc": 20.74,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 21,
-        "active": 14,
+        "active": 13,
         "booked": 9,
         "offered": 8,
         "accepted": 2,
@@ -2362,17 +2362,17 @@
             "count": 7,
             "color": "#D2E4EB"
           },
+          "Wrong Number": {
+            "count": 4,
+            "color": "#DCEBD8"
+          },
           "Need to Contact": {
-            "count": 5,
+            "count": 4,
             "color": "#FFD5C2"
           },
           "Hot": {
             "count": 3,
             "color": "#F7D1D0"
-          },
-          "Wrong Number": {
-            "count": 3,
-            "color": "#DCEBD8"
           },
           "Listed": {
             "count": 2,
@@ -2425,7 +2425,7 @@
   },
   "pipeline_ppc": {
     "leads": 21,
-    "active": 14,
+    "active": 13,
     "booked": 9,
     "offered": 8,
     "accepted": 50,
@@ -2440,17 +2440,17 @@
         "count": 7,
         "color": "#D2E4EB"
       },
+      "Wrong Number": {
+        "count": 4,
+        "color": "#DCEBD8"
+      },
       "Need to Contact": {
-        "count": 5,
+        "count": 4,
         "color": "#FFD5C2"
       },
       "Hot": {
         "count": 3,
         "color": "#F7D1D0"
-      },
-      "Wrong Number": {
-        "count": 3,
-        "color": "#DCEBD8"
       },
       "Listed": {
         "count": 2,

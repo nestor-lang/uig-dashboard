@@ -1,13 +1,13 @@
 {
   "report_date": "December 10, 2026",
-  "last_updated": "2026-12-10 11:22 EST",
+  "last_updated": "2026-12-10 12:27 EST",
   "google": {
-    "spend_mtd": 6788.89,
-    "clicks_mtd": 315,
-    "crm_leads": 24,
-    "crm_leads_today": 1,
-    "cpc": 21.55,
-    "cpl": 282.87,
+    "spend_mtd": 6812.1,
+    "clicks_mtd": 318,
+    "crm_leads": 23,
+    "crm_leads_today": 3,
+    "cpc": 21.42,
+    "cpl": 296.18,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 547.32,
-        "spend_today": 12.13,
-        "clicks": 225,
-        "cpc": 2.43,
+        "spend": 548.92,
+        "spend_today": 13.73,
+        "clicks": 227,
+        "cpc": 2.42,
         "crm_leads": 0,
-        "cpl": 282.87
+        "cpl": 296.18
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 6241.57,
-        "spend_today": 0.0,
-        "clicks": 90,
-        "cpc": 69.35,
+        "spend": 6263.19,
+        "spend_today": 21.62,
+        "clicks": 91,
+        "cpc": 68.83,
         "crm_leads": 0,
-        "cpl": 282.87
+        "cpl": 296.18
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 6788.89
+      "spend": 6812.1
     }
   },
   "reps_by_month": {
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -375,7 +375,7 @@
     "2026-09": {
       "Charles": {
         "leads": 50,
-        "active": 56,
+        "active": 55,
         "booked": 43,
         "offers": 54,
         "accepted": 7,
@@ -465,7 +465,7 @@
     "2026-12": {
       "Charles": {
         "leads": 9,
-        "active": 5,
+        "active": 4,
         "booked": 3,
         "offers": 9,
         "accepted": 2,
@@ -478,9 +478,9 @@
         "discoveries": 9
       },
       "Julian": {
-        "leads": 9,
+        "leads": 10,
         "active": 8,
-        "booked": 5,
+        "booked": 6,
         "offers": 8,
         "accepted": 2,
         "available": 0,
@@ -489,7 +489,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 9
+        "discoveries": 10
       }
     }
   },
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 6788.89
+    "2026-12": 6812.1
   },
   "channel_by_month": {
     "2026-01": {
@@ -2102,7 +2102,7 @@
       },
       "pipeline_fb": {
         "leads": 173,
-        "active": 82,
+        "active": 81,
         "booked": 68,
         "offered": 64,
         "accepted": 8,
@@ -2336,16 +2336,16 @@
       }
     },
     "2026-12": {
-      "google_spend": 6788.89,
+      "google_spend": 6812.1,
       "meta_spend": 0,
-      "ppc_leads": 24,
+      "ppc_leads": 23,
       "fb_leads": 0,
-      "google_cpc": 21.55,
+      "google_cpc": 21.42,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 24,
-        "active": 17,
-        "booked": 8,
+        "leads": 23,
+        "active": 16,
+        "booked": 9,
         "offered": 7,
         "accepted": 2,
         "under_contract": 2,
@@ -2359,17 +2359,17 @@
             "count": 6,
             "color": "#D2E4EB"
           },
-          "Dead": {
-            "count": 5,
-            "color": "#F3F3F3"
-          },
           "Need to Contact": {
             "count": 5,
             "color": "#FFD5C2"
           },
           "Hot": {
-            "count": 3,
+            "count": 4,
             "color": "#F7D1D0"
+          },
+          "Dead": {
+            "count": 3,
+            "color": "#F3F3F3"
           },
           "Wrong Number": {
             "count": 3,
@@ -2398,10 +2398,10 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 24,
-    "dispositioned_mtd": 18,
-    "hot": 4,
-    "booked": 8,
+    "new_leads_30d": 23,
+    "dispositioned_mtd": 19,
+    "hot": 5,
+    "booked": 9,
     "offers": 7,
     "under_contract": 0,
     "closed": 0
@@ -2421,9 +2421,9 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 24,
-    "active": 17,
-    "booked": 8,
+    "leads": 23,
+    "active": 16,
+    "booked": 9,
     "offered": 7,
     "accepted": 49,
     "under_contract": 49,
@@ -2437,17 +2437,17 @@
         "count": 6,
         "color": "#D2E4EB"
       },
-      "Dead": {
-        "count": 5,
-        "color": "#F3F3F3"
-      },
       "Need to Contact": {
         "count": 5,
         "color": "#FFD5C2"
       },
       "Hot": {
-        "count": 3,
+        "count": 4,
         "color": "#F7D1D0"
+      },
+      "Dead": {
+        "count": 3,
+        "color": "#F3F3F3"
       },
       "Wrong Number": {
         "count": 3,
@@ -2467,7 +2467,7 @@
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 9,
+      "discoveries": 10,
       "offers": 8,
       "contracts": 2,
       "revenue": 0.0
@@ -2620,9 +2620,9 @@
     }
   ],
   "sources": {
-    "ppc": 24,
+    "ppc": 23,
     "facebook": 0,
-    "ppc_inbound_call": 23
+    "ppc_inbound_call": 22
   },
   "hot_leads": [
     {
@@ -2635,6 +2635,12 @@
       "name": "1938 Fairview North Rd",
       "address": "1938 Fairview North Rd, Chatham, VA 24531, USA",
       "phone": "(434) 770-4485",
+      "source": "PPC"
+    },
+    {
+      "name": "7979 W 112th St",
+      "address": "7979 W 112th St, Grant, MI 49327, USA",
+      "phone": "(231) 670-4420",
       "source": "PPC"
     },
     {

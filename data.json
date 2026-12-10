@@ -1,13 +1,13 @@
 {
   "report_date": "December 10, 2026",
-  "last_updated": "2026-12-10 10:17 EST",
+  "last_updated": "2026-12-10 11:22 EST",
   "google": {
-    "spend_mtd": 6788.45,
-    "clicks_mtd": 314,
+    "spend_mtd": 6788.89,
+    "clicks_mtd": 315,
     "crm_leads": 24,
     "crm_leads_today": 1,
-    "cpc": 21.62,
-    "cpl": 282.85,
+    "cpc": 21.55,
+    "cpl": 282.87,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 546.87,
-        "spend_today": 11.69,
-        "clicks": 224,
-        "cpc": 2.44,
+        "spend": 547.32,
+        "spend_today": 12.13,
+        "clicks": 225,
+        "cpc": 2.43,
         "crm_leads": 0,
-        "cpl": 282.85
+        "cpl": 282.87
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 90,
         "cpc": 69.35,
         "crm_leads": 0,
-        "cpl": 282.85
+        "cpl": 282.87
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 6788.43
+      "spend": 6788.89
     }
   },
   "reps_by_month": {
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 6788.45
+    "2026-12": 6788.89
   },
   "channel_by_month": {
     "2026-01": {
@@ -2336,11 +2336,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 6788.45,
+      "google_spend": 6788.89,
       "meta_spend": 0,
       "ppc_leads": 24,
       "fb_leads": 0,
-      "google_cpc": 21.62,
+      "google_cpc": 21.55,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 24,
@@ -2355,6 +2355,10 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Cold": {
+            "count": 6,
+            "color": "#D2E4EB"
+          },
           "Dead": {
             "count": 5,
             "color": "#F3F3F3"
@@ -2362,10 +2366,6 @@
           "Need to Contact": {
             "count": 5,
             "color": "#FFD5C2"
-          },
-          "Cold": {
-            "count": 5,
-            "color": "#D2E4EB"
           },
           "Hot": {
             "count": 3,
@@ -2378,10 +2378,6 @@
           "Listed": {
             "count": 2,
             "color": "#C8C8C8"
-          },
-          "Warm": {
-            "count": 1,
-            "color": "#F7F0C5"
           }
         }
       },
@@ -2437,6 +2433,10 @@
     "contract_dead": 27,
     "closed": 0,
     "status_breakdown": {
+      "Cold": {
+        "count": 6,
+        "color": "#D2E4EB"
+      },
       "Dead": {
         "count": 5,
         "color": "#F3F3F3"
@@ -2444,10 +2444,6 @@
       "Need to Contact": {
         "count": 5,
         "color": "#FFD5C2"
-      },
-      "Cold": {
-        "count": 5,
-        "color": "#D2E4EB"
       },
       "Hot": {
         "count": 3,
@@ -2460,10 +2456,6 @@
       "Listed": {
         "count": 2,
         "color": "#C8C8C8"
-      },
-      "Warm": {
-        "count": 1,
-        "color": "#F7F0C5"
       }
     }
   },

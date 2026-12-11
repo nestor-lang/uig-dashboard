@@ -1,13 +1,13 @@
 {
   "report_date": "December 11, 2026",
-  "last_updated": "2026-12-11 12:02 EST",
+  "last_updated": "2026-12-11 14:02 EST",
   "google": {
-    "spend_mtd": 7296.31,
-    "clicks_mtd": 367,
+    "spend_mtd": 7340.84,
+    "clicks_mtd": 377,
     "crm_leads": 23,
     "crm_leads_today": 2,
-    "cpc": 19.88,
-    "cpl": 317.23,
+    "cpc": 19.47,
+    "cpl": 319.17,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 606.54,
-        "spend_today": 11.0,
-        "clicks": 265,
-        "cpc": 2.29,
+        "spend": 614.2,
+        "spend_today": 18.66,
+        "clicks": 272,
+        "cpc": 2.26,
         "crm_leads": 0,
-        "cpl": 317.23
+        "cpl": 319.17
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 6689.76,
-        "spend_today": 56.33,
-        "clicks": 102,
-        "cpc": 65.59,
+        "spend": 6726.64,
+        "spend_today": 93.21,
+        "clicks": 105,
+        "cpc": 64.06,
         "crm_leads": 0,
-        "cpl": 317.23
+        "cpl": 319.17
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 7296.31
+      "spend": 7337.11
     }
   },
   "reps_by_month": {
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 7296.31
+    "2026-12": 7340.84
   },
   "channel_by_month": {
     "2026-01": {
@@ -1928,7 +1928,7 @@
             "color": "#D2E4EB"
           },
           "Listed": {
-            "count": 12,
+            "count": 11,
             "color": "#C8C8C8"
           },
           "Owes too Much": {
@@ -1940,7 +1940,7 @@
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 5,
+            "count": 6,
             "color": "#F3F3F3"
           },
           "Wrong Number": {
@@ -2335,11 +2335,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 7296.31,
+      "google_spend": 7340.84,
       "meta_spend": 0,
       "ppc_leads": 23,
       "fb_leads": 0,
-      "google_cpc": 19.88,
+      "google_cpc": 19.47,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 23,
@@ -2359,16 +2359,16 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 6,
+            "count": 5,
             "color": "#FFD5C2"
+          },
+          "Hot": {
+            "count": 4,
+            "color": "#F7D1D0"
           },
           "Wrong Number": {
             "count": 4,
             "color": "#DCEBD8"
-          },
-          "Hot": {
-            "count": 3,
-            "color": "#F7D1D0"
           },
           "Listed": {
             "count": 2,
@@ -2399,7 +2399,7 @@
   "pipeline": {
     "new_leads_30d": 23,
     "dispositioned_mtd": 20,
-    "hot": 4,
+    "hot": 5,
     "booked": 9,
     "offers": 8,
     "under_contract": 0,
@@ -2437,16 +2437,16 @@
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 6,
+        "count": 5,
         "color": "#FFD5C2"
+      },
+      "Hot": {
+        "count": 4,
+        "color": "#F7D1D0"
       },
       "Wrong Number": {
         "count": 4,
         "color": "#DCEBD8"
-      },
-      "Hot": {
-        "count": 3,
-        "color": "#F7D1D0"
       },
       "Listed": {
         "count": 2,
@@ -2624,6 +2624,12 @@
     "ppc_inbound_call": 20
   },
   "hot_leads": [
+    {
+      "name": "877 Swan Ridge Rd",
+      "address": "877 Swan Ridge Rd, Charlottesville, VA 22903, USA",
+      "phone": "(434) 409-4816",
+      "source": "PPC"
+    },
     {
       "name": "1013 Bobwhite Rd",
       "address": "1013 Bobwhite Rd, Amherst, VA 24521, USA",

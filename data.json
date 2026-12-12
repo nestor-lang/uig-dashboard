@@ -1,13 +1,13 @@
 {
   "report_date": "December 12, 2026",
-  "last_updated": "2026-12-12 15:42 EST",
+  "last_updated": "2026-12-12 16:47 EST",
   "google": {
-    "spend_mtd": 8374.3,
-    "clicks_mtd": 419,
-    "crm_leads": 26,
-    "crm_leads_today": 0,
-    "cpc": 19.99,
-    "cpl": 322.09,
+    "spend_mtd": 8440.63,
+    "clicks_mtd": 422,
+    "crm_leads": 27,
+    "crm_leads_today": 1,
+    "cpc": 20.0,
+    "cpl": 312.62,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 303,
         "cpc": 2.34,
         "crm_leads": 0,
-        "cpl": 322.09
+        "cpl": 312.62
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 7666.68,
-        "spend_today": 343.58,
-        "clicks": 116,
-        "cpc": 66.09,
+        "spend": 7733.01,
+        "spend_today": 409.91,
+        "clicks": 119,
+        "cpc": 64.98,
         "crm_leads": 0,
-        "cpl": 322.09
+        "cpl": 312.62
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 8374.3
+      "spend": 8431.64
     }
   },
   "reps_by_month": {
@@ -465,7 +465,7 @@
     "2026-12": {
       "Charles": {
         "leads": 10,
-        "active": 4,
+        "active": 5,
         "booked": 3,
         "offers": 11,
         "accepted": 2,
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 8374.3
+    "2026-12": 8440.63
   },
   "channel_by_month": {
     "2026-01": {
@@ -2335,15 +2335,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 8374.3,
+      "google_spend": 8440.63,
       "meta_spend": 0,
-      "ppc_leads": 26,
+      "ppc_leads": 27,
       "fb_leads": 0,
-      "google_cpc": 19.99,
+      "google_cpc": 20.0,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 26,
-        "active": 17,
+        "leads": 27,
+        "active": 18,
         "booked": 9,
         "offered": 8,
         "accepted": 2,
@@ -2355,7 +2355,7 @@
         "closed": 0,
         "status_breakdown": {
           "Need to Contact": {
-            "count": 7,
+            "count": 8,
             "color": "#FFD5C2"
           },
           "Cold": {
@@ -2397,7 +2397,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 26,
+    "new_leads_30d": 27,
     "dispositioned_mtd": 21,
     "hot": 5,
     "booked": 9,
@@ -2420,8 +2420,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 26,
-    "active": 17,
+    "leads": 27,
+    "active": 18,
     "booked": 9,
     "offered": 8,
     "accepted": 50,
@@ -2433,7 +2433,7 @@
     "closed": 0,
     "status_breakdown": {
       "Need to Contact": {
-        "count": 7,
+        "count": 8,
         "color": "#FFD5C2"
       },
       "Cold": {
@@ -2619,7 +2619,7 @@
     }
   ],
   "sources": {
-    "ppc": 26,
+    "ppc": 27,
     "facebook": 0,
     "ppc_inbound_call": 21
   },

@@ -1,13 +1,13 @@
 {
   "report_date": "December 13, 2026",
-  "last_updated": "2026-12-13 17:52 EST",
+  "last_updated": "2026-12-13 18:57 EST",
   "google": {
     "spend_mtd": 10123.59,
     "clicks_mtd": 464,
-    "crm_leads": 31,
-    "crm_leads_today": 4,
+    "crm_leads": 32,
+    "crm_leads_today": 5,
     "cpc": 21.82,
-    "cpl": 326.57,
+    "cpl": 316.36,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,7 +20,7 @@
         "clicks": 324,
         "cpc": 2.38,
         "crm_leads": 0,
-        "cpl": 326.57
+        "cpl": 316.36
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 140,
         "cpc": 66.81,
         "crm_leads": 0,
-        "cpl": 326.57
+        "cpl": 316.36
       }
     ]
   },
@@ -2337,13 +2337,13 @@
     "2026-12": {
       "google_spend": 10123.59,
       "meta_spend": 0,
-      "ppc_leads": 31,
+      "ppc_leads": 32,
       "fb_leads": 0,
       "google_cpc": 21.82,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 31,
-        "active": 22,
+        "leads": 32,
+        "active": 23,
         "booked": 9,
         "offered": 8,
         "accepted": 2,
@@ -2355,7 +2355,7 @@
         "closed": 0,
         "status_breakdown": {
           "Need to Contact": {
-            "count": 12,
+            "count": 13,
             "color": "#FFD5C2"
           },
           "Cold": {
@@ -2397,7 +2397,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 31,
+    "new_leads_30d": 32,
     "dispositioned_mtd": 21,
     "hot": 5,
     "booked": 9,
@@ -2420,8 +2420,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 31,
-    "active": 22,
+    "leads": 32,
+    "active": 23,
     "booked": 9,
     "offered": 8,
     "accepted": 50,
@@ -2433,7 +2433,7 @@
     "closed": 0,
     "status_breakdown": {
       "Need to Contact": {
-        "count": 12,
+        "count": 13,
         "color": "#FFD5C2"
       },
       "Cold": {
@@ -2619,9 +2619,9 @@
     }
   ],
   "sources": {
-    "ppc": 31,
+    "ppc": 32,
     "facebook": 0,
-    "ppc_inbound_call": 21
+    "ppc_inbound_call": 22
   },
   "hot_leads": [
     {

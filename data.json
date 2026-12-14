@@ -1,13 +1,13 @@
 {
   "report_date": "December 14, 2026",
-  "last_updated": "2026-12-14 14:37 EST",
+  "last_updated": "2026-12-14 16:02 EST",
   "google": {
-    "spend_mtd": 10525.62,
-    "clicks_mtd": 489,
-    "crm_leads": 30,
-    "crm_leads_today": 0,
-    "cpc": 21.52,
-    "cpl": 350.85,
+    "spend_mtd": 10697.53,
+    "clicks_mtd": 496,
+    "crm_leads": 31,
+    "crm_leads_today": 1,
+    "cpc": 21.57,
+    "cpl": 345.08,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 809.24,
-        "spend_today": 38.39,
-        "clicks": 344,
+        "spend": 819.75,
+        "spend_today": 48.9,
+        "clicks": 349,
         "cpc": 2.35,
         "crm_leads": 0,
-        "cpl": 350.85
+        "cpl": 345.08
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 9716.39,
-        "spend_today": 363.65,
-        "clicks": 145,
-        "cpc": 67.01,
+        "spend": 9877.78,
+        "spend_today": 525.04,
+        "clicks": 147,
+        "cpc": 67.2,
         "crm_leads": 0,
-        "cpl": 350.85
+        "cpl": 345.08
       }
     ]
   },
@@ -43,16 +43,16 @@
     "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": 182997,
-  "assigned_income": 99022,
+  "potential_income": 169997,
+  "assigned_income": 91060,
   "by_stage": {
     "On Market": 89971,
-    "Market Prep / Pre-Listing Marketing": 57235,
+    "Market Prep / Pre-Listing Marketing": 44235,
     "Initial Inspection Completed": 35791
   },
   "by_agent": {
     "Florida": 38428,
-    "Virginia": 32325,
+    "Virginia": 24363,
     "West Virginia": 18393,
     "Georgia": 9875
   },
@@ -122,13 +122,13 @@
     },
     "2026-11": {
       "closed": 0.0,
-      "pending": 70753.5,
+      "pending": 62791.5,
       "spend": 22281.47
     },
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 10525.62
+      "spend": 10697.53
     }
   },
   "reps_by_month": {
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -457,7 +457,7 @@
         "pending": 2,
         "dead": 0,
         "closed": 0,
-        "pending_income": 32325.47,
+        "pending_income": 24363.47,
         "closed_revenue": 15000.0,
         "discoveries": 28
       }
@@ -465,7 +465,7 @@
     "2026-12": {
       "Charles": {
         "leads": 13,
-        "active": 7,
+        "active": 6,
         "booked": 6,
         "offers": 15,
         "accepted": 2,
@@ -622,7 +622,7 @@
           },
           "gp": {
             "available": 19785,
-            "pending": 32325,
+            "pending": 24363,
             "dead": 0
           },
           "total": 4
@@ -632,7 +632,7 @@
             "available": 2
           },
           "gp": {
-            "available": 29950
+            "available": 16950
           },
           "total": 2
         }
@@ -646,8 +646,8 @@
           "closed": 23
         },
         "gp": {
-          "available": 68357,
-          "pending": 60594,
+          "available": 55357,
+          "pending": 52632,
           "dead": 1258405,
           "on_hold": 175409,
           "closed": 370420
@@ -804,7 +804,7 @@
         },
         {
           "address": "147 E View St, Galax, VA 24333, USA",
-          "value": 17450,
+          "value": 4450,
           "status": "Available",
           "stage": "Market Prep / Pre-Listing Marketing",
           "stage_color": "CFFCC7",
@@ -822,7 +822,7 @@
         },
         {
           "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
-          "value": 12085,
+          "value": 4123,
           "status": "Sent to Title",
           "stage": "Initial Inspection Completed",
           "stage_color": "FFD5B8",
@@ -1221,8 +1221,8 @@
     "on_hold": 5,
     "closed": 42,
     "dead": 101,
-    "gp_available": 182997,
-    "gp_pending": 99022,
+    "gp_available": 169997,
+    "gp_pending": 91060,
     "gp_on_hold": 175409,
     "gp_closed": 886761,
     "gp_dead": 2188492
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 10525.62
+    "2026-12": 10697.53
   },
   "channel_by_month": {
     "2026-01": {
@@ -2335,15 +2335,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 10525.62,
+      "google_spend": 10697.53,
       "meta_spend": 0,
-      "ppc_leads": 30,
+      "ppc_leads": 31,
       "fb_leads": 0,
-      "google_cpc": 21.52,
+      "google_cpc": 21.57,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 30,
-        "active": 21,
+        "leads": 31,
+        "active": 20,
         "booked": 12,
         "offered": 11,
         "accepted": 2,
@@ -2354,25 +2354,25 @@
         "contract_dead": 0,
         "closed": 0,
         "status_breakdown": {
+          "Cold": {
+            "count": 9,
+            "color": "#D2E4EB"
+          },
           "Need to Contact": {
             "count": 9,
             "color": "#FFD5C2"
-          },
-          "Cold": {
-            "count": 8,
-            "color": "#D2E4EB"
           },
           "Wrong Number": {
             "count": 5,
             "color": "#DCEBD8"
           },
-          "Hot": {
-            "count": 4,
-            "color": "#F7D1D0"
-          },
           "Listed": {
-            "count": 2,
+            "count": 3,
             "color": "#C8C8C8"
+          },
+          "Hot": {
+            "count": 3,
+            "color": "#F7D1D0"
           },
           "Warm": {
             "count": 1,
@@ -2401,9 +2401,9 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 30,
+    "new_leads_30d": 31,
     "dispositioned_mtd": 25,
-    "hot": 5,
+    "hot": 4,
     "booked": 12,
     "offers": 11,
     "under_contract": 0,
@@ -2424,8 +2424,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 30,
-    "active": 21,
+    "leads": 31,
+    "active": 20,
     "booked": 12,
     "offered": 11,
     "accepted": 50,
@@ -2436,25 +2436,25 @@
     "contract_dead": 28,
     "closed": 0,
     "status_breakdown": {
+      "Cold": {
+        "count": 9,
+        "color": "#D2E4EB"
+      },
       "Need to Contact": {
         "count": 9,
         "color": "#FFD5C2"
-      },
-      "Cold": {
-        "count": 8,
-        "color": "#D2E4EB"
       },
       "Wrong Number": {
         "count": 5,
         "color": "#DCEBD8"
       },
-      "Hot": {
-        "count": 4,
-        "color": "#F7D1D0"
-      },
       "Listed": {
-        "count": 2,
+        "count": 3,
         "color": "#C8C8C8"
+      },
+      "Hot": {
+        "count": 3,
+        "color": "#F7D1D0"
       },
       "Warm": {
         "count": 1,
@@ -2481,7 +2481,7 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 128950,
+    "Julian": 107988,
     "Charles": 153068
   },
   "agent_deals": [
@@ -2497,7 +2497,7 @@
     },
     {
       "address": "147 E View St, Galax, VA 24333, USA",
-      "value": 17450,
+      "value": 4450,
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",
@@ -2517,7 +2517,7 @@
     },
     {
       "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
-      "value": 12085,
+      "value": 4123,
       "status": "Sent to Title",
       "stage": "Initial Inspection Completed",
       "stage_color": "FFD5B8",
@@ -2627,7 +2627,7 @@
     }
   ],
   "sources": {
-    "ppc": 30,
+    "ppc": 31,
     "facebook": 0,
     "ppc_inbound_call": 19
   },
@@ -2648,12 +2648,6 @@
       "name": "1938 Fairview North Rd",
       "address": "1938 Fairview North Rd, Chatham, VA 24531, USA",
       "phone": "(434) 770-4485",
-      "source": "PPC"
-    },
-    {
-      "name": "203 Heritage Commons Dr",
-      "address": "203 Heritage Commons Dr, Fredericksburg, VA 22405, USA",
-      "phone": "(540) 498-6500",
       "source": "PPC"
     },
     {

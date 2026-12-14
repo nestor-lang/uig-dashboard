@@ -1,13 +1,13 @@
 {
   "report_date": "December 14, 2026",
-  "last_updated": "2026-12-14 10:17 EST",
+  "last_updated": "2026-12-14 11:22 EST",
   "google": {
-    "spend_mtd": 10321.14,
-    "clicks_mtd": 476,
-    "crm_leads": 32,
+    "spend_mtd": 10381.33,
+    "clicks_mtd": 480,
+    "crm_leads": 30,
     "crm_leads_today": 0,
-    "cpc": 21.68,
-    "cpl": 322.54,
+    "cpc": 21.63,
+    "cpl": 346.04,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 791.72,
-        "spend_today": 20.87,
-        "clicks": 334,
-        "cpc": 2.37,
+        "spend": 796.6,
+        "spend_today": 25.75,
+        "clicks": 337,
+        "cpc": 2.36,
         "crm_leads": 0,
-        "cpl": 322.54
+        "cpl": 346.04
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 9529.42,
-        "spend_today": 176.68,
-        "clicks": 142,
-        "cpc": 67.11,
+        "spend": 9584.74,
+        "spend_today": 232.0,
+        "clicks": 143,
+        "cpc": 67.03,
         "crm_leads": 0,
-        "cpl": 322.54
+        "cpl": 346.04
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 10321.14
+      "spend": 10379.64
     }
   },
   "reps_by_month": {
@@ -464,24 +464,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 10,
-        "active": 7,
-        "booked": 3,
-        "offers": 11,
-        "accepted": 2,
-        "available": 0,
-        "pending": 0,
-        "dead": 0,
-        "closed": 0,
-        "pending_income": 0.0,
-        "closed_revenue": 0.0,
-        "discoveries": 10
-      },
-      "Julian": {
         "leads": 11,
-        "active": 12,
-        "booked": 6,
-        "offers": 10,
+        "active": 6,
+        "booked": 4,
+        "offers": 12,
         "accepted": 2,
         "available": 0,
         "pending": 0,
@@ -490,6 +476,20 @@
         "pending_income": 0.0,
         "closed_revenue": 0.0,
         "discoveries": 11
+      },
+      "Julian": {
+        "leads": 13,
+        "active": 12,
+        "booked": 7,
+        "offers": 10,
+        "accepted": 2,
+        "available": 0,
+        "pending": 0,
+        "dead": 0,
+        "closed": 0,
+        "pending_income": 0.0,
+        "closed_revenue": 0.0,
+        "discoveries": 13
       }
     }
   },
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 10321.14
+    "2026-12": 10381.33
   },
   "channel_by_month": {
     "2026-01": {
@@ -1983,7 +1983,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 65,
+            "count": 64,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2021,6 +2021,10 @@
           "Not Workable": {
             "count": 2,
             "color": "#D1F3EC"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           },
           "Closed": {
             "count": 1,
@@ -2176,11 +2180,11 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 21,
+            "count": 20,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 17,
+            "count": 18,
             "color": "#FFD5C2"
           },
           "Listed": {
@@ -2335,16 +2339,16 @@
       }
     },
     "2026-12": {
-      "google_spend": 10321.14,
+      "google_spend": 10381.33,
       "meta_spend": 0,
-      "ppc_leads": 32,
+      "ppc_leads": 30,
       "fb_leads": 0,
-      "google_cpc": 21.68,
+      "google_cpc": 21.63,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 32,
-        "active": 23,
-        "booked": 9,
+        "leads": 30,
+        "active": 21,
+        "booked": 11,
         "offered": 8,
         "accepted": 2,
         "under_contract": 2,
@@ -2355,11 +2359,11 @@
         "closed": 0,
         "status_breakdown": {
           "Need to Contact": {
-            "count": 13,
+            "count": 9,
             "color": "#FFD5C2"
           },
           "Cold": {
-            "count": 7,
+            "count": 8,
             "color": "#D2E4EB"
           },
           "Wrong Number": {
@@ -2373,6 +2377,10 @@
           "Listed": {
             "count": 2,
             "color": "#C8C8C8"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           },
           "Dead": {
             "count": 1,
@@ -2397,10 +2405,10 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 32,
-    "dispositioned_mtd": 21,
+    "new_leads_30d": 30,
+    "dispositioned_mtd": 24,
     "hot": 5,
-    "booked": 9,
+    "booked": 11,
     "offers": 8,
     "under_contract": 0,
     "closed": 0
@@ -2420,9 +2428,9 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 32,
-    "active": 23,
-    "booked": 9,
+    "leads": 30,
+    "active": 21,
+    "booked": 11,
     "offered": 8,
     "accepted": 50,
     "under_contract": 50,
@@ -2433,11 +2441,11 @@
     "closed": 0,
     "status_breakdown": {
       "Need to Contact": {
-        "count": 13,
+        "count": 9,
         "color": "#FFD5C2"
       },
       "Cold": {
-        "count": 7,
+        "count": 8,
         "color": "#D2E4EB"
       },
       "Wrong Number": {
@@ -2452,6 +2460,10 @@
         "count": 2,
         "color": "#C8C8C8"
       },
+      "Warm": {
+        "count": 1,
+        "color": "#F7F0C5"
+      },
       "Dead": {
         "count": 1,
         "color": "#F3F3F3"
@@ -2460,13 +2472,13 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 10,
-      "offers": 11,
+      "discoveries": 11,
+      "offers": 12,
       "contracts": 2,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 11,
+      "discoveries": 13,
       "offers": 10,
       "contracts": 2,
       "revenue": 0.0
@@ -2619,15 +2631,15 @@
     }
   ],
   "sources": {
-    "ppc": 32,
+    "ppc": 30,
     "facebook": 0,
-    "ppc_inbound_call": 20
+    "ppc_inbound_call": 19
   },
   "hot_leads": [
     {
-      "name": "877 Swan Ridge Rd",
-      "address": "877 Swan Ridge Rd, Charlottesville, VA 22903, USA",
-      "phone": "(434) 409-4816",
+      "name": "404 Revere Ct",
+      "address": "404 Revere Ct, Woodstock, GA 30189, USA",
+      "phone": "(404) 906-0815",
       "source": "PPC"
     },
     {

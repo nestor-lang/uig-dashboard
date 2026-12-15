@@ -1,13 +1,13 @@
 {
   "report_date": "December 15, 2026",
-  "last_updated": "2026-12-15 16:07 EST",
+  "last_updated": "2026-12-15 17:12 EST",
   "google": {
-    "spend_mtd": 11111.42,
-    "clicks_mtd": 527,
+    "spend_mtd": 11113.61,
+    "clicks_mtd": 528,
     "crm_leads": 30,
     "crm_leads_today": 0,
-    "cpc": 21.08,
-    "cpl": 370.38,
+    "cpc": 21.05,
+    "cpl": 370.45,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 881.27,
-        "spend_today": 37.91,
-        "clicks": 376,
+        "spend": 883.47,
+        "spend_today": 40.1,
+        "clicks": 377,
         "cpc": 2.34,
         "crm_leads": 0,
-        "cpl": 370.38
+        "cpl": 370.45
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 151,
         "cpc": 67.75,
         "crm_leads": 0,
-        "cpl": 370.38
+        "cpl": 370.45
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 11111.42
+      "spend": 11113.61
     }
   },
   "reps_by_month": {
@@ -194,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -205,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -219,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -346,7 +346,7 @@
       "Charles": {
         "leads": 51,
         "active": 64,
-        "booked": 57,
+        "booked": 58,
         "offers": 51,
         "accepted": 5,
         "available": 0,
@@ -359,7 +359,7 @@
       },
       "Julian": {
         "leads": 78,
-        "active": 83,
+        "active": 82,
         "booked": 75,
         "offers": 62,
         "accepted": 6,
@@ -464,7 +464,7 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 13,
+        "leads": 14,
         "active": 6,
         "booked": 6,
         "offers": 17,
@@ -475,7 +475,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 13
+        "discoveries": 14
       },
       "Julian": {
         "leads": 12,
@@ -1228,7 +1228,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 11111.42
+    "2026-12": 11113.61
   },
   "channel_by_month": {
     "2026-01": {
@@ -1842,7 +1842,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 64,
+            "count": 63,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1850,7 +1850,7 @@
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 23,
+            "count": 24,
             "color": "#F3F3F3"
           },
           "Sold": {
@@ -1956,8 +1956,8 @@
       },
       "pipeline_fb": {
         "leads": 228,
-        "active": 114,
-        "booked": 101,
+        "active": 113,
+        "booked": 102,
         "offered": 91,
         "accepted": 4,
         "under_contract": 4,
@@ -1968,11 +1968,11 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 64,
+            "count": 65,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 40,
+            "count": 39,
             "color": "#FFD5C2"
           },
           "Dead": {
@@ -1996,7 +1996,7 @@
             "color": "#C8C8C8"
           },
           "Listed": {
-            "count": 15,
+            "count": 14,
             "color": "#C8C8C8"
           },
           "Under Contract": {
@@ -2010,6 +2010,10 @@
           "Closed": {
             "count": 1,
             "color": "#DCEBD8"
+          },
+          "Warm": {
+            "count": 1,
+            "color": "#F7F0C5"
           }
         }
       }
@@ -2320,15 +2324,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 11111.42,
+      "google_spend": 11113.61,
       "meta_spend": 0,
       "ppc_leads": 30,
       "fb_leads": 0,
-      "google_cpc": 21.08,
+      "google_cpc": 21.05,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 30,
-        "active": 17,
+        "active": 16,
         "booked": 12,
         "offered": 11,
         "accepted": 1,
@@ -2387,7 +2391,7 @@
   },
   "pipeline": {
     "new_leads_30d": 30,
-    "dispositioned_mtd": 25,
+    "dispositioned_mtd": 26,
     "hot": 3,
     "booked": 12,
     "offers": 11,
@@ -2410,7 +2414,7 @@
   },
   "pipeline_ppc": {
     "leads": 30,
-    "active": 17,
+    "active": 16,
     "booked": 12,
     "offered": 11,
     "accepted": 49,
@@ -2453,7 +2457,7 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 13,
+      "discoveries": 14,
       "offers": 17,
       "contracts": 2,
       "revenue": 0.0

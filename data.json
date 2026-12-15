@@ -1,13 +1,13 @@
 {
   "report_date": "December 15, 2026",
-  "last_updated": "2026-12-15 15:02 EST",
+  "last_updated": "2026-12-15 16:07 EST",
   "google": {
-    "spend_mtd": 11253.66,
-    "clicks_mtd": 528,
+    "spend_mtd": 11111.42,
+    "clicks_mtd": 527,
     "crm_leads": 30,
     "crm_leads_today": 0,
-    "cpc": 21.31,
-    "cpl": 375.12,
+    "cpc": 21.08,
+    "cpl": 370.38,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 880.88,
-        "spend_today": 37.52,
-        "clicks": 375,
-        "cpc": 2.35,
+        "spend": 881.27,
+        "spend_today": 37.91,
+        "clicks": 376,
+        "cpc": 2.34,
         "crm_leads": 0,
-        "cpl": 375.12
+        "cpl": 370.38
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 10372.78,
-        "spend_today": 395.51,
-        "clicks": 153,
-        "cpc": 67.8,
+        "spend": 10230.15,
+        "spend_today": 252.88,
+        "clicks": 151,
+        "cpc": 67.75,
         "crm_leads": 0,
-        "cpl": 375.12
+        "cpl": 370.38
       }
     ]
   },
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 11253.66
+      "spend": 11111.42
     }
   },
   "reps_by_month": {
@@ -1228,7 +1228,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 11253.66
+    "2026-12": 11111.42
   },
   "channel_by_month": {
     "2026-01": {
@@ -2320,11 +2320,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 11253.66,
+      "google_spend": 11111.42,
       "meta_spend": 0,
       "ppc_leads": 30,
       "fb_leads": 0,
-      "google_cpc": 21.31,
+      "google_cpc": 21.08,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 30,

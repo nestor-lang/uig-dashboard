@@ -1,13 +1,13 @@
 {
   "report_date": "December 16, 2026",
-  "last_updated": "2026-12-16 17:03 EST",
+  "last_updated": "2026-12-16 18:07 EST",
   "google": {
-    "spend_mtd": 11822.18,
-    "clicks_mtd": 557,
+    "spend_mtd": 11825.18,
+    "clicks_mtd": 558,
     "crm_leads": 31,
     "crm_leads_today": 0,
-    "cpc": 21.22,
-    "cpl": 381.36,
+    "cpc": 21.19,
+    "cpl": 381.46,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 927.42,
-        "spend_today": 13.48,
-        "clicks": 394,
-        "cpc": 2.35,
+        "spend": 930.42,
+        "spend_today": 16.48,
+        "clicks": 395,
+        "cpc": 2.36,
         "crm_leads": 0,
-        "cpl": 381.36
+        "cpl": 381.46
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 163,
         "cpc": 66.84,
         "crm_leads": 0,
-        "cpl": 381.36
+        "cpl": 381.46
       }
     ]
   },
@@ -43,13 +43,13 @@
     "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": -27953,
+  "potential_income": 157047,
   "assigned_income": 139230,
   "by_stage": {
     "On Market": 89971,
     "Market Prep / Pre-Listing Marketing": 39785,
-    "Initial Inspection Completed": 12291,
-    "New Deal - Unscheduled": -170000
+    "New Deal - Unscheduled": 15000,
+    "Initial Inspection Completed": 12291
   },
   "by_agent": {
     "Georgia": 50095,
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 11822.18
+      "spend": 11825.18
     }
   },
   "reps_by_month": {
@@ -360,7 +360,7 @@
       },
       "Julian": {
         "leads": 78,
-        "active": 82,
+        "active": 81,
         "booked": 75,
         "offers": 62,
         "accepted": 6,
@@ -1005,7 +1005,7 @@
             "dead": 1
           },
           "gp": {
-            "available": -150000,
+            "available": 35000,
             "dead": 23500
           },
           "total": 3
@@ -1019,7 +1019,7 @@
           "closed": 19
         },
         "gp": {
-          "available": -78860,
+          "available": 106140,
           "dead": 953587,
           "pending": 38428,
           "closed": 516341
@@ -1168,7 +1168,7 @@
       "deals": [
         {
           "address": "800 Larkspur Ct C, Waldorf, MD 20602, USA",
-          "value": -170000,
+          "value": 15000,
           "status": "Available",
           "stage": "New Deal - Unscheduled",
           "stage_color": "B8D0F5",
@@ -1229,7 +1229,7 @@
     "on_hold": 4,
     "closed": 42,
     "dead": 102,
-    "gp_available": -27953,
+    "gp_available": 157047,
     "gp_pending": 99010,
     "gp_on_hold": 135189,
     "gp_closed": 886761,
@@ -1247,7 +1247,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 11822.18
+    "2026-12": 11825.18
   },
   "channel_by_month": {
     "2026-01": {
@@ -1975,7 +1975,7 @@
       },
       "pipeline_fb": {
         "leads": 228,
-        "active": 113,
+        "active": 112,
         "booked": 102,
         "offered": 91,
         "accepted": 4,
@@ -1987,15 +1987,15 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 64,
+            "count": 63,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 39,
+            "count": 38,
             "color": "#FFD5C2"
           },
           "Dead": {
-            "count": 33,
+            "count": 34,
             "color": "#F3F3F3"
           },
           "Owes too Much": {
@@ -2007,7 +2007,7 @@
             "color": "#DCEBD8"
           },
           "Sold": {
-            "count": 16,
+            "count": 17,
             "color": "#C8C8C8"
           },
           "No Longer Selling": {
@@ -2339,11 +2339,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 11822.18,
+      "google_spend": 11825.18,
       "meta_spend": 0,
       "ppc_leads": 31,
       "fb_leads": 0,
-      "google_cpc": 21.22,
+      "google_cpc": 21.19,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 31,
@@ -2486,7 +2486,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 111488,
-    "Charles": -40432
+    "Charles": 144568
   },
   "agent_deals": [
     {
@@ -2571,7 +2571,7 @@
     },
     {
       "address": "800 Larkspur Ct C, Waldorf, MD 20602, USA",
-      "value": -170000,
+      "value": 15000,
       "status": "Available",
       "stage": "New Deal - Unscheduled",
       "stage_color": "B8D0F5",

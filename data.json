@@ -1,13 +1,13 @@
 {
   "report_date": "December 15, 2026",
-  "last_updated": "2026-12-15 19:22 EST",
+  "last_updated": "2026-12-15 20:27 EST",
   "google": {
-    "spend_mtd": 11242.29,
-    "clicks_mtd": 534,
+    "spend_mtd": 11316.99,
+    "clicks_mtd": 536,
     "crm_leads": 31,
     "crm_leads_today": 1,
-    "cpc": 21.05,
-    "cpl": 362.65,
+    "cpc": 21.11,
+    "cpl": 365.06,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 382,
         "cpc": 2.39,
         "crm_leads": 0,
-        "cpl": 362.65
+        "cpl": 365.06
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 10328.36,
-        "spend_today": 351.09,
-        "clicks": 152,
-        "cpc": 67.95,
+        "spend": 10403.06,
+        "spend_today": 425.79,
+        "clicks": 154,
+        "cpc": 67.55,
         "crm_leads": 0,
-        "cpl": 362.65
+        "cpl": 365.06
       }
     ]
   },
@@ -44,17 +44,17 @@
     "campaigns": []
   },
   "potential_income": 142047,
-  "assigned_income": 99010,
+  "assigned_income": 139230,
   "by_stage": {
     "On Market": 89971,
     "Market Prep / Pre-Listing Marketing": 39785,
     "Initial Inspection Completed": 12291
   },
   "by_agent": {
+    "Georgia": 50095,
     "Florida": 38428,
     "Virginia": 32313,
-    "West Virginia": 18393,
-    "Georgia": 9875
+    "West Virginia": 18393
   },
   "closed_by_month": {
     "2026-01": 194741,
@@ -128,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 11242.29
+      "spend": 11316.99
     }
   },
   "reps_by_month": {
@@ -587,12 +587,12 @@
         "2026-09": {
           "counts": {
             "dead": 9,
-            "on_hold": 1,
+            "other": 1,
             "pending": 1
           },
           "gp": {
             "dead": 173361,
-            "on_hold": 40220,
+            "other": 40220,
             "pending": 18393
           },
           "total": 11
@@ -644,15 +644,17 @@
           "available": 3,
           "pending": 5,
           "dead": 55,
-          "on_hold": 5,
-          "closed": 23
+          "on_hold": 4,
+          "closed": 23,
+          "other": 1
         },
         "gp": {
           "available": 50907,
           "pending": 60582,
           "dead": 1258405,
-          "on_hold": 175409,
-          "closed": 370420
+          "on_hold": 135189,
+          "closed": 370420,
+          "other": 40220
         },
         "total": 91
       },
@@ -661,8 +663,9 @@
           "available": 3,
           "pending": 3,
           "dead": 13,
-          "on_hold": 3,
-          "closed": 6
+          "on_hold": 2,
+          "closed": 6,
+          "other": 1
         },
         "fb": {
           "on_hold": 1,
@@ -705,7 +708,7 @@
         "2026-09": {
           "ppc": {
             "dead": 4,
-            "on_hold": 1
+            "other": 1
           },
           "fb": {
             "dead": 4,
@@ -1213,12 +1216,12 @@
   "pipeline_contracts": {
     "available": 7,
     "pending": 6,
-    "on_hold": 5,
+    "on_hold": 4,
     "closed": 42,
     "dead": 102,
     "gp_available": 142047,
     "gp_pending": 99010,
-    "gp_on_hold": 175409,
+    "gp_on_hold": 135189,
     "gp_closed": 886761,
     "gp_dead": 2211992
   },
@@ -1234,7 +1237,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 11242.29
+    "2026-12": 11316.99
   },
   "channel_by_month": {
     "2026-01": {
@@ -2330,11 +2333,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 11242.29,
+      "google_spend": 11316.99,
       "meta_spend": 0,
       "ppc_leads": 31,
       "fb_leads": 0,
-      "google_cpc": 21.05,
+      "google_cpc": 21.11,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 31,
@@ -2361,17 +2364,17 @@
             "count": 5,
             "color": "#DCEBD8"
           },
-          "Warm": {
-            "count": 4,
-            "color": "#F7F0C5"
+          "Hot": {
+            "count": 3,
+            "color": "#F7D1D0"
           },
           "Listed": {
             "count": 3,
             "color": "#C8C8C8"
           },
-          "Hot": {
-            "count": 2,
-            "color": "#F7D1D0"
+          "Warm": {
+            "count": 3,
+            "color": "#F7F0C5"
           },
           "Dead": {
             "count": 2,
@@ -2398,7 +2401,7 @@
   "pipeline": {
     "new_leads_30d": 31,
     "dispositioned_mtd": 28,
-    "hot": 3,
+    "hot": 4,
     "booked": 14,
     "offers": 12,
     "under_contract": 0,
@@ -2443,17 +2446,17 @@
         "count": 5,
         "color": "#DCEBD8"
       },
-      "Warm": {
-        "count": 4,
-        "color": "#F7F0C5"
+      "Hot": {
+        "count": 3,
+        "color": "#F7D1D0"
       },
       "Listed": {
         "count": 3,
         "color": "#C8C8C8"
       },
-      "Hot": {
-        "count": 2,
-        "color": "#F7D1D0"
+      "Warm": {
+        "count": 3,
+        "color": "#F7F0C5"
       },
       "Dead": {
         "count": 2,
@@ -2617,6 +2620,12 @@
     "ppc_inbound_call": 19
   },
   "hot_leads": [
+    {
+      "name": "112 Highland Ave",
+      "address": "112 Highland Ave, Galax, VA 24333, USA",
+      "phone": "(276) 260-8584",
+      "source": "PPC"
+    },
     {
       "name": "404 Revere Ct",
       "address": "404 Revere Ct, Woodstock, GA 30189, USA",

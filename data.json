@@ -1,13 +1,13 @@
 {
   "report_date": "December 17, 2026",
-  "last_updated": "2026-12-17 14:12 EST",
+  "last_updated": "2026-12-17 15:17 EST",
   "google": {
-    "spend_mtd": 12319.33,
-    "clicks_mtd": 594,
+    "spend_mtd": 12374.91,
+    "clicks_mtd": 595,
     "crm_leads": 32,
     "crm_leads_today": 1,
-    "cpc": 20.74,
-    "cpl": 384.98,
+    "cpc": 20.8,
+    "cpl": 386.72,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 422,
         "cpc": 2.32,
         "crm_leads": 0,
-        "cpl": 384.98
+        "cpl": 386.72
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 11338.7,
-        "spend_today": 343.31,
-        "clicks": 172,
-        "cpc": 65.92,
+        "spend": 11394.28,
+        "spend_today": 398.89,
+        "clicks": 173,
+        "cpc": 65.86,
         "crm_leads": 0,
-        "cpl": 384.98
+        "cpl": 386.72
       }
     ]
   },
@@ -43,12 +43,11 @@
     "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": -35453,
+  "potential_income": -10453,
   "assigned_income": 139230,
   "by_stage": {
     "On Market": 89971,
-    "Market Prep / Pre-Listing Marketing": 39785,
-    "Initial Inspection Completed": -209,
+    "Market Prep / Pre-Listing Marketing": 64576,
     "New Deal - Unscheduled": -165000
   },
   "by_agent": {
@@ -129,7 +128,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 12319.33
+      "spend": 12374.91
     }
   },
   "reps_by_month": {
@@ -195,7 +194,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +205,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +219,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -465,10 +464,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 16,
+        "leads": 17,
         "active": 6,
         "booked": 6,
-        "offers": 19,
+        "offers": 20,
         "accepted": 4,
         "available": 1,
         "pending": 0,
@@ -476,7 +475,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 16
+        "discoveries": 17
       },
       "Julian": {
         "leads": 15,
@@ -972,7 +971,7 @@
             "dead": 5
           },
           "gp": {
-            "available": -209,
+            "available": 24791,
             "dead": 88501
           },
           "total": 6
@@ -1010,7 +1009,7 @@
           "closed": 19
         },
         "gp": {
-          "available": -73860,
+          "available": -48860,
           "dead": 953587,
           "pending": 38428,
           "closed": 516341
@@ -1216,10 +1215,10 @@
         },
         {
           "address": "648 Choctaw Trail, Chattanooga, TN 37405, USA",
-          "value": -209,
+          "value": 24791,
           "status": "Available",
-          "stage": "Initial Inspection Completed",
-          "stage_color": "FFD5B8",
+          "stage": "Market Prep / Pre-Listing Marketing",
+          "stage_color": "CFFCC7",
           "days_in_pipeline": 0,
           "contract_month": "2026-10"
         }
@@ -1232,7 +1231,7 @@
     "on_hold": 4,
     "closed": 42,
     "dead": 103,
-    "gp_available": -35453,
+    "gp_available": -10453,
     "gp_pending": 99010,
     "gp_on_hold": 135189,
     "gp_closed": 886761,
@@ -1250,7 +1249,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 12319.33
+    "2026-12": 12374.91
   },
   "channel_by_month": {
     "2026-01": {
@@ -1616,7 +1615,7 @@
             "color": "#D2E4EB"
           },
           "Dead": {
-            "count": 41,
+            "count": 42,
             "color": "#F3F3F3"
           },
           "Need to Contact": {
@@ -1624,7 +1623,7 @@
             "color": "#FFD5C2"
           },
           "Sold": {
-            "count": 22,
+            "count": 21,
             "color": "#C8C8C8"
           },
           "Wrong Number": {
@@ -2342,11 +2341,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 12319.33,
+      "google_spend": 12374.91,
       "meta_spend": 0,
       "ppc_leads": 32,
       "fb_leads": 0,
-      "google_cpc": 20.74,
+      "google_cpc": 20.8,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 32,
@@ -2413,7 +2412,7 @@
   },
   "pipeline": {
     "new_leads_30d": 32,
-    "dispositioned_mtd": 31,
+    "dispositioned_mtd": 32,
     "hot": 2,
     "booked": 15,
     "offers": 13,
@@ -2483,8 +2482,8 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 16,
-      "offers": 19,
+      "discoveries": 17,
+      "offers": 20,
       "contracts": 4,
       "revenue": 0.0
     },
@@ -2497,7 +2496,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 98988,
-    "Charles": -35432
+    "Charles": -10432
   },
   "agent_deals": [
     {
@@ -2632,10 +2631,10 @@
     },
     {
       "address": "648 Choctaw Trail, Chattanooga, TN 37405, USA",
-      "value": -209,
+      "value": 24791,
       "status": "Available",
-      "stage": "Initial Inspection Completed",
-      "stage_color": "FFD5B8",
+      "stage": "Market Prep / Pre-Listing Marketing",
+      "stage_color": "CFFCC7",
       "days_in_pipeline": 0,
       "contract_month": "2026-10",
       "agent": "Charles"

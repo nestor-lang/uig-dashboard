@@ -1,13 +1,13 @@
 {
   "report_date": "December 20, 2026",
-  "last_updated": "2026-12-20 16:47 EST",
+  "last_updated": "2026-12-20 17:52 EST",
   "google": {
-    "spend_mtd": 14513.84,
-    "clicks_mtd": 671,
-    "crm_leads": 38,
-    "crm_leads_today": 0,
-    "cpc": 21.63,
-    "cpl": 381.94,
+    "spend_mtd": 14730.3,
+    "clicks_mtd": 673,
+    "crm_leads": 39,
+    "crm_leads_today": 1,
+    "cpc": 21.89,
+    "cpl": 377.7,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 462,
         "cpc": 2.54,
         "crm_leads": 0,
-        "cpl": 381.94
+        "cpl": 377.7
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 13339.51,
-        "spend_today": 183.78,
-        "clicks": 209,
-        "cpc": 63.83,
+        "spend": 13555.97,
+        "spend_today": 400.24,
+        "clicks": 211,
+        "cpc": 64.25,
         "crm_leads": 0,
-        "cpl": 381.94
+        "cpl": 377.7
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 14395.4
+      "spend": 14730.3
     }
   },
   "reps_by_month": {
@@ -1244,7 +1244,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 14513.84
+    "2026-12": 14730.3
   },
   "channel_by_month": {
     "2026-01": {
@@ -2336,15 +2336,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 14513.84,
+      "google_spend": 14730.3,
       "meta_spend": 0,
-      "ppc_leads": 38,
+      "ppc_leads": 39,
       "fb_leads": 0,
-      "google_cpc": 21.63,
+      "google_cpc": 21.89,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 38,
-        "active": 23,
+        "leads": 39,
+        "active": 24,
         "booked": 18,
         "offered": 16,
         "accepted": 3,
@@ -2360,7 +2360,7 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 8,
+            "count": 9,
             "color": "#FFD5C2"
           },
           "Wrong Number": {
@@ -2406,7 +2406,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 38,
+    "new_leads_30d": 39,
     "dispositioned_mtd": 34,
     "hot": 3,
     "booked": 18,
@@ -2429,8 +2429,8 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 38,
-    "active": 23,
+    "leads": 39,
+    "active": 24,
     "booked": 18,
     "offered": 16,
     "accepted": 51,
@@ -2446,7 +2446,7 @@
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 8,
+        "count": 9,
         "color": "#FFD5C2"
       },
       "Wrong Number": {
@@ -2626,7 +2626,7 @@
     }
   ],
   "sources": {
-    "ppc": 38,
+    "ppc": 39,
     "facebook": 0,
     "ppc_inbound_call": 18
   },

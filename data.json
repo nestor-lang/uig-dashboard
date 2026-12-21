@@ -1,13 +1,13 @@
 {
   "report_date": "December 21, 2026",
-  "last_updated": "2026-12-21 10:03 EST",
+  "last_updated": "2026-12-21 11:07 EST",
   "google": {
-    "spend_mtd": 14971.96,
-    "clicks_mtd": 683,
-    "crm_leads": 40,
+    "spend_mtd": 14972.27,
+    "clicks_mtd": 684,
+    "crm_leads": 38,
     "crm_leads_today": 0,
-    "cpc": 21.92,
-    "cpl": 374.3,
+    "cpc": 21.89,
+    "cpl": 394.01,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1175.85,
-        "spend_today": 0.91,
-        "clicks": 463,
-        "cpc": 2.54,
+        "spend": 1176.16,
+        "spend_today": 1.22,
+        "clicks": 464,
+        "cpc": 2.53,
         "crm_leads": 0,
-        "cpl": 374.3
+        "cpl": 394.01
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 220,
         "cpc": 62.71,
         "crm_leads": 0,
-        "cpl": 374.3
+        "cpl": 394.01
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 14971.96
+      "spend": 14972.27
     }
   },
   "reps_by_month": {
@@ -195,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -480,7 +480,7 @@
       },
       "Julian": {
         "leads": 17,
-        "active": 13,
+        "active": 14,
         "booked": 11,
         "offers": 14,
         "accepted": 2,
@@ -496,15 +496,356 @@
   },
   "wb_pipeline": {
     "Julian": {
-      "by_month": {},
-      "all_time": {
-        "counts": {},
-        "gp": {},
-        "total": 0
+      "by_month": {
+        "2026-01": {
+          "counts": {
+            "closed": 8,
+            "dead": 13
+          },
+          "gp": {
+            "closed": 151050,
+            "dead": 276879
+          },
+          "total": 21
+        },
+        "2026-02": {
+          "counts": {
+            "dead": 4,
+            "closed": 2,
+            "on_hold": 1
+          },
+          "gp": {
+            "dead": 100492,
+            "closed": 56676,
+            "on_hold": 49890
+          },
+          "total": 7
+        },
+        "2026-03": {
+          "counts": {
+            "closed": 4,
+            "dead": 3
+          },
+          "gp": {
+            "closed": 61761,
+            "dead": 28772
+          },
+          "total": 7
+        },
+        "2026-04": {
+          "counts": {
+            "dead": 4,
+            "closed": 1
+          },
+          "gp": {
+            "dead": 157759,
+            "closed": 15000
+          },
+          "total": 5
+        },
+        "2026-05": {
+          "counts": {
+            "dead": 5,
+            "closed": 4
+          },
+          "gp": {
+            "dead": 121485,
+            "closed": 48404
+          },
+          "total": 9
+        },
+        "2026-06": {
+          "counts": {
+            "dead": 4
+          },
+          "gp": {
+            "dead": 65122
+          },
+          "total": 4
+        },
+        "2026-07": {
+          "counts": {
+            "dead": 6,
+            "closed": 2
+          },
+          "gp": {
+            "dead": 187022,
+            "closed": 12770
+          },
+          "total": 8
+        },
+        "2026-08": {
+          "counts": {
+            "dead": 5,
+            "closed": 1
+          },
+          "gp": {
+            "dead": 137722,
+            "closed": 9758
+          },
+          "total": 6
+        },
+        "2026-09": {
+          "counts": {
+            "dead": 9,
+            "other": 1,
+            "pending": 1
+          },
+          "gp": {
+            "dead": 173361,
+            "other": 40220,
+            "pending": 18393
+          },
+          "total": 11
+        },
+        "2026-10": {
+          "counts": {
+            "on_hold": 3,
+            "available": 1,
+            "pending": 1,
+            "dead": 1,
+            "closed": 1
+          },
+          "gp": {
+            "on_hold": 85299,
+            "available": 18622,
+            "pending": 9875,
+            "dead": 9791,
+            "closed": 15000
+          },
+          "total": 7
+        },
+        "2026-11": {
+          "counts": {
+            "dead": 2,
+            "pending": 1,
+            "closed": 1
+          },
+          "gp": {
+            "dead": 19785,
+            "pending": 4123,
+            "closed": 20240
+          },
+          "total": 4
+        },
+        "2026-12": {
+          "counts": {
+            "dead": 1,
+            "pending": 1
+          },
+          "gp": {
+            "dead": 12500,
+            "pending": 7950
+          },
+          "total": 2
+        }
       },
-      "channel_counts": {},
-      "by_month_channel_counts": {},
-      "deals": []
+      "all_time": {
+        "counts": {
+          "dead": 57,
+          "pending": 4,
+          "closed": 24,
+          "on_hold": 4,
+          "available": 1,
+          "other": 1
+        },
+        "gp": {
+          "dead": 1290690,
+          "pending": 40342,
+          "closed": 390660,
+          "on_hold": 135189,
+          "available": 18622,
+          "other": 40220
+        },
+        "total": 91
+      },
+      "channel_counts": {
+        "ppc": {
+          "dead": 15,
+          "pending": 2,
+          "closed": 7,
+          "available": 1,
+          "on_hold": 2,
+          "other": 1
+        },
+        "fb": {
+          "on_hold": 1,
+          "pending": 2,
+          "dead": 19,
+          "closed": 2
+        },
+        "sms": {
+          "dead": 23,
+          "closed": 15,
+          "on_hold": 1
+        }
+      },
+      "by_month_channel_counts": {
+        "2026-12": {
+          "ppc": {
+            "dead": 1,
+            "pending": 1
+          }
+        },
+        "2026-11": {
+          "ppc": {
+            "dead": 2,
+            "pending": 1,
+            "closed": 1
+          }
+        },
+        "2026-10": {
+          "fb": {
+            "on_hold": 1,
+            "pending": 1
+          },
+          "ppc": {
+            "available": 1,
+            "on_hold": 2,
+            "dead": 1,
+            "closed": 1
+          }
+        },
+        "2026-09": {
+          "ppc": {
+            "dead": 4,
+            "other": 1
+          },
+          "fb": {
+            "dead": 4,
+            "pending": 1
+          },
+          "sms": {
+            "dead": 1
+          }
+        },
+        "2026-08": {
+          "fb": {
+            "dead": 3,
+            "closed": 1
+          },
+          "ppc": {
+            "dead": 2
+          }
+        },
+        "2026-07": {
+          "fb": {
+            "dead": 4
+          },
+          "ppc": {
+            "dead": 2,
+            "closed": 1
+          },
+          "sms": {
+            "closed": 1
+          }
+        },
+        "2026-06": {
+          "fb": {
+            "dead": 4
+          }
+        },
+        "2026-05": {
+          "ppc": {
+            "dead": 2,
+            "closed": 1
+          },
+          "fb": {
+            "dead": 2,
+            "closed": 1
+          },
+          "sms": {
+            "closed": 2,
+            "dead": 1
+          }
+        },
+        "2026-04": {
+          "fb": {
+            "dead": 2
+          },
+          "ppc": {
+            "closed": 1
+          },
+          "sms": {
+            "dead": 2
+          }
+        },
+        "2026-03": {
+          "sms": {
+            "closed": 4,
+            "dead": 2
+          },
+          "ppc": {
+            "dead": 1
+          }
+        },
+        "2026-02": {
+          "sms": {
+            "dead": 4,
+            "closed": 1,
+            "on_hold": 1
+          },
+          "ppc": {
+            "closed": 1
+          }
+        },
+        "2026-01": {
+          "sms": {
+            "closed": 7,
+            "dead": 13
+          },
+          "ppc": {
+            "closed": 1
+          }
+        }
+      },
+      "deals": [
+        {
+          "address": "147 E View St, Galax, VA 24333, USA",
+          "value": 7950,
+          "status": "Sent to Title",
+          "stage": "Market Prep / Pre-Listing Marketing",
+          "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-12"
+        },
+        {
+          "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
+          "value": 4123,
+          "status": "Sent to Title",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-11"
+        },
+        {
+          "address": "1078 Woods End Ln, Forest, VA 24551, USA",
+          "value": 18622,
+          "status": "Available",
+          "stage": "On Market",
+          "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-10"
+        },
+        {
+          "address": "335 Howell Dr SW, Atlanta, GA 30331, USA",
+          "value": 9875,
+          "status": "Sent to Title",
+          "stage": "On Market",
+          "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-10"
+        },
+        {
+          "address": "15 N Church St, Keyser, WV 26726, USA",
+          "value": 18393,
+          "status": "Sent to Title",
+          "stage": "On Market",
+          "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-09"
+        }
+      ]
     },
     "Charles": {
       "by_month": {
@@ -868,16 +1209,16 @@
     }
   },
   "pipeline_contracts": {
-    "available": 6,
-    "pending": 1,
-    "on_hold": 0,
-    "closed": 19,
-    "dead": 47,
-    "gp_available": 147115,
-    "gp_pending": 38428,
-    "gp_on_hold": 0,
-    "gp_closed": 516341,
-    "gp_dead": 953587
+    "available": 7,
+    "pending": 5,
+    "on_hold": 4,
+    "closed": 43,
+    "dead": 104,
+    "gp_available": 165737,
+    "gp_pending": 78770,
+    "gp_on_hold": 135189,
+    "gp_closed": 907001,
+    "gp_dead": 2244277
   },
   "spend_by_month": {
     "2026-01": 14983.0,
@@ -891,7 +1232,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 14971.96
+    "2026-12": 14972.27
   },
   "channel_by_month": {
     "2026-01": {
@@ -916,11 +1257,11 @@
         "active": 0,
         "booked": 0,
         "offered": 0,
-        "accepted": 1,
-        "under_contract": 1,
+        "accepted": 2,
+        "under_contract": 2,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 0,
+        "contract_closed": 1,
         "contract_dead": 1,
         "closed": 0,
         "status_breakdown": {}
@@ -985,12 +1326,12 @@
         "active": 5,
         "booked": 5,
         "offered": 5,
-        "accepted": 1,
-        "under_contract": 1,
+        "accepted": 2,
+        "under_contract": 2,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 0,
-        "contract_dead": 1,
+        "contract_dead": 2,
         "closed": 0,
         "status_breakdown": {
           "Wrong Number": {
@@ -1075,11 +1416,11 @@
         "active": 26,
         "booked": 26,
         "offered": 19,
-        "accepted": 1,
-        "under_contract": 1,
+        "accepted": 2,
+        "under_contract": 2,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 0,
+        "contract_closed": 1,
         "contract_dead": 1,
         "closed": 1,
         "status_breakdown": {
@@ -1130,12 +1471,12 @@
         "active": 83,
         "booked": 78,
         "offered": 66,
-        "accepted": 1,
-        "under_contract": 1,
+        "accepted": 3,
+        "under_contract": 3,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 0,
-        "contract_dead": 1,
+        "contract_dead": 3,
         "closed": 0,
         "status_breakdown": {
           "Cold": {
@@ -1193,12 +1534,12 @@
         "active": 19,
         "booked": 18,
         "offered": 17,
-        "accepted": 2,
-        "under_contract": 2,
+        "accepted": 5,
+        "under_contract": 5,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 0,
-        "contract_dead": 2,
+        "contract_closed": 1,
+        "contract_dead": 4,
         "closed": 0,
         "status_breakdown": {
           "Sold": {
@@ -1244,12 +1585,12 @@
         "active": 88,
         "booked": 79,
         "offered": 65,
-        "accepted": 7,
-        "under_contract": 7,
+        "accepted": 10,
+        "under_contract": 10,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 2,
-        "contract_dead": 5,
+        "contract_closed": 3,
+        "contract_dead": 7,
         "closed": 3,
         "status_breakdown": {
           "Cold": {
@@ -1366,12 +1707,12 @@
         "active": 83,
         "booked": 74,
         "offered": 69,
-        "accepted": 3,
-        "under_contract": 3,
+        "accepted": 7,
+        "under_contract": 7,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 1,
-        "contract_dead": 2,
+        "contract_dead": 6,
         "closed": 1,
         "status_breakdown": {
           "Cold": {
@@ -1433,12 +1774,12 @@
         "active": 27,
         "booked": 26,
         "offered": 24,
-        "accepted": 3,
-        "under_contract": 3,
+        "accepted": 6,
+        "under_contract": 6,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 3,
-        "contract_dead": 0,
+        "contract_closed": 4,
+        "contract_dead": 2,
         "closed": 3,
         "status_breakdown": {
           "Cold": {
@@ -1496,12 +1837,12 @@
         "active": 105,
         "booked": 100,
         "offered": 90,
-        "accepted": 6,
-        "under_contract": 6,
+        "accepted": 10,
+        "under_contract": 10,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 1,
-        "contract_dead": 5,
+        "contract_dead": 9,
         "closed": 1,
         "status_breakdown": {
           "Cold": {
@@ -1563,12 +1904,12 @@
         "active": 36,
         "booked": 33,
         "offered": 31,
-        "accepted": 4,
-        "under_contract": 4,
+        "accepted": 6,
+        "under_contract": 6,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 1,
-        "contract_dead": 3,
+        "contract_dead": 5,
         "closed": 1,
         "status_breakdown": {
           "Cold": {
@@ -1622,12 +1963,12 @@
         "active": 112,
         "booked": 102,
         "offered": 92,
-        "accepted": 0,
-        "under_contract": 0,
+        "accepted": 4,
+        "under_contract": 4,
         "contract_available": 0,
         "contract_pending": 0,
-        "contract_closed": 0,
-        "contract_dead": 0,
+        "contract_closed": 1,
+        "contract_dead": 3,
         "closed": 1,
         "status_breakdown": {
           "Cold": {
@@ -1689,12 +2030,12 @@
         "active": 44,
         "booked": 40,
         "offered": 37,
-        "accepted": 3,
-        "under_contract": 3,
+        "accepted": 7,
+        "under_contract": 7,
         "contract_available": 0,
         "contract_pending": 0,
         "contract_closed": 1,
-        "contract_dead": 2,
+        "contract_dead": 6,
         "closed": 2,
         "status_breakdown": {
           "Cold": {
@@ -1748,12 +2089,12 @@
         "active": 81,
         "booked": 68,
         "offered": 64,
-        "accepted": 3,
-        "under_contract": 3,
+        "accepted": 8,
+        "under_contract": 8,
         "contract_available": 0,
-        "contract_pending": 0,
+        "contract_pending": 1,
         "contract_closed": 0,
-        "contract_dead": 3,
+        "contract_dead": 7,
         "closed": 0,
         "status_breakdown": {
           "Cold": {
@@ -1811,12 +2152,12 @@
         "active": 36,
         "booked": 34,
         "offered": 31,
-        "accepted": 3,
-        "under_contract": 3,
-        "contract_available": 0,
+        "accepted": 6,
+        "under_contract": 6,
+        "contract_available": 1,
         "contract_pending": 0,
-        "contract_closed": 0,
-        "contract_dead": 3,
+        "contract_closed": 1,
+        "contract_dead": 4,
         "closed": 0,
         "status_breakdown": {
           "Cold": {
@@ -1862,10 +2203,10 @@
         "active": 14,
         "booked": 13,
         "offered": 12,
-        "accepted": 2,
-        "under_contract": 2,
+        "accepted": 3,
+        "under_contract": 3,
         "contract_available": 0,
-        "contract_pending": 0,
+        "contract_pending": 1,
         "contract_closed": 0,
         "contract_dead": 2,
         "closed": 0,
@@ -1913,12 +2254,12 @@
         "active": 40,
         "booked": 37,
         "offered": 33,
-        "accepted": 4,
-        "under_contract": 4,
+        "accepted": 8,
+        "under_contract": 8,
         "contract_available": 2,
-        "contract_pending": 1,
-        "contract_closed": 0,
-        "contract_dead": 1,
+        "contract_pending": 2,
+        "contract_closed": 1,
+        "contract_dead": 3,
         "closed": 1,
         "status_breakdown": {
           "Cold": {
@@ -1983,23 +2324,23 @@
       }
     },
     "2026-12": {
-      "google_spend": 14971.96,
+      "google_spend": 14972.27,
       "meta_spend": 0,
-      "ppc_leads": 40,
+      "ppc_leads": 38,
       "fb_leads": 0,
-      "google_cpc": 21.92,
+      "google_cpc": 21.89,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 40,
-        "active": 25,
+        "leads": 38,
+        "active": 23,
         "booked": 18,
         "offered": 16,
-        "accepted": 1,
-        "under_contract": 1,
+        "accepted": 3,
+        "under_contract": 3,
         "contract_available": 1,
-        "contract_pending": 0,
+        "contract_pending": 1,
         "contract_closed": 0,
-        "contract_dead": 0,
+        "contract_dead": 1,
         "closed": 0,
         "status_breakdown": {
           "Cold": {
@@ -2007,7 +2348,7 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 10,
+            "count": 8,
             "color": "#FFD5C2"
           },
           "Wrong Number": {
@@ -2053,7 +2394,7 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 40,
+    "new_leads_30d": 38,
     "dispositioned_mtd": 34,
     "hot": 3,
     "booked": 18,
@@ -2066,26 +2407,26 @@
     "active": 0,
     "booked": 0,
     "offered": 0,
-    "accepted": 25,
-    "under_contract": 25,
+    "accepted": 48,
+    "under_contract": 48,
     "contract_available": 0,
-    "contract_pending": 0,
-    "contract_closed": 4,
-    "contract_dead": 21,
+    "contract_pending": 2,
+    "contract_closed": 6,
+    "contract_dead": 40,
     "closed": 0,
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 40,
-    "active": 25,
+    "leads": 38,
+    "active": 23,
     "booked": 18,
     "offered": 16,
-    "accepted": 26,
-    "under_contract": 26,
-    "contract_available": 3,
-    "contract_pending": 1,
-    "contract_closed": 7,
-    "contract_dead": 15,
+    "accepted": 51,
+    "under_contract": 51,
+    "contract_available": 4,
+    "contract_pending": 3,
+    "contract_closed": 14,
+    "contract_dead": 30,
     "closed": 0,
     "status_breakdown": {
       "Cold": {
@@ -2093,7 +2434,7 @@
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 10,
+        "count": 8,
         "color": "#FFD5C2"
       },
       "Wrong Number": {
@@ -2137,10 +2478,60 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 0,
+    "Julian": 58963,
     "Charles": 185543
   },
   "agent_deals": [
+    {
+      "address": "147 E View St, Galax, VA 24333, USA",
+      "value": 7950,
+      "status": "Sent to Title",
+      "stage": "Market Prep / Pre-Listing Marketing",
+      "stage_color": "CFFCC7",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-12",
+      "agent": "Julian"
+    },
+    {
+      "address": "106 Fellowship Rd, Harrisonburg, VA 22802, USA",
+      "value": 4123,
+      "status": "Sent to Title",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-11",
+      "agent": "Julian"
+    },
+    {
+      "address": "1078 Woods End Ln, Forest, VA 24551, USA",
+      "value": 18622,
+      "status": "Available",
+      "stage": "On Market",
+      "stage_color": "CFFCC7",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-10",
+      "agent": "Julian"
+    },
+    {
+      "address": "335 Howell Dr SW, Atlanta, GA 30331, USA",
+      "value": 9875,
+      "status": "Sent to Title",
+      "stage": "On Market",
+      "stage_color": "CFFCC7",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-10",
+      "agent": "Julian"
+    },
+    {
+      "address": "15 N Church St, Keyser, WV 26726, USA",
+      "value": 18393,
+      "status": "Sent to Title",
+      "stage": "On Market",
+      "stage_color": "CFFCC7",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-09",
+      "agent": "Julian"
+    },
     {
       "address": "404 Revere Ct, Woodstock, GA 30189, USA",
       "value": 40000,
@@ -2213,7 +2604,7 @@
     }
   ],
   "sources": {
-    "ppc": 40,
+    "ppc": 38,
     "facebook": 0,
     "ppc_inbound_call": 18
   },

@@ -1,13 +1,13 @@
 {
   "report_date": "December 23, 2026",
-  "last_updated": "2026-12-23 09:02 EST",
+  "last_updated": "2026-12-23 10:02 EST",
   "google": {
-    "spend_mtd": 16320.11,
-    "clicks_mtd": 753,
+    "spend_mtd": 16325.68,
+    "clicks_mtd": 756,
     "crm_leads": 40,
     "crm_leads_today": 0,
-    "cpc": 21.67,
-    "cpl": 408.0,
+    "cpc": 21.59,
+    "cpl": 408.14,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1289.34,
-        "spend_today": 3.75,
-        "clicks": 510,
-        "cpc": 2.53,
+        "spend": 1294.91,
+        "spend_today": 9.32,
+        "clicks": 513,
+        "cpc": 2.52,
         "crm_leads": 0,
-        "cpl": 408.0
+        "cpl": 408.14
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 243,
         "cpc": 61.86,
         "crm_leads": 0,
-        "cpl": 408.0
+        "cpl": 408.14
       }
     ]
   },
@@ -47,7 +47,7 @@
   "assigned_income": 105573,
   "by_stage": {
     "On Market": 75946,
-    "Access Scheduled": 40000,
+    "Initial Inspection Completed": 40000,
     "Market Prep / Pre-Listing Marketing": 34791
   },
   "by_agent": {
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 16320.11
+      "spend": 16325.65
     }
   },
   "reps_by_month": {
@@ -195,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -1132,8 +1132,8 @@
           "address": "404 Revere Ct, Woodstock, GA 30189, USA",
           "value": 40000,
           "status": "Available",
-          "stage": "Access Scheduled",
-          "stage_color": "FAF2C4",
+          "stage": "Initial Inspection Completed",
+          "stage_color": "FFD5B8",
           "days_in_pipeline": 0,
           "contract_month": "2026-12"
         },
@@ -1218,7 +1218,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 16320.11
+    "2026-12": 16325.68
   },
   "channel_by_month": {
     "2026-01": {
@@ -2310,11 +2310,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 16320.11,
+      "google_spend": 16325.68,
       "meta_spend": 0,
       "ppc_leads": 40,
       "fb_leads": 0,
-      "google_cpc": 21.67,
+      "google_cpc": 21.59,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 40,
@@ -2502,8 +2502,8 @@
       "address": "404 Revere Ct, Woodstock, GA 30189, USA",
       "value": 40000,
       "status": "Available",
-      "stage": "Access Scheduled",
-      "stage_color": "FAF2C4",
+      "stage": "Initial Inspection Completed",
+      "stage_color": "FFD5B8",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Charles"

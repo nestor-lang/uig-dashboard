@@ -1,13 +1,13 @@
 {
   "report_date": "December 23, 2026",
-  "last_updated": "2026-12-23 20:22 EST",
+  "last_updated": "2026-12-23 21:27 EST",
   "google": {
-    "spend_mtd": 16651.52,
-    "clicks_mtd": 774,
+    "spend_mtd": 16776.41,
+    "clicks_mtd": 775,
     "crm_leads": 40,
     "crm_leads_today": 0,
-    "cpc": 21.51,
-    "cpl": 416.29,
+    "cpc": 21.65,
+    "cpl": 419.41,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 525,
         "cpc": 2.58,
         "crm_leads": 0,
-        "cpl": 416.29
+        "cpl": 419.41
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 15294.49,
-        "spend_today": 279.02,
-        "clicks": 249,
-        "cpc": 61.42,
+        "spend": 15419.38,
+        "spend_today": 403.91,
+        "clicks": 250,
+        "cpc": 61.68,
         "crm_leads": 0,
-        "cpl": 416.29
+        "cpl": 419.41
       }
     ]
   },
@@ -43,12 +43,12 @@
     "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": 150736,
+  "potential_income": 146736,
   "assigned_income": 105573,
   "by_stage": {
     "On Market": 75946,
     "Initial Inspection Completed": 40000,
-    "Market Prep / Pre-Listing Marketing": 34791
+    "Market Prep / Pre-Listing Marketing": 30791
   },
   "by_agent": {
     "Georgia": 49195,
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 16651.52
+      "spend": 16776.41
     }
   },
   "reps_by_month": {
@@ -195,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -961,7 +961,7 @@
             "dead": 1
           },
           "gp": {
-            "available": 50000,
+            "available": 46000,
             "pending": 10000,
             "dead": 23500
           },
@@ -976,7 +976,7 @@
           "closed": 19
         },
         "gp": {
-          "available": 132115,
+          "available": 128115,
           "pending": 48428,
           "dead": 953587,
           "closed": 516341
@@ -1148,7 +1148,7 @@
         },
         {
           "address": "2716 Dillon St, Baltimore, MD 21224, USA",
-          "value": 10000,
+          "value": 6000,
           "status": "Available",
           "stage": "Market Prep / Pre-Listing Marketing",
           "stage_color": "CFFCC7",
@@ -1200,7 +1200,7 @@
     "on_hold": 5,
     "closed": 44,
     "dead": 104,
-    "gp_available": 150737,
+    "gp_available": 146737,
     "gp_pending": 65353,
     "gp_on_hold": 139313,
     "gp_closed": 925294,
@@ -1218,7 +1218,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 16651.52
+    "2026-12": 16776.41
   },
   "channel_by_month": {
     "2026-01": {
@@ -2310,11 +2310,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 16651.52,
+      "google_spend": 16776.41,
       "meta_spend": 0,
       "ppc_leads": 40,
       "fb_leads": 0,
-      "google_cpc": 21.51,
+      "google_cpc": 21.65,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 40,
@@ -2465,7 +2465,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 35547,
-    "Charles": 180543
+    "Charles": 176543
   },
   "agent_deals": [
     {
@@ -2520,7 +2520,7 @@
     },
     {
       "address": "2716 Dillon St, Baltimore, MD 21224, USA",
-      "value": 10000,
+      "value": 6000,
       "status": "Available",
       "stage": "Market Prep / Pre-Listing Marketing",
       "stage_color": "CFFCC7",

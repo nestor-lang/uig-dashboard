@@ -1,13 +1,13 @@
 {
   "report_date": "December 24, 2026",
-  "last_updated": "2026-12-24 10:17 EST",
+  "last_updated": "2026-12-24 11:22 EST",
   "google": {
-    "spend_mtd": 17197.73,
-    "clicks_mtd": 787,
+    "spend_mtd": 17262.36,
+    "clicks_mtd": 789,
     "crm_leads": 41,
     "crm_leads_today": 0,
-    "cpc": 21.85,
-    "cpl": 419.46,
+    "cpc": 21.88,
+    "cpl": 421.03,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 534,
         "cpc": 2.63,
         "crm_leads": 0,
-        "cpl": 419.46
+        "cpl": 421.03
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 15793.91,
-        "spend_today": 88.02,
-        "clicks": 253,
-        "cpc": 62.43,
+        "spend": 15858.54,
+        "spend_today": 152.65,
+        "clicks": 255,
+        "cpc": 62.19,
         "crm_leads": 0,
-        "cpl": 419.46
+        "cpl": 421.03
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 17197.73
+      "spend": 17262.36
     }
   },
   "reps_by_month": {
@@ -957,14 +957,12 @@
         "2026-12": {
           "counts": {
             "available": 1,
-            "pending": 1,
-            "other": 1,
+            "pending": 2,
             "dead": 1
           },
           "gp": {
             "available": 40000,
-            "pending": 10000,
-            "other": 6000,
+            "pending": 16000,
             "dead": 23500
           },
           "total": 4
@@ -973,15 +971,13 @@
       "all_time": {
         "counts": {
           "available": 4,
-          "pending": 2,
-          "other": 1,
+          "pending": 3,
           "dead": 47,
           "closed": 19
         },
         "gp": {
           "available": 122115,
-          "pending": 48428,
-          "other": 6000,
+          "pending": 54428,
           "dead": 953587,
           "closed": 516341
         },
@@ -995,8 +991,7 @@
           "closed": 7
         },
         "sms": {
-          "pending": 1,
-          "other": 1,
+          "pending": 2,
           "available": 1,
           "dead": 11,
           "closed": 8
@@ -1012,8 +1007,7 @@
             "available": 1
           },
           "sms": {
-            "pending": 1,
-            "other": 1
+            "pending": 2
           },
           "fb": {
             "dead": 1
@@ -1152,6 +1146,15 @@
           "contract_month": "2026-12"
         },
         {
+          "address": "2716 Dillon St, Baltimore, MD 21224, USA",
+          "value": 6000,
+          "status": "Sent to Title",
+          "stage": "Market Prep / Pre-Listing Marketing",
+          "stage_color": "CFFCC7",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-12"
+        },
+        {
           "address": "2137 SW Imperial St, Port St. Lucie, FL 34987, USA",
           "value": 38428,
           "status": "Sent to Title",
@@ -1192,12 +1195,12 @@
   },
   "pipeline_contracts": {
     "available": 5,
-    "pending": 4,
+    "pending": 5,
     "on_hold": 5,
     "closed": 44,
     "dead": 104,
     "gp_available": 140737,
-    "gp_pending": 65353,
+    "gp_pending": 71353,
     "gp_on_hold": 139313,
     "gp_closed": 925294,
     "gp_dead": 2244277
@@ -1214,7 +1217,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 17197.73
+    "2026-12": 17262.36
   },
   "channel_by_month": {
     "2026-01": {
@@ -2306,11 +2309,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 17197.73,
+      "google_spend": 17262.36,
       "meta_spend": 0,
       "ppc_leads": 41,
       "fb_leads": 0,
-      "google_cpc": 21.85,
+      "google_cpc": 21.88,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 41,
@@ -2461,7 +2464,7 @@
   },
   "pipeline_by_agent": {
     "Julian": 35547,
-    "Charles": 170543
+    "Charles": 176543
   },
   "agent_deals": [
     {
@@ -2510,6 +2513,16 @@
       "status": "Sent to Title",
       "stage": "New Deal - Unscheduled",
       "stage_color": "B8D0F5",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-12",
+      "agent": "Charles"
+    },
+    {
+      "address": "2716 Dillon St, Baltimore, MD 21224, USA",
+      "value": 6000,
+      "status": "Sent to Title",
+      "stage": "Market Prep / Pre-Listing Marketing",
+      "stage_color": "CFFCC7",
       "days_in_pipeline": 0,
       "contract_month": "2026-12",
       "agent": "Charles"

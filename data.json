@@ -1,13 +1,13 @@
 {
   "report_date": "December 28, 2026",
-  "last_updated": "2026-12-28 14:32 EST",
+  "last_updated": "2026-12-28 15:37 EST",
   "google": {
-    "spend_mtd": 20341.69,
-    "clicks_mtd": 919,
-    "crm_leads": 47,
-    "crm_leads_today": 1,
-    "cpc": 22.13,
-    "cpl": 432.8,
+    "spend_mtd": 20352.68,
+    "clicks_mtd": 923,
+    "crm_leads": 48,
+    "crm_leads_today": 2,
+    "cpc": 22.05,
+    "cpl": 424.01,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1609.09,
-        "spend_today": 37.39,
-        "clicks": 624,
+        "spend": 1620.08,
+        "spend_today": 48.38,
+        "clicks": 628,
         "cpc": 2.58,
         "crm_leads": 0,
-        "cpl": 432.8
+        "cpl": 424.01
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 295,
         "cpc": 63.5,
         "crm_leads": 0,
-        "cpl": 432.8
+        "cpl": 424.01
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20341.69
+      "spend": 20352.68
     }
   },
   "reps_by_month": {
@@ -195,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -465,10 +465,10 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 21,
-        "active": 9,
-        "booked": 8,
-        "offers": 31,
+        "leads": 22,
+        "active": 10,
+        "booked": 9,
+        "offers": 33,
         "accepted": 4,
         "available": 1,
         "pending": 0,
@@ -476,12 +476,12 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 21
+        "discoveries": 22
       },
       "Julian": {
-        "leads": 20,
-        "active": 14,
-        "booked": 12,
+        "leads": 21,
+        "active": 13,
+        "booked": 13,
         "offers": 18,
         "accepted": 2,
         "available": 0,
@@ -490,7 +490,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 38633.08,
-        "discoveries": 20
+        "discoveries": 21
       }
     }
   },
@@ -1217,7 +1217,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20341.69
+    "2026-12": 20352.68
   },
   "channel_by_month": {
     "2026-01": {
@@ -2309,17 +2309,17 @@
       }
     },
     "2026-12": {
-      "google_spend": 20341.69,
+      "google_spend": 20352.68,
       "meta_spend": 0,
-      "ppc_leads": 47,
+      "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 22.13,
+      "google_cpc": 22.05,
       "meta_cpc": null,
       "pipeline_ppc": {
-        "leads": 47,
-        "active": 25,
-        "booked": 20,
-        "offered": 19,
+        "leads": 48,
+        "active": 26,
+        "booked": 22,
+        "offered": 20,
         "accepted": 3,
         "under_contract": 3,
         "contract_available": 1,
@@ -2329,11 +2329,11 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 16,
+            "count": 17,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 9,
+            "count": 8,
             "color": "#FFD5C2"
           },
           "Wrong Number": {
@@ -2344,13 +2344,13 @@
             "count": 5,
             "color": "#C8C8C8"
           },
+          "Hot": {
+            "count": 4,
+            "color": "#F7D1D0"
+          },
           "Dead": {
             "count": 3,
             "color": "#F3F3F3"
-          },
-          "Hot": {
-            "count": 3,
-            "color": "#F7D1D0"
           },
           "Warm": {
             "count": 2,
@@ -2383,11 +2383,11 @@
     }
   },
   "pipeline": {
-    "new_leads_30d": 47,
-    "dispositioned_mtd": 41,
-    "hot": 3,
-    "booked": 20,
-    "offers": 19,
+    "new_leads_30d": 48,
+    "dispositioned_mtd": 43,
+    "hot": 4,
+    "booked": 22,
+    "offers": 20,
     "under_contract": 1,
     "closed": 0
   },
@@ -2406,10 +2406,10 @@
     "status_breakdown": {}
   },
   "pipeline_ppc": {
-    "leads": 47,
-    "active": 25,
-    "booked": 20,
-    "offered": 19,
+    "leads": 48,
+    "active": 26,
+    "booked": 22,
+    "offered": 20,
     "accepted": 50,
     "under_contract": 50,
     "contract_available": 4,
@@ -2419,11 +2419,11 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 16,
+        "count": 17,
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 9,
+        "count": 8,
         "color": "#FFD5C2"
       },
       "Wrong Number": {
@@ -2434,13 +2434,13 @@
         "count": 5,
         "color": "#C8C8C8"
       },
+      "Hot": {
+        "count": 4,
+        "color": "#F7D1D0"
+      },
       "Dead": {
         "count": 3,
         "color": "#F3F3F3"
-      },
-      "Hot": {
-        "count": 3,
-        "color": "#F7D1D0"
       },
       "Warm": {
         "count": 2,
@@ -2458,13 +2458,13 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 21,
-      "offers": 31,
+      "discoveries": 22,
+      "offers": 33,
       "contracts": 4,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 20,
+      "discoveries": 21,
       "offers": 18,
       "contracts": 2,
       "revenue": 38633.08
@@ -2577,9 +2577,9 @@
     }
   ],
   "sources": {
-    "ppc": 47,
+    "ppc": 48,
     "facebook": 0,
-    "ppc_inbound_call": 16
+    "ppc_inbound_call": 17
   },
   "hot_leads": [
     {
@@ -2587,6 +2587,12 @@
       "address": "312 Ramsey Ave, Hopewell, VA 23860, USA",
       "phone": "+18044108015",
       "source": "PPC - Inbound Call"
+    },
+    {
+      "name": "209 Gay St",
+      "address": "209 Gay St, Emporia, VA 23847, USA",
+      "phone": "(434) 532-2210",
+      "source": "PPC"
     },
     {
       "name": "1013 Bobwhite Rd",

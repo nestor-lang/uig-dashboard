@@ -1,13 +1,13 @@
 {
   "report_date": "December 28, 2026",
-  "last_updated": "2026-12-28 15:37 EST",
+  "last_updated": "2026-12-28 16:42 EST",
   "google": {
-    "spend_mtd": 20352.68,
-    "clicks_mtd": 923,
+    "spend_mtd": 20380.05,
+    "clicks_mtd": 924,
     "crm_leads": 48,
     "crm_leads_today": 2,
-    "cpc": 22.05,
-    "cpl": 424.01,
+    "cpc": 22.06,
+    "cpl": 424.58,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 628,
         "cpc": 2.58,
         "crm_leads": 0,
-        "cpl": 424.01
+        "cpl": 424.58
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 18732.6,
-        "spend_today": 485.34,
-        "clicks": 295,
-        "cpc": 63.5,
+        "spend": 18759.97,
+        "spend_today": 512.71,
+        "clicks": 296,
+        "cpc": 63.38,
         "crm_leads": 0,
-        "cpl": 424.01
+        "cpl": 424.58
       }
     ]
   },
@@ -43,11 +43,12 @@
     "cost_per_hot": null,
     "campaigns": []
   },
-  "potential_income": 140736,
+  "potential_income": 170236,
   "assigned_income": 111573,
   "by_stage": {
     "On Market": 75946,
     "Initial Inspection Completed": 40000,
+    "New Deal - Unscheduled": 29500,
     "Market Prep / Pre-Listing Marketing": 24791
   },
   "by_agent": {
@@ -129,7 +130,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20352.68
+      "spend": 20380.05
     }
   },
   "reps_by_month": {
@@ -195,7 +196,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +207,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +221,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -465,32 +466,32 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 22,
+        "leads": 23,
         "active": 10,
         "booked": 9,
-        "offers": 33,
-        "accepted": 4,
+        "offers": 34,
+        "accepted": 5,
         "available": 1,
         "pending": 0,
         "dead": 0,
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 22
+        "discoveries": 23
       },
       "Julian": {
-        "leads": 21,
+        "leads": 20,
         "active": 13,
         "booked": 13,
-        "offers": 18,
-        "accepted": 2,
-        "available": 0,
+        "offers": 19,
+        "accepted": 3,
+        "available": 1,
         "pending": 0,
         "dead": 0,
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 38633.08,
-        "discoveries": 21
+        "discoveries": 20
       }
     }
   },
@@ -630,42 +631,44 @@
         },
         "2026-12": {
           "counts": {
+            "available": 1,
             "dead": 1,
             "pending": 1
           },
           "gp": {
+            "available": 29500,
             "dead": 12500,
             "pending": 7950
           },
-          "total": 2
+          "total": 3
         }
       },
       "all_time": {
         "counts": {
+          "available": 2,
           "dead": 57,
           "pending": 2,
           "on_hold": 5,
           "closed": 25,
-          "available": 1,
           "other": 1
         },
         "gp": {
+          "available": 48122,
           "dead": 1290690,
           "pending": 16925,
           "on_hold": 139313,
           "closed": 408953,
-          "available": 18622,
           "other": 40220
         },
-        "total": 91
+        "total": 92
       },
       "channel_counts": {
         "ppc": {
+          "available": 2,
           "dead": 15,
           "pending": 1,
           "on_hold": 3,
           "closed": 7,
-          "available": 1,
           "other": 1
         },
         "fb": {
@@ -683,6 +686,7 @@
       "by_month_channel_counts": {
         "2026-12": {
           "ppc": {
+            "available": 1,
             "dead": 1,
             "pending": 1
           }
@@ -800,6 +804,15 @@
         }
       },
       "deals": [
+        {
+          "address": "209 Gay St, Emporia, VA 23847, USA",
+          "value": 29500,
+          "status": "Available",
+          "stage": "New Deal - Unscheduled",
+          "stage_color": "B8D0F5",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-12"
+        },
         {
           "address": "147 E View St, Galax, VA 24333, USA",
           "value": 7950,
@@ -956,36 +969,36 @@
         },
         "2026-12": {
           "counts": {
-            "available": 1,
+            "available": 2,
             "pending": 2,
             "dead": 1
           },
           "gp": {
-            "available": 40000,
+            "available": 69500,
             "pending": 16000,
             "dead": 23500
           },
-          "total": 4
+          "total": 5
         }
       },
       "all_time": {
         "counts": {
-          "available": 4,
+          "available": 5,
           "pending": 3,
           "dead": 47,
           "closed": 19
         },
         "gp": {
-          "available": 122115,
+          "available": 151615,
           "pending": 54428,
           "dead": 953587,
           "closed": 516341
         },
-        "total": 73
+        "total": 74
       },
       "channel_counts": {
         "ppc": {
-          "available": 3,
+          "available": 4,
           "pending": 1,
           "dead": 15,
           "closed": 7
@@ -1004,7 +1017,7 @@
       "by_month_channel_counts": {
         "2026-12": {
           "ppc": {
-            "available": 1
+            "available": 2
           },
           "sms": {
             "pending": 2
@@ -1128,6 +1141,15 @@
       },
       "deals": [
         {
+          "address": "209 Gay St, Emporia, VA 23847, USA",
+          "value": 29500,
+          "status": "Available",
+          "stage": "New Deal - Unscheduled",
+          "stage_color": "B8D0F5",
+          "days_in_pipeline": 0,
+          "contract_month": "2026-12"
+        },
+        {
           "address": "404 Revere Ct, Woodstock, GA 30189, USA",
           "value": 40000,
           "status": "Available",
@@ -1194,12 +1216,12 @@
     }
   },
   "pipeline_contracts": {
-    "available": 5,
+    "available": 7,
     "pending": 5,
     "on_hold": 5,
     "closed": 44,
     "dead": 104,
-    "gp_available": 140737,
+    "gp_available": 199737,
     "gp_pending": 71353,
     "gp_on_hold": 139313,
     "gp_closed": 925294,
@@ -1217,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20352.68
+    "2026-12": 20380.05
   },
   "channel_by_month": {
     "2026-01": {
@@ -2309,27 +2331,27 @@
       }
     },
     "2026-12": {
-      "google_spend": 20352.68,
+      "google_spend": 20380.05,
       "meta_spend": 0,
       "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 22.05,
+      "google_cpc": 22.06,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 48,
         "active": 26,
         "booked": 22,
-        "offered": 20,
-        "accepted": 3,
-        "under_contract": 3,
-        "contract_available": 1,
+        "offered": 21,
+        "accepted": 5,
+        "under_contract": 5,
+        "contract_available": 3,
         "contract_pending": 1,
         "contract_closed": 0,
         "contract_dead": 1,
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 17,
+            "count": 18,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2344,25 +2366,25 @@
             "count": 5,
             "color": "#C8C8C8"
           },
-          "Hot": {
-            "count": 4,
-            "color": "#F7D1D0"
-          },
           "Dead": {
             "count": 3,
             "color": "#F3F3F3"
           },
-          "Warm": {
+          "Hot": {
+            "count": 3,
+            "color": "#F7D1D0"
+          },
+          "Under Contract": {
             "count": 2,
-            "color": "#F7F0C5"
+            "color": "#DCEBD8"
           },
           "Owes too Much": {
             "count": 1,
             "color": "#D1F3EC"
           },
-          "Under Contract": {
+          "Warm": {
             "count": 1,
-            "color": "#DCEBD8"
+            "color": "#F7F0C5"
           }
         }
       },
@@ -2385,10 +2407,10 @@
   "pipeline": {
     "new_leads_30d": 48,
     "dispositioned_mtd": 43,
-    "hot": 4,
+    "hot": 3,
     "booked": 22,
-    "offers": 20,
-    "under_contract": 1,
+    "offers": 21,
+    "under_contract": 2,
     "closed": 0
   },
   "pipeline_fb": {
@@ -2409,17 +2431,17 @@
     "leads": 48,
     "active": 26,
     "booked": 22,
-    "offered": 20,
-    "accepted": 50,
-    "under_contract": 50,
-    "contract_available": 4,
+    "offered": 21,
+    "accepted": 52,
+    "under_contract": 52,
+    "contract_available": 6,
     "contract_pending": 2,
     "contract_closed": 14,
     "contract_dead": 30,
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 17,
+        "count": 18,
         "color": "#D2E4EB"
       },
       "Need to Contact": {
@@ -2434,47 +2456,57 @@
         "count": 5,
         "color": "#C8C8C8"
       },
-      "Hot": {
-        "count": 4,
-        "color": "#F7D1D0"
-      },
       "Dead": {
         "count": 3,
         "color": "#F3F3F3"
       },
-      "Warm": {
+      "Hot": {
+        "count": 3,
+        "color": "#F7D1D0"
+      },
+      "Under Contract": {
         "count": 2,
-        "color": "#F7F0C5"
+        "color": "#DCEBD8"
       },
       "Owes too Much": {
         "count": 1,
         "color": "#D1F3EC"
       },
-      "Under Contract": {
+      "Warm": {
         "count": 1,
-        "color": "#DCEBD8"
+        "color": "#F7F0C5"
       }
     }
   },
   "reps": {
     "Charles": {
-      "discoveries": 22,
-      "offers": 33,
-      "contracts": 4,
+      "discoveries": 23,
+      "offers": 34,
+      "contracts": 5,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 21,
-      "offers": 18,
-      "contracts": 2,
+      "discoveries": 20,
+      "offers": 19,
+      "contracts": 3,
       "revenue": 38633.08
     }
   },
   "pipeline_by_agent": {
-    "Julian": 35547,
-    "Charles": 176543
+    "Julian": 65047,
+    "Charles": 206043
   },
   "agent_deals": [
+    {
+      "address": "209 Gay St, Emporia, VA 23847, USA",
+      "value": 29500,
+      "status": "Available",
+      "stage": "New Deal - Unscheduled",
+      "stage_color": "B8D0F5",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-12",
+      "agent": "Julian"
+    },
     {
       "address": "147 E View St, Galax, VA 24333, USA",
       "value": 7950,
@@ -2504,6 +2536,16 @@
       "days_in_pipeline": 0,
       "contract_month": "2026-10",
       "agent": "Julian"
+    },
+    {
+      "address": "209 Gay St, Emporia, VA 23847, USA",
+      "value": 29500,
+      "status": "Available",
+      "stage": "New Deal - Unscheduled",
+      "stage_color": "B8D0F5",
+      "days_in_pipeline": 0,
+      "contract_month": "2026-12",
+      "agent": "Charles"
     },
     {
       "address": "404 Revere Ct, Woodstock, GA 30189, USA",
@@ -2587,12 +2629,6 @@
       "address": "312 Ramsey Ave, Hopewell, VA 23860, USA",
       "phone": "+18044108015",
       "source": "PPC - Inbound Call"
-    },
-    {
-      "name": "209 Gay St",
-      "address": "209 Gay St, Emporia, VA 23847, USA",
-      "phone": "(434) 532-2210",
-      "source": "PPC"
     },
     {
       "name": "1013 Bobwhite Rd",

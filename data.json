@@ -1,6 +1,6 @@
 {
   "report_date": "December 28, 2026",
-  "last_updated": "2026-12-28 17:47 EST",
+  "last_updated": "2026-12-28 18:52 EST",
   "google": {
     "spend_mtd": 20382.2,
     "clicks_mtd": 925,
@@ -44,7 +44,7 @@
     "campaigns": []
   },
   "potential_income": 170236,
-  "assigned_income": 111573,
+  "assigned_income": 111423,
   "by_stage": {
     "On Market": 75946,
     "Initial Inspection Completed": 40000,
@@ -52,7 +52,7 @@
     "Market Prep / Pre-Listing Marketing": 24791
   },
   "by_agent": {
-    "Georgia": 49195,
+    "Georgia": 49045,
     "Florida": 38428,
     "Maryland": 16000,
     "Virginia": 7950
@@ -89,7 +89,7 @@
     },
     "2026-04": {
       "closed": 15000.0,
-      "pending": 8975.0,
+      "pending": 8825.0,
       "spend": 16068.59
     },
     "2026-05": {
@@ -249,7 +249,7 @@
         "pending": 1,
         "dead": 4,
         "closed": 1,
-        "pending_income": 8975.0,
+        "pending_income": 8825.0,
         "closed_revenue": 46043.35,
         "discoveries": 54
       }
@@ -610,7 +610,7 @@
           "gp": {
             "on_hold": 85299,
             "available": 18622,
-            "pending": 8975,
+            "pending": 8825,
             "dead": 9791,
             "closed": 15000
           },
@@ -655,7 +655,7 @@
         "gp": {
           "available": 48122,
           "dead": 1290690,
-          "pending": 16925,
+          "pending": 16775,
           "on_hold": 139313,
           "closed": 408953,
           "other": 40220
@@ -833,7 +833,7 @@
         },
         {
           "address": "335 Howell Dr SW, Atlanta, GA 30331, USA",
-          "value": 8975,
+          "value": 8825,
           "status": "Sent to Title",
           "stage": "On Market",
           "stage_color": "CFFCC7",
@@ -1222,7 +1222,7 @@
     "closed": 44,
     "dead": 104,
     "gp_available": 199737,
-    "gp_pending": 71353,
+    "gp_pending": 71203,
     "gp_on_hold": 139313,
     "gp_closed": 925294,
     "gp_dead": 2244277
@@ -2497,7 +2497,7 @@
     }
   },
   "pipeline_by_agent": {
-    "Julian": 65047,
+    "Julian": 64897,
     "Charles": 206043
   },
   "agent_deals": [
@@ -2533,7 +2533,7 @@
     },
     {
       "address": "335 Howell Dr SW, Atlanta, GA 30331, USA",
-      "value": 8975,
+      "value": 8825,
       "status": "Sent to Title",
       "stage": "On Market",
       "stage_color": "CFFCC7",

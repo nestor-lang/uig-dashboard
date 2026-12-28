@@ -1,13 +1,13 @@
 {
   "report_date": "December 28, 2026",
-  "last_updated": "2026-12-28 13:27 EST",
+  "last_updated": "2026-12-28 14:32 EST",
   "google": {
-    "spend_mtd": 20088.0,
-    "clicks_mtd": 915,
+    "spend_mtd": 20341.69,
+    "clicks_mtd": 919,
     "crm_leads": 47,
     "crm_leads_today": 1,
-    "cpc": 21.95,
-    "cpl": 427.4,
+    "cpc": 22.13,
+    "cpl": 432.8,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1606.77,
-        "spend_today": 35.07,
-        "clicks": 621,
-        "cpc": 2.59,
+        "spend": 1609.09,
+        "spend_today": 37.39,
+        "clicks": 624,
+        "cpc": 2.58,
         "crm_leads": 0,
-        "cpl": 427.4
+        "cpl": 432.8
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 18481.23,
-        "spend_today": 233.97,
-        "clicks": 294,
-        "cpc": 62.86,
+        "spend": 18732.6,
+        "spend_today": 485.34,
+        "clicks": 295,
+        "cpc": 63.5,
         "crm_leads": 0,
-        "cpl": 427.4
+        "cpl": 432.8
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20088.0
+      "spend": 20341.69
     }
   },
   "reps_by_month": {
@@ -195,7 +195,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 32,
+        "leads": 33,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -206,10 +206,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 32
+        "discoveries": 33
       },
       "Julian": {
-        "leads": 39,
+        "leads": 38,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -220,7 +220,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 39
+        "discoveries": 38
       }
     },
     "2026-04": {
@@ -1217,7 +1217,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20088.0
+    "2026-12": 20341.69
   },
   "channel_by_month": {
     "2026-01": {
@@ -2309,11 +2309,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 20088.0,
+      "google_spend": 20341.69,
       "meta_spend": 0,
       "ppc_leads": 47,
       "fb_leads": 0,
-      "google_cpc": 21.95,
+      "google_cpc": 22.13,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 47,
@@ -2329,15 +2329,15 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 15,
+            "count": 16,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 10,
+            "count": 9,
             "color": "#FFD5C2"
           },
           "Wrong Number": {
-            "count": 6,
+            "count": 7,
             "color": "#DCEBD8"
           },
           "Listed": {
@@ -2348,19 +2348,15 @@
             "count": 3,
             "color": "#F3F3F3"
           },
-          "Warm": {
-            "count": 3,
-            "color": "#F7F0C5"
-          },
           "Hot": {
-            "count": 2,
+            "count": 3,
             "color": "#F7D1D0"
           },
-          "Owes too Much": {
-            "count": 1,
-            "color": "#D1F3EC"
+          "Warm": {
+            "count": 2,
+            "color": "#F7F0C5"
           },
-          "Not Workable": {
+          "Owes too Much": {
             "count": 1,
             "color": "#D1F3EC"
           },
@@ -2389,7 +2385,7 @@
   "pipeline": {
     "new_leads_30d": 47,
     "dispositioned_mtd": 41,
-    "hot": 2,
+    "hot": 3,
     "booked": 20,
     "offers": 19,
     "under_contract": 1,
@@ -2423,15 +2419,15 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 15,
+        "count": 16,
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 10,
+        "count": 9,
         "color": "#FFD5C2"
       },
       "Wrong Number": {
-        "count": 6,
+        "count": 7,
         "color": "#DCEBD8"
       },
       "Listed": {
@@ -2442,19 +2438,15 @@
         "count": 3,
         "color": "#F3F3F3"
       },
-      "Warm": {
-        "count": 3,
-        "color": "#F7F0C5"
-      },
       "Hot": {
-        "count": 2,
+        "count": 3,
         "color": "#F7D1D0"
       },
-      "Owes too Much": {
-        "count": 1,
-        "color": "#D1F3EC"
+      "Warm": {
+        "count": 2,
+        "color": "#F7F0C5"
       },
-      "Not Workable": {
+      "Owes too Much": {
         "count": 1,
         "color": "#D1F3EC"
       },
@@ -2601,6 +2593,12 @@
       "address": "1013 Bobwhite Rd, Amherst, VA 24521, USA",
       "phone": "+14343291872",
       "source": "PPC - Inbound Call"
+    },
+    {
+      "name": "1938 Fairview North Rd",
+      "address": "1938 Fairview North Rd, Chatham, VA 24531, USA",
+      "phone": "(434) 770-4485",
+      "source": "PPC"
     }
   ],
   "sms_status": "SMS data via Podio."

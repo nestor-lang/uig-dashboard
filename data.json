@@ -1,13 +1,13 @@
 {
   "report_date": "December 28, 2026",
-  "last_updated": "2026-12-28 12:22 EST",
+  "last_updated": "2026-12-28 13:27 EST",
   "google": {
-    "spend_mtd": 20081.19,
-    "clicks_mtd": 911,
+    "spend_mtd": 20088.0,
+    "clicks_mtd": 915,
     "crm_leads": 47,
     "crm_leads_today": 1,
-    "cpc": 22.04,
-    "cpl": 427.26,
+    "cpc": 21.95,
+    "cpl": 427.4,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1599.96,
-        "spend_today": 28.26,
-        "clicks": 617,
+        "spend": 1606.77,
+        "spend_today": 35.07,
+        "clicks": 621,
         "cpc": 2.59,
         "crm_leads": 0,
-        "cpl": 427.26
+        "cpl": 427.4
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 294,
         "cpc": 62.86,
         "crm_leads": 0,
-        "cpl": 427.26
+        "cpl": 427.4
       }
     ]
   },
@@ -129,7 +129,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20081.19
+      "spend": 20088.0
     }
   },
   "reps_by_month": {
@@ -1217,7 +1217,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20081.19
+    "2026-12": 20088.0
   },
   "channel_by_month": {
     "2026-01": {
@@ -2309,15 +2309,15 @@
       }
     },
     "2026-12": {
-      "google_spend": 20081.19,
+      "google_spend": 20088.0,
       "meta_spend": 0,
       "ppc_leads": 47,
       "fb_leads": 0,
-      "google_cpc": 22.04,
+      "google_cpc": 21.95,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 47,
-        "active": 26,
+        "active": 25,
         "booked": 20,
         "offered": 19,
         "accepted": 3,
@@ -2333,7 +2333,7 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 11,
+            "count": 10,
             "color": "#FFD5C2"
           },
           "Wrong Number": {
@@ -2355,6 +2355,10 @@
           "Hot": {
             "count": 2,
             "color": "#F7D1D0"
+          },
+          "Owes too Much": {
+            "count": 1,
+            "color": "#D1F3EC"
           },
           "Not Workable": {
             "count": 1,
@@ -2407,7 +2411,7 @@
   },
   "pipeline_ppc": {
     "leads": 47,
-    "active": 26,
+    "active": 25,
     "booked": 20,
     "offered": 19,
     "accepted": 50,
@@ -2423,7 +2427,7 @@
         "color": "#D2E4EB"
       },
       "Need to Contact": {
-        "count": 11,
+        "count": 10,
         "color": "#FFD5C2"
       },
       "Wrong Number": {
@@ -2445,6 +2449,10 @@
       "Hot": {
         "count": 2,
         "color": "#F7D1D0"
+      },
+      "Owes too Much": {
+        "count": 1,
+        "color": "#D1F3EC"
       },
       "Not Workable": {
         "count": 1,

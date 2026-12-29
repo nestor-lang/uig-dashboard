@@ -1,13 +1,13 @@
 {
   "report_date": "December 29, 2026",
-  "last_updated": "2026-12-29 11:22 EST",
+  "last_updated": "2026-12-29 13:02 EST",
   "google": {
-    "spend_mtd": 20635.87,
-    "clicks_mtd": 942,
+    "spend_mtd": 20744.02,
+    "clicks_mtd": 948,
     "crm_leads": 48,
     "crm_leads_today": 0,
-    "cpc": 21.91,
-    "cpl": 429.91,
+    "cpc": 21.88,
+    "cpl": 432.17,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,21 +15,21 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1642.51,
-        "spend_today": 20.28,
-        "clicks": 643,
+        "spend": 1644.49,
+        "spend_today": 22.26,
+        "clicks": 646,
         "cpc": 2.55,
         "crm_leads": 0,
-        "cpl": 429.91
+        "cpl": 432.17
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 18993.36,
-        "spend_today": 233.39,
-        "clicks": 299,
-        "cpc": 63.52,
+        "spend": 19099.53,
+        "spend_today": 339.56,
+        "clicks": 302,
+        "cpc": 63.24,
         "crm_leads": 0,
-        "cpl": 429.91
+        "cpl": 432.17
       }
     ]
   },
@@ -130,7 +130,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20635.42
+      "spend": 20744.02
     }
   },
   "reps_by_month": {
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20635.87
+    "2026-12": 20744.02
   },
   "channel_by_month": {
     "2026-01": {
@@ -1849,7 +1849,7 @@
         "closed": 1,
         "status_breakdown": {
           "Cold": {
-            "count": 58,
+            "count": 57,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -1864,13 +1864,13 @@
             "count": 19,
             "color": "#C8C8C8"
           },
+          "Wrong Number": {
+            "count": 14,
+            "color": "#DCEBD8"
+          },
           "Owes too Much": {
             "count": 14,
             "color": "#D1F3EC"
-          },
-          "Wrong Number": {
-            "count": 13,
-            "color": "#DCEBD8"
           },
           "No Longer Selling": {
             "count": 12,
@@ -2339,11 +2339,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 20635.87,
+      "google_spend": 20744.02,
       "meta_spend": 0,
       "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 21.91,
+      "google_cpc": 21.88,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 48,
@@ -2359,7 +2359,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 19,
+            "count": 20,
             "color": "#D2E4EB"
           },
           "Need to Contact": {
@@ -2379,7 +2379,7 @@
             "color": "#F3F3F3"
           },
           "Hot": {
-            "count": 3,
+            "count": 2,
             "color": "#F7D1D0"
           },
           "Under Contract": {
@@ -2415,7 +2415,7 @@
   "pipeline": {
     "new_leads_30d": 48,
     "dispositioned_mtd": 44,
-    "hot": 4,
+    "hot": 3,
     "booked": 23,
     "offers": 22,
     "under_contract": 2,
@@ -2449,7 +2449,7 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 19,
+        "count": 20,
         "color": "#D2E4EB"
       },
       "Need to Contact": {
@@ -2469,7 +2469,7 @@
         "color": "#F3F3F3"
       },
       "Hot": {
-        "count": 3,
+        "count": 2,
         "color": "#F7D1D0"
       },
       "Under Contract": {
@@ -2643,12 +2643,6 @@
       "address": "1013 Bobwhite Rd, Amherst, VA 24521, USA",
       "phone": "+14343291872",
       "source": "PPC - Inbound Call"
-    },
-    {
-      "name": "1938 Fairview North Rd",
-      "address": "1938 Fairview North Rd, Chatham, VA 24531, USA",
-      "phone": "(434) 770-4485",
-      "source": "PPC"
     },
     {
       "name": "904 Tolleys Ln",

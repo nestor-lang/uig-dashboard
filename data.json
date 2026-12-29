@@ -1,13 +1,13 @@
 {
   "report_date": "December 29, 2026",
-  "last_updated": "2026-12-29 14:02 EST",
+  "last_updated": "2026-12-29 15:02 EST",
   "google": {
-    "spend_mtd": 20810.32,
-    "clicks_mtd": 955,
+    "spend_mtd": 20810.86,
+    "clicks_mtd": 956,
     "crm_leads": 48,
     "crm_leads_today": 0,
-    "cpc": 21.79,
-    "cpl": 433.55,
+    "cpc": 21.77,
+    "cpl": 433.56,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1655.39,
-        "spend_today": 33.16,
-        "clicks": 652,
+        "spend": 1655.92,
+        "spend_today": 33.69,
+        "clicks": 653,
         "cpc": 2.54,
         "crm_leads": 0,
-        "cpl": 433.55
+        "cpl": 433.56
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 303,
         "cpc": 63.22,
         "crm_leads": 0,
-        "cpl": 433.55
+        "cpl": 433.56
       }
     ]
   },
@@ -130,7 +130,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 20810.32
+      "spend": 20810.86
     }
   },
   "reps_by_month": {
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 20810.32
+    "2026-12": 20810.86
   },
   "channel_by_month": {
     "2026-01": {
@@ -2339,11 +2339,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 20810.32,
+      "google_spend": 20810.86,
       "meta_spend": 0,
       "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 21.79,
+      "google_cpc": 21.77,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 48,
@@ -2362,20 +2362,20 @@
             "count": 20,
             "color": "#D2E4EB"
           },
-          "Need to Contact": {
-            "count": 7,
-            "color": "#FFD5C2"
-          },
           "Wrong Number": {
             "count": 7,
             "color": "#DCEBD8"
+          },
+          "Need to Contact": {
+            "count": 6,
+            "color": "#FFD5C2"
           },
           "Listed": {
             "count": 5,
             "color": "#C8C8C8"
           },
           "Dead": {
-            "count": 3,
+            "count": 4,
             "color": "#F3F3F3"
           },
           "Hot": {
@@ -2452,20 +2452,20 @@
         "count": 20,
         "color": "#D2E4EB"
       },
-      "Need to Contact": {
-        "count": 7,
-        "color": "#FFD5C2"
-      },
       "Wrong Number": {
         "count": 7,
         "color": "#DCEBD8"
+      },
+      "Need to Contact": {
+        "count": 6,
+        "color": "#FFD5C2"
       },
       "Listed": {
         "count": 5,
         "color": "#C8C8C8"
       },
       "Dead": {
-        "count": 3,
+        "count": 4,
         "color": "#F3F3F3"
       },
       "Hot": {

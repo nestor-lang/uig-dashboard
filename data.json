@@ -1,13 +1,13 @@
 {
   "report_date": "December 29, 2026",
-  "last_updated": "2026-12-29 18:07 EST",
+  "last_updated": "2026-12-29 19:12 EST",
   "google": {
-    "spend_mtd": 21056.58,
-    "clicks_mtd": 963,
+    "spend_mtd": 21060.51,
+    "clicks_mtd": 968,
     "crm_leads": 48,
     "crm_leads_today": 0,
-    "cpc": 21.87,
-    "cpl": 438.68,
+    "cpc": 21.76,
+    "cpl": 438.76,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -15,12 +15,12 @@
     "campaigns": [
       {
         "name": "Ultra Homebuyers Remarketing",
-        "spend": 1670.44,
-        "spend_today": 48.21,
-        "clicks": 658,
-        "cpc": 2.54,
+        "spend": 1674.36,
+        "spend_today": 52.13,
+        "clicks": 663,
+        "cpc": 2.53,
         "crm_leads": 0,
-        "cpl": 438.68
+        "cpl": 438.76
       },
       {
         "name": "Ultra Homebuyers Search Only",
@@ -29,7 +29,7 @@
         "clicks": 305,
         "cpc": 63.56,
         "crm_leads": 0,
-        "cpl": 438.68
+        "cpl": 438.76
       }
     ]
   },
@@ -130,7 +130,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 21056.58
+      "spend": 21060.51
     }
   },
   "reps_by_month": {
@@ -196,7 +196,7 @@
     },
     "2026-03": {
       "Charles": {
-        "leads": 33,
+        "leads": 32,
         "active": 10,
         "booked": 15,
         "offers": 22,
@@ -207,10 +207,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 33
+        "discoveries": 32
       },
       "Julian": {
-        "leads": 38,
+        "leads": 39,
         "active": 11,
         "booked": 21,
         "offers": 39,
@@ -221,7 +221,7 @@
         "closed": 1,
         "pending_income": 0.0,
         "closed_revenue": 123504.59,
-        "discoveries": 38
+        "discoveries": 39
       }
     },
     "2026-04": {
@@ -466,7 +466,7 @@
     },
     "2026-12": {
       "Charles": {
-        "leads": 24,
+        "leads": 23,
         "active": 10,
         "booked": 10,
         "offers": 35,
@@ -477,10 +477,10 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 0.0,
-        "discoveries": 24
+        "discoveries": 23
       },
       "Julian": {
-        "leads": 20,
+        "leads": 21,
         "active": 13,
         "booked": 13,
         "offers": 19,
@@ -491,7 +491,7 @@
         "closed": 0,
         "pending_income": 0.0,
         "closed_revenue": 38633.08,
-        "discoveries": 20
+        "discoveries": 21
       }
     }
   },
@@ -1239,7 +1239,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 21056.58
+    "2026-12": 21060.51
   },
   "channel_by_month": {
     "2026-01": {
@@ -1793,13 +1793,13 @@
             "count": 9,
             "color": "#F3F3F3"
           },
+          "Need to Contact": {
+            "count": 8,
+            "color": "#FFD5C2"
+          },
           "Owes too Much": {
             "count": 7,
             "color": "#D1F3EC"
-          },
-          "Need to Contact": {
-            "count": 7,
-            "color": "#FFD5C2"
           },
           "Wrong Number": {
             "count": 4,
@@ -1814,7 +1814,7 @@
             "color": "#C8C8C8"
           },
           "Under Contract": {
-            "count": 3,
+            "count": 2,
             "color": "#DCEBD8"
           },
           "Closed": {
@@ -2339,11 +2339,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 21056.58,
+      "google_spend": 21060.51,
       "meta_spend": 0,
       "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 21.87,
+      "google_cpc": 21.76,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 48,
@@ -2488,13 +2488,13 @@
   },
   "reps": {
     "Charles": {
-      "discoveries": 24,
+      "discoveries": 23,
       "offers": 35,
       "contracts": 5,
       "revenue": 0.0
     },
     "Julian": {
-      "discoveries": 20,
+      "discoveries": 21,
       "offers": 19,
       "contracts": 3,
       "revenue": 38633.08

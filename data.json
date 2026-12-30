@@ -1,13 +1,13 @@
 {
   "report_date": "December 30, 2026",
-  "last_updated": "2026-12-30 15:42 EST",
+  "last_updated": "2026-12-30 16:47 EST",
   "google": {
-    "spend_mtd": 21315.71,
-    "clicks_mtd": 989,
+    "spend_mtd": 21411.97,
+    "clicks_mtd": 991,
     "crm_leads": 48,
     "crm_leads_today": 0,
-    "cpc": 21.55,
-    "cpl": 444.08,
+    "cpc": 21.61,
+    "cpl": 446.08,
     "cost_per_booked": null,
     "booked": 0,
     "offers": 0,
@@ -20,16 +20,16 @@
         "clicks": 679,
         "cpc": 2.53,
         "crm_leads": 0,
-        "cpl": 444.08
+        "cpl": 446.08
       },
       {
         "name": "Ultra Homebuyers Search Only",
-        "spend": 19594.72,
-        "spend_today": 208.58,
-        "clicks": 310,
-        "cpc": 63.21,
+        "spend": 19690.98,
+        "spend_today": 304.84,
+        "clicks": 312,
+        "cpc": 63.11,
         "crm_leads": 0,
-        "cpl": 444.08
+        "cpl": 446.08
       }
     ]
   },
@@ -130,7 +130,7 @@
     "2026-12": {
       "closed": 0.0,
       "pending": 0.0,
-      "spend": 21315.71
+      "spend": 21411.97
     }
   },
   "reps_by_month": {
@@ -1227,7 +1227,7 @@
     "2026-09": 26439.26,
     "2026-10": 22891.85,
     "2026-11": 22281.47,
-    "2026-12": 21315.71
+    "2026-12": 21411.97
   },
   "channel_by_month": {
     "2026-01": {
@@ -2168,7 +2168,7 @@
             "color": "#D2E4EB"
           },
           "Need to Contact": {
-            "count": 16,
+            "count": 17,
             "color": "#FFD5C2"
           },
           "Listed": {
@@ -2198,10 +2198,6 @@
           "Dead": {
             "count": 2,
             "color": "#F3F3F3"
-          },
-          "Hot": {
-            "count": 1,
-            "color": "#F7D1D0"
           }
         }
       },
@@ -2331,11 +2327,11 @@
       }
     },
     "2026-12": {
-      "google_spend": 21315.71,
+      "google_spend": 21411.97,
       "meta_spend": 0,
       "ppc_leads": 48,
       "fb_leads": 0,
-      "google_cpc": 21.55,
+      "google_cpc": 21.61,
       "meta_cpc": null,
       "pipeline_ppc": {
         "leads": 48,
@@ -2351,7 +2347,7 @@
         "closed": 0,
         "status_breakdown": {
           "Cold": {
-            "count": 20,
+            "count": 21,
             "color": "#D2E4EB"
           },
           "Wrong Number": {
@@ -2370,10 +2366,6 @@
             "count": 4,
             "color": "#F3F3F3"
           },
-          "Hot": {
-            "count": 2,
-            "color": "#F7D1D0"
-          },
           "Under Contract": {
             "count": 2,
             "color": "#DCEBD8"
@@ -2382,9 +2374,13 @@
             "count": 1,
             "color": "#D1F3EC"
           },
-          "Warm": {
+          "Hot": {
             "count": 1,
-            "color": "#F7F0C5"
+            "color": "#F7D1D0"
+          },
+          "No Longer Selling": {
+            "count": 1,
+            "color": "#F3F3F3"
           }
         }
       },
@@ -2407,7 +2403,7 @@
   "pipeline": {
     "new_leads_30d": 48,
     "dispositioned_mtd": 44,
-    "hot": 3,
+    "hot": 1,
     "booked": 23,
     "offers": 22,
     "under_contract": 2,
@@ -2441,7 +2437,7 @@
     "closed": 0,
     "status_breakdown": {
       "Cold": {
-        "count": 20,
+        "count": 21,
         "color": "#D2E4EB"
       },
       "Wrong Number": {
@@ -2460,10 +2456,6 @@
         "count": 4,
         "color": "#F3F3F3"
       },
-      "Hot": {
-        "count": 2,
-        "color": "#F7D1D0"
-      },
       "Under Contract": {
         "count": 2,
         "color": "#DCEBD8"
@@ -2472,9 +2464,13 @@
         "count": 1,
         "color": "#D1F3EC"
       },
-      "Warm": {
+      "Hot": {
         "count": 1,
-        "color": "#F7F0C5"
+        "color": "#F7D1D0"
+      },
+      "No Longer Selling": {
+        "count": 1,
+        "color": "#F3F3F3"
       }
     }
   },
@@ -2619,18 +2615,6 @@
       "address": "312 Ramsey Ave, Hopewell, VA 23860, USA",
       "phone": "+18044108015",
       "source": "PPC - Inbound Call"
-    },
-    {
-      "name": "1013 Bobwhite Rd",
-      "address": "1013 Bobwhite Rd, Amherst, VA 24521, USA",
-      "phone": "+14343291872",
-      "source": "PPC - Inbound Call"
-    },
-    {
-      "name": "904 Tolleys Ln",
-      "address": "904 Tolleys Ln, Lynchburg, VA 24502, USA",
-      "phone": "(434) 841-5726",
-      "source": "PPC"
     }
   ],
   "sms_status": "SMS data via Podio."
